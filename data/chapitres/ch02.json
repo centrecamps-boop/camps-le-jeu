@@ -1,0 +1,131 @@
+{
+  "id": 2,
+  "titre": "Germaine ne se lève plus",
+  "type": "patient",
+  "statut": "v1 à valider",
+  "resume": "Germaine, 86 ans, rentre chez elle après cinq jours d'hôpital pour une chute ; la lettre de sortie dit « chute mécanique, marche avec canne ». À l'hôpital elle faisait le tour du service, chez elle elle ne quitte plus son lit. Sa fille pense qu'elle « se laisse aller » et parle d'EHPAD, le médecin cherche dans le bilan : fausse piste, tout est normal. En s'asseyant près d'elle, on apprend qu'elle est tombée de nuit en allant fermer le poulailler et qu'elle est restée deux heures dans l'herbe avant que son voisin l'entende ; elle a peur de retomber, et peur de le dire. Le kiné lui apprend à se relever du sol, le médecin lance une téléassistance avec l'assistante sociale, le voisin pose une porte automatique au poulailler, sa fille dit enfin que l'EHPAD était sa peur à elle : Germaine retraverse la cour.",
+  "enigmes": {
+    "cas": "Pourquoi Germaine, qui marchait dans les couloirs de l'hôpital, ne quitte-t-elle plus son lit ?",
+    "soignant": "Pourquoi a-t-on cherché dans ses analyses avant de lui demander ce qu'elle avait vécu cette nuit-là ?"
+  },
+  "personnages": {
+    "germaine": { "nom": "Germaine", "role": "86 ans, patiente, vit seule dans sa ferme", "image": "ch02-germaine" },
+    "fille": { "nom": "Martine", "role": "fille de Germaine, vit à la ville", "image": "ch02-fille" },
+    "ines": { "nom": "Inès", "role": "infirmière du service de médecine", "image": "ch02-ines" },
+    "medecin": { "nom": "Dr Anne Mazet", "role": "médecin traitante", "image": "ch02-medecin" },
+    "kine": { "nom": "Bastien", "role": "kiné", "image": "ch02-kine" },
+    "voisin": { "nom": "Marcel", "role": "voisin de Germaine, 79 ans", "image": "ch02-voisin" }
+  },
+  "mots": ["CHUTE", "POULE", "RENARD", "NUIT", "LAMPE", "SOL", "PEUR", "SORTIE", "LETTRE", "MEDAILLON", "VOISIN", "CANNE", "OEUF", "MARCHE", "POMPON", "DEBOUT", "FILLE", "KINE", "LIT"],
+  "ouverture": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "neutre", "texte": "Lundi, 17 h 30. L'ambulance repart dans la poussière du chemin. Germaine rentre de cinq jours d'hôpital. Pompon aboie de joie." },
+    { "decor": "domicile", "qui": "germaine", "humeur": "content", "texte": "Ah, ma maison ! Ça sent la pierre et le bois. Là-bas, tout sentait le produit." },
+    { "decor": "domicile", "qui": "mr", "humeur": "neutre", "texte": "Des retours d'hôpital, j'en ai fait des centaines. Le patient rentre, les papiers suivent… ou pas. On regarde ensemble ?" },
+    { "decor": "domicile", "qui": "narrateur", "humeur": "inquiet", "texte": "Jeudi, 10 h. Le jour du marché. Germaine est encore au lit, et son panier vide pend à la porte.", "marque": "enigme" }
+  ],
+  "niveaux": [
+    {
+      "jeu": "journee",
+      "titre": "Le retour à la maison",
+      "fonction": "évaluer",
+      "indice": "La lettre dit « marche seule avec canne ». Chez elle, Germaine reste couchée.",
+      "avant": [
+        { "decor": "voiture", "qui": "mr", "humeur": "content", "texte": "Une lettre de sortie, c'est une photo prise à l'hôpital. Toi, chez elle, tu vois le film." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "« Chute mécanique. Radios normales. Marche seule avec canne. » La canne est au pied du lit. Elle n'a pas bougé depuis lundi.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "mots-meles",
+      "titre": "La lettre de sortie",
+      "fonction": "passer le relais",
+      "indice": "À l'hôpital, Germaine voulait rentrer pour ses poules. Depuis son retour, elle n'est pas sortie une fois.",
+      "mots": ["SORTIE", "LETTRE", "CHUTE", "CANNE", "LIT", "DEBOUT", "KINE", "FILLE"],
+      "avant": [
+        { "decor": "telephone", "qui": "ines", "humeur": "content", "texte": "Germaine ? Elle faisait le tour du service avec sa canne, deux fois par jour. Elle répétait qu'elle devait rentrer pour ses poules." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "Pressée de rentrer pour ses poules. Et depuis lundi, c'est Marcel, le voisin, qui va leur donner le grain.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Le bilan",
+      "fonction": "surveiller",
+      "indice": "Le bilan est normal : Germaine mange, elle n'est pas confuse. Elle ne se laisse pas aller.",
+      "avant": [
+        { "decor": "telephone", "qui": "fille", "humeur": "triste", "texte": "Maman se laisse aller. À l'hôpital, on m'a parlé d'EHPAD. C'est peut-être le moment, non ?", "marque": "fausse-piste" },
+        { "decor": "cabinet", "qui": "medecin", "humeur": "inquiet", "texte": "Je préfère vérifier. Vous me faites une prise de sang demain matin ? On regarde aussi si elle mange.", "marque": "fausse-piste" },
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Quand on ne comprend pas, on a vite envie de trouver une solution. Ou une place. Moi aussi, je l'ai fait. Plus d'une fois." }
+      ],
+      "apres": [
+        { "decor": "telephone", "qui": "medecin", "humeur": "neutre", "texte": "Tout est normal. Elle n'est ni confuse, ni dénutrie. Ce n'est pas un glissement. Il y a autre chose." }
+      ]
+    },
+    {
+      "jeu": "chariot",
+      "titre": "Le stock du pansement",
+      "fonction": "soigner",
+      "indice": "Germaine marche dans la maison avec le kiné, mais elle s'arrête net devant la porte du jardin.",
+      "avant": [
+        { "decor": "domicile", "qui": "kine", "humeur": "inquiet", "texte": "Debout, elle tient. Elle va jusqu'à la cuisine avec moi. Mais devant la porte du jardin, elle s'arrête net. Les mains toutes blanches sur la canne.", "marque": "indice" }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "mr", "humeur": "rassure", "texte": "Les mains sur la canne, devant une porte… Moi, j'ai mis des années à regarder les mains des gens." }
+      ]
+    },
+    {
+      "jeu": "scene",
+      "titre": "Cette nuit-là",
+      "fonction": "écouter",
+      "indice": "Germaine est restée deux heures par terre la nuit de sa chute. Elle a peur de retomber, et peur de le dire.",
+      "scene": {
+        "titre": "La porte du jardin",
+        "decor": "domicile",
+        "patient": "germaine",
+        "phrase": "Le pansement est fini. Germaine fixe la porte du jardin, la main serrée sur le drap.",
+        "patientDit": "Ne le dites pas à ma fille, hein. Elle veut me mettre en maison. Si elle sait, c'est fini.",
+        "choix": [
+          { "texte": "La rassurer : sa fille veut son bien. Puis ranger la mallette", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Germaine hoche la tête et remonte le drap jusqu'au menton.", "replique": "Oui, oui. Tout le monde veut mon bien.", "piste": "Elle a failli parler. Le secret reste dans la chambre." },
+          { "texte": "M'asseoir et lui demander ce qu'elle a peur qu'on sache", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Germaine raconte : 22 h, le renard, la lampe qui s'éteint, la chute devant le poulailler. Deux heures dans l'herbe mouillée.", "replique": "J'ai crié. Pompon a aboyé. Marcel est venu en pyjama. À l'hôpital, je n'ai rien dit : j'avais honte.", "piste": "Ce n'est pas sa jambe qui la cloue au lit. C'est la nuit dans l'herbe." },
+          { "texte": "Lui proposer d'en parler avec Marcel, le voisin qui l'a trouvée", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Marcel passe le soir même. Il raconte la nuit à sa façon, Germaine le corrige, ils finissent presque par en rire.", "replique": "Il a gardé mes poules cinq jours. Et il ne m'a rien demandé, lui.", "piste": "Celui qui l'a relevée détenait l'autre moitié de l'histoire." }
+        ],
+        "questionMiroir": "Et toi, quand un patient ne fait plus ce qu'il pourrait faire, tu cherches quoi en premier : une cause ou une peur ?",
+        "capsule": "emotions",
+        "apres": "Germaine est tombée en allant fermer le poulailler, de nuit. Deux heures au sol, dans le froid. Depuis, la porte du jardin lui fait peur, et elle n'ose pas le dire."
+      },
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "Deux heures au sol, et personne ne le savait. Ni la lettre de sortie, ni sa fille. Juste Marcel et Pompon.", "marque": "rebondissement" },
+        { "decor": "voiture", "qui": "mr", "humeur": "triste", "texte": "J'ai connu un monsieur qui ne quittait plus son fauteuil après une nuit par terre. Personne ne lui avait demandé combien de temps il y était resté." }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "La réunion dans la cuisine",
+      "fonction": "coordonner",
+      "indice": "Le kiné, la médecin, le voisin, sa fille et toi : chacun a pris une part de la nuit du poulailler.",
+      "avant": [
+        { "decor": "domicile", "qui": "kine", "humeur": "content", "texte": "Je lui apprends à se relever du sol, pas à pas, sur le tapis du salon. Quand on sait se relever, on a moins peur de tomber.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "medecin", "humeur": "rassure", "texte": "Je vois avec l'assistante sociale pour une téléassistance. Un médaillon au cou. Plus jamais deux heures seule dans l'herbe.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "voisin", "humeur": "content", "texte": "Et le poulailler ? Je pose une porte automatique. Elle se ferme toute seule à la nuit. Le renard n'a qu'à bien se tenir.", "marque": "resolution" }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "fille", "humeur": "triste", "texte": "Maman… l'EHPAD, c'était ma peur à moi. Pas un projet. J'avais peur du téléphone qui sonne la nuit.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "germaine", "humeur": "content", "texte": "Alors je n'irai plus au poulailler la nuit. Mais le jour, personne ne m'en empêchera." }
+      ]
+    }
+  ],
+  "denouement": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "Trois semaines plus tard, jeudi, 9 h. Germaine traverse la cour avec sa canne, le médaillon sous son gilet. Pompon ouvre la marche." },
+    { "decor": "domicile", "qui": "germaine", "humeur": "content", "texte": "Six œufs pour vous, les plus gros. Marcel m'emmène au marché. On y va doucement, au pas de Pompon." },
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "Dans la boîte à œufs, une carte : « Merci d'avoir demandé ce qui s'était passé cette nuit-là. Germaine. »" },
+    { "decor": "voiture", "qui": "mr", "humeur": "content", "texte": "« Chute mécanique. » Deux mots sur la lettre. Moi aussi, longtemps, je me suis contenté des deux mots." }
+  ],
+  "messages": [
+    "La lettre de sortie raconte la chute. La patiente, elle, raconte la nuit.",
+    "La peur ne se voit ni sur une radio ni dans une prise de sang. Elle s'entend quand on s'assoit.",
+    "Personne n'avait la réponse seul : le kiné, la médecin, le voisin, sa fille et toi en aviez chacun un morceau."
+  ],
+  "capsule": { "notion": "ecoute", "question": "equipe-01", "pourquoi": "C'est en s'asseyant et en se taisant qu'on a entendu la nuit du poulailler, que ni la radio ni le bilan ne montraient." }
+}

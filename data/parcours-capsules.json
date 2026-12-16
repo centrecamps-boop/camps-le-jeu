@@ -1,0 +1,113 @@
+{
+ "aide": "Prompt 41 : le parcours pédagogique (une station tous les 5 niveaux) : mot mêlé (avant) → capsule vidéo → mots croisés (après). « video » = nom du fichier dans public/videos/capsules/ (sans .mp4), ou null tant que la vidéo n'est pas prête : la capsule et les mots croisés restent « bientôt ». Thèmes provisoires tirés du corpus CAMPS / Serenity : Samuel les remplace par ceux de ses capsules.",
+ "stations": [
+  { "id": "f01", "apres": 5, "theme": "Les quatre émotions", "accroche": "Peur, colère, tristesse, sérénité : chacune a quelque chose à te dire.", "video": null,
+    "meles": ["PEUR", "COLERE", "TRISTESSE", "SERENITE", "BESOIN", "SIGNAL"],
+    "croises": [
+      { "mot": "PEUR", "def": "Le signal d’un danger : elle demande de la sécurité" },
+      { "mot": "COLERE", "def": "Une règle a été bafouée : elle réclame justice" },
+      { "mot": "TRISTESSE", "def": "Elle dit une perte : de sens, de rôle, de reconnaissance" },
+      { "mot": "SERENITE", "def": "Traverser ses émotions sans être gouverné par elles" },
+      { "mot": "BESOIN", "def": "Ce que chaque émotion cherche à protéger" }
+    ] },
+  { "id": "f02", "apres": 10, "theme": "Les drivers", "accroche": "Ces petites voix qui te poussent… et parfois t’épuisent.", "video": null,
+    "meles": ["PARFAIT", "FORT", "PLAISIR", "EFFORTS", "DEPECHE", "PERMIS"],
+    "croises": [
+      { "mot": "PARFAIT", "def": "Sois ___ : l’erreur devient interdite" },
+      { "mot": "FORT", "def": "Sois ___ : ne rien montrer, tout porter" },
+      { "mot": "PLAISIR", "def": "Fais ___ : dire oui pour être aimé" },
+      { "mot": "EFFORTS", "def": "Fais des ___ : le chemin compte plus que l’arrivée" },
+      { "mot": "DEPECHE", "def": "___-toi : toujours plus vite, jamais assez" }
+    ] },
+  { "id": "f03", "apres": 15, "theme": "Le triangle de Karpman", "accroche": "Sauveur, victime, persécuteur : on y entre sans s’en rendre compte.", "video": null,
+    "meles": ["SAUVEUR", "VICTIME", "ROLES", "JEU", "TRIANGLE", "ADULTE"],
+    "croises": [
+      { "mot": "SAUVEUR", "def": "Il aide sans qu’on le lui demande… et s’épuise" },
+      { "mot": "VICTIME", "def": "Elle attend que quelqu’un la tire de là" },
+      { "mot": "TRIANGLE", "def": "La figure de Karpman, à trois pointes" },
+      { "mot": "ADULTE", "def": "L’état du Moi qui permet de sortir du triangle" },
+      { "mot": "ROLES", "def": "Ils tournent : on passe de l’un à l’autre" }
+    ] },
+  { "id": "f04", "apres": 20, "theme": "L’estime de soi", "accroche": "Trois piliers : ce que tu es, ce que tu montres, ce que tu fais.", "video": null,
+    "meles": ["AMOUR", "IMAGE", "CONFIANCE", "ETRE", "PARAITRE", "FAIRE"],
+    "croises": [
+      { "mot": "AMOUR", "def": "___ de soi : s’accepter pour ce qu’on est" },
+      { "mot": "IMAGE", "def": "___ de soi : comment je crois qu’on me voit" },
+      { "mot": "CONFIANCE", "def": "___ en soi : se savoir capable d’agir" },
+      { "mot": "PARAITRE", "def": "L’image de soi touche au ___" },
+      { "mot": "FAIRE", "def": "La confiance en soi touche au ___" }
+    ] },
+  { "id": "f05", "apres": 25, "theme": "Les croyances limitantes", "accroche": "« Je dois tout gérer seul. » Vraiment ?", "video": null,
+    "meles": ["CROYANCE", "OCCASION", "PREUVE", "DOUTE", "EMOTION", "IDEE"],
+    "croises": [
+      { "mot": "CROYANCE", "def": "Une idée tenue pour vraie, qui guide sans qu’on la voie" },
+      { "mot": "OCCASION", "def": "Le premier temps de la grille : ce qui s’est passé" },
+      { "mot": "PREUVE", "def": "Ce qu’on cherche pour confronter une croyance" },
+      { "mot": "DOUTE", "def": "Le début de la confrontation" },
+      { "mot": "EMOTION", "def": "Ce que la croyance déclenche dans le corps" }
+    ] },
+  { "id": "f06", "apres": 30, "theme": "Le modèle d’Hudson", "accroche": "Élan, déclin, marasme, renouveau : et toi, tu en es où ?", "video": null,
+    "meles": ["ELAN", "DECLIN", "MARASME", "RENOUVEAU", "CYCLE", "SENS"],
+    "croises": [
+      { "mot": "ELAN", "def": "La phase où tout avance" },
+      { "mot": "DECLIN", "def": "On s’agite, sans avancer" },
+      { "mot": "MARASME", "def": "Le vide apparent : en réalité, une incubation" },
+      { "mot": "CYCLE", "def": "Pour Hudson, la vie adulte en est un" },
+      { "mot": "RENOUVEAU", "def": "Ce que la phase d’intégration apporte" }
+    ] },
+  { "id": "f07", "apres": 35, "theme": "La méthode SOPA", "accroche": "Quand ça monte : stop. Et après ?", "video": null,
+    "meles": ["STOP", "OBSERVER", "PROBLEME", "ANALYSER", "ACCEPTER", "PAUSE"],
+    "croises": [
+      { "mot": "STOP", "def": "S : on s’arrête" },
+      { "mot": "OBSERVER", "def": "O : regarder ce qui se passe, dedans et dehors" },
+      { "mot": "PROBLEME", "def": "P : nommer ce qui coince" },
+      { "mot": "ACCEPTER", "def": "A : faire de la place à ce qui est" },
+      { "mot": "PAUSE", "def": "Trois minutes de ___ peuvent tout changer" }
+    ] },
+  { "id": "f08", "apres": 40, "theme": "La communication non violente", "accroche": "Dire ce qui ne va pas, sans que l’autre se ferme.", "video": null,
+    "meles": ["FAIT", "SENTIMENT", "BESOIN", "DEMANDE", "ECOUTE", "EMPATHIE"],
+    "croises": [
+      { "mot": "SENTIMENT", "def": "Ce que je ressens, sans accuser" },
+      { "mot": "BESOIN", "def": "Ce qui est vivant en moi derrière l’émotion" },
+      { "mot": "DEMANDE", "def": "Concrète, réalisable, négociable" },
+      { "mot": "EMPATHIE", "def": "Accueillir l’autre sans chercher à le réparer" },
+      { "mot": "ECOUTE", "def": "Le premier soin de la relation" }
+    ] },
+  { "id": "f09", "apres": 45, "theme": "L’épuisement professionnel", "accroche": "Le corps prévient toujours. On l’écoute rarement.", "video": null,
+    "meles": ["EPUISEMENT", "CYNISME", "FATIGUE", "LIMITE", "REPOS", "SIGNAL"],
+    "croises": [
+      { "mot": "EPUISEMENT", "def": "La première dimension du burn-out selon Maslach" },
+      { "mot": "CYNISME", "def": "Quand on met de la distance avec les patients" },
+      { "mot": "LIMITE", "def": "Savoir la poser, c’est se protéger" },
+      { "mot": "REPOS", "def": "Il se prévoit, il ne se mérite pas" },
+      { "mot": "SIGNAL", "def": "Le corps en envoie bien avant l’effondrement" }
+    ] },
+  { "id": "f10", "apres": 50, "theme": "Les niveaux logiques", "accroche": "Changer de service, ou changer de regard ?", "video": null,
+    "meles": ["MISSION", "IDENTITE", "CROYANCE", "CAPACITE", "ACTION", "CADRE"],
+    "croises": [
+      { "mot": "MISSION", "def": "Le niveau le plus haut : pour quoi je suis là" },
+      { "mot": "IDENTITE", "def": "Qui je suis, au-delà de ce que je fais" },
+      { "mot": "CAPACITE", "def": "Ce que je sais faire" },
+      { "mot": "CADRE", "def": "L’environnement : où, quand, avec qui" },
+      { "mot": "ACTION", "def": "Le comportement : ce que je fais" }
+    ] },
+  { "id": "f11", "apres": 55, "theme": "Le sens", "accroche": "Pourquoi as-tu choisi ce métier ?", "video": null,
+    "meles": ["SENS", "VALEUR", "LIBERTE", "CHOIX", "POURQUOI", "ELAN"],
+    "croises": [
+      { "mot": "SENS", "def": "Selon Frankl, il aide à traverser l’épreuve" },
+      { "mot": "LIBERTE", "def": "La dernière qui reste : choisir son attitude" },
+      { "mot": "VALEUR", "def": "Ce qui compte pour moi, et me guide" },
+      { "mot": "CHOIX", "def": "Entre ce qui arrive et ma réponse, il y a un espace : le ___" },
+      { "mot": "POURQUOI", "def": "Sinek : toujours commencer par lui" }
+    ] },
+  { "id": "f12", "apres": 60, "theme": "L’assertivité", "accroche": "Dire non, sans fuir et sans attaquer.", "video": null,
+    "meles": ["AFFIRMER", "RESPECT", "NON", "FUITE", "ATTAQUE", "ECOUTE"],
+    "croises": [
+      { "mot": "LIMITE", "def": "La poser, et dire non sans se justifier" },
+      { "mot": "FUITE", "def": "La posture qui évite le conflit" },
+      { "mot": "ATTAQUE", "def": "La posture qui écrase l’autre" },
+      { "mot": "RESPECT", "def": "De soi et de l’autre, en même temps" },
+      { "mot": "AFFIRMER", "def": "___ son besoin, calmement" }
+    ] }
+ ]
+}

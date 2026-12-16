@@ -1,0 +1,198 @@
+{
+ "aide": "Scènes de soin (prompt 11) : une incohérence du système, 3 réactions, l'effet sur le patient, la question miroir de Mr CAMPS. Tout est « v1 à valider ». Pour ajouter une histoire de Samuel : copier un bloc, mettre \"origine\": \"samuel\" (elle passera devant les scènes RETEX du même patient). Types de choix : subir · agir · lien (lien = +1 café d'équipe). Humeur du patient après le choix : inquiet · rassure · content. « source » sert à la traçabilité, elle n'est jamais affichée en jeu.",
+ "statut": "v1 à valider",
+ "scenes": [
+  {
+   "id": "A1", "origine": "retex", "famille": "attente", "patient": "germaine", "etape": 1,
+   "titre": "Retour des urgences",
+   "decor": "germaine", "elements": ["brancard", "horloge"],
+   "phrase": "Neuf heures sur un brancard pour une radio de quatre minutes.",
+   "patientDit": "Ils ont été gentils, hein. Mais je n'ai rien mangé depuis ce matin, et personne n'a regardé ma jambe.",
+   "choix": [
+    {"texte": "Faire le soin vite : c'est comme ça partout", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Le pansement est refait. Germaine regarde la fenêtre.", "replique": "Bon. Vous aussi, vous êtes pressé.", "piste": "Le soin est fait. La journée de Germaine, elle, reste sur la table."},
+    {"texte": "M'asseoir deux minutes, l'écouter, puis faire le soin", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Germaine raconte le brancard, le couloir, la voisine de box. Ses épaules redescendent.", "replique": "Ça fait du bien de le dire à quelqu'un qui s'assoit.", "piste": "Deux minutes assis valent souvent dix minutes debout."},
+    {"texte": "Appeler sa fille pour qu'elle passe ce soir", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Sa fille arrive avec une soupe. Germaine sort les photos des petits-enfants.", "replique": "Vous avez appelé ma fille ? Alors je vais mettre la nappe.", "piste": "Le soin continue après ton départ quand tu passes le relais."}
+   ],
+   "questionMiroir": "Quand un patient revient épuisé par le système, qu'est-ce que tu lui donnes en premier : ton soin ou ton écoute ?",
+   "capsule": "ecoute",
+   "apres": "Germaine a mangé, sa plaie est propre, et sa fille passe le dimanche. La radio, elle, était normale.",
+   "source": "A1 — DREES, enquêtes Urgences 2013-2023 (Études et Résultats n° 1373, 2026)"
+  },
+  {
+   "id": "B2", "origine": "retex", "famille": "infos", "patient": "germaine", "etape": 2,
+   "titre": "La date de naissance",
+   "decor": "germaine", "elements": ["papiers"],
+   "phrase": "Sixième personne de la journée à lui demander sa date de naissance.",
+   "patientDit": "Toujours la même que tout à l'heure, mon petit. Le 3 mars. Ça n'a pas bougé depuis ce matin.",
+   "choix": [
+    {"texte": "La redemander sans rien dire : c'est la règle", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Germaine répond, soupire, et se tait pour le reste du soin.", "replique": "Vous allez me la demander encore demain ?", "piste": "La règle est respectée. Le sourire, un peu moins."},
+    {"texte": "La redemander en expliquant pourquoi", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "« C'est pour ne jamais vous confondre. » Germaine hoche la tête.", "replique": "Ah, c'est pour moi. Alors je vous la redis avec plaisir.", "piste": "Une règle expliquée devient une attention."},
+    {"texte": "La redemander avec le sourire, et lui demander ce qu'elle aimerait qu'on sache d'elle", "type": "agir", "humeur": "content", "cafes": 0, "effet": "Germaine parle de son marché du jeudi, de ses œufs, de son chien Pompon.", "replique": "On ne me l'avait jamais demandé. Notez : je déteste le café tiède.", "piste": "Une même question peut fermer une porte ou en ouvrir une."}
+   ],
+   "questionMiroir": "Une même question peut être une corvée ou un soin. Qu'est-ce qui fait la différence dans ta voix ?",
+   "capsule": "question",
+   "apres": "Dans le dossier, une ligne de plus : « Café chaud. Marché le jeudi. Pompon. » Tout le monde la lit.",
+   "source": "B2 — témoignages publics (Healthy Debate) ; article d'un éditeur de logiciel hospitalier (Galeon)"
+  },
+  {
+   "id": "A3", "origine": "retex", "famille": "attente", "patient": "josiane", "etape": 1,
+   "titre": "Trois semaines d'attente",
+   "decor": "josiane", "elements": ["horloge", "telephone"],
+   "phrase": "Trois semaines pour un rendez-vous. Aux urgences, on lui a dit de « voir son médecin ».",
+   "patientDit": "J'ai fait le tour, et je suis revenue au point de départ. Comme au jeu de l'oie, mais sans les dés.",
+   "choix": [
+    {"texte": "Soupirer avec elle", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Vous soupirez à deux. C'est sincère. Le rendez-vous, lui, est toujours dans trois semaines.", "replique": "Au moins, on est d'accord.", "piste": "Partager la colère soulage un moment. Ça n'ouvre pas encore de porte."},
+    {"texte": "L'aider à préparer ses questions pour le rendez-vous", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Dans le carnet à fleurs, une page « Mes questions ». Josiane en écrit sept.", "replique": "Cette fois, je ne repartirai pas sans mes réponses.", "piste": "Quand on ne raccourcit pas l'attente, on peut la rendre utile."},
+    {"texte": "En parler en réunion pluripro pour trouver un raccourci", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Le médecin traitant appelle lui-même le spécialiste. Rendez-vous jeudi.", "replique": "Jeudi ? Vous avez fait comment ? Non, ne dites rien, je vous crois.", "piste": "Seul, tu es un guichet de plus. À plusieurs, vous devenez un chemin."}
+   ],
+   "questionMiroir": "Le parcours est un labyrinthe. Qu'est-ce que tu fais, toi, pour être un fil d'Ariane et pas un mur de plus ?",
+   "capsule": "aider",
+   "apres": "Josiane a vu le spécialiste avec ses sept questions. Elle adapte maintenant ses doses à ses repas.",
+   "source": "A3 — reportages Europe 1 ; baromètre France Assos Santé de l'accès aux soins (2026)"
+  },
+  {
+   "id": "C3", "origine": "retex", "famille": "paperasse", "patient": "josiane", "etape": 2,
+   "titre": "La case qui n'existe pas",
+   "decor": "josiane", "elements": ["papiers"],
+   "phrase": "Josiane a besoin d'aide pour son capteur. Le logiciel répond : « Acte non référencé ».",
+   "patientDit": "Le petit rond sur le bras, là. Je n'ose pas le changer toute seule. C'est grave, si ça ne se cote pas ?",
+   "choix": [
+    {"texte": "Ne pas le faire : ce n'est pas prévu", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Josiane garde son vieux capteur deux jours de trop. Les chiffres font n'importe quoi.", "replique": "Je vais regarder une vidéo sur internet, alors.", "piste": "Le logiciel a raison sur la case. Josiane avait raison sur le besoin."},
+    {"texte": "Le faire sans rien dire, comme toujours", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Le capteur est posé. Personne ne saura jamais que ça a pris un quart d'heure.", "replique": "Merci. Vous êtes une fée.", "piste": "Le soin est fait. Le travail, lui, reste invisible."},
+    {"texte": "Le faire, le noter, et le faire remonter pour que ça change", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Capteur posé, ligne dans le dossier, message aux représentants de la profession. Josiane apprend à le changer seule.", "replique": "La prochaine fois, c'est moi qui le pose. Vous me regarderez.", "piste": "Rendre visible, c'est aussi protéger celles et ceux qui viendront après toi."}
+   ],
+   "questionMiroir": "Le travail invisible : est-ce que tu le rends visible, ou est-ce que tu t'épuises en silence ?",
+   "capsule": "reconnaissance",
+   "apres": "Josiane change son capteur seule. Elle a même expliqué la manœuvre à sa sœur.",
+   "source": "C3 — questions écrites à l'Assemblée nationale sur les infirmiers libéraux (2024)"
+  },
+  {
+   "id": "B1", "origine": "retex", "famille": "infos", "patient": "lucie", "etape": 1,
+   "titre": "Le retour du vendredi",
+   "decor": "lucie", "elements": ["lettre-sortie", "horloge"],
+   "phrase": "Vendredi, 18 h : Lucie est rentrée. Sa lettre de sortie arrivera… mardi.",
+   "patientDit": "On m'a dit « l'infirmière saura ». Vous savez, vous ?",
+   "choix": [
+    {"texte": "Ne rien faire sans ordonnance : on verra lundi", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Lucie passe le week-end à surveiller son pansement à la lampe de poche.", "replique": "Lundi. D'accord. Je vais compter les heures, alors.", "piste": "La prudence est juste. Le week-end de Lucie, lui, est long."},
+    {"texte": "Appeler le service pour les consignes, et noter l'appel", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "L'infirmière du service répond, donne les consignes. Tout est noté, daté.", "replique": "Ah, donc quelqu'un savait. Ouf.", "piste": "Un appel tracé vaut mieux qu'une lettre qui voyage."},
+    {"texte": "Joindre le médecin traitant, et proposer au service une fiche de liaison", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Ordonnance faxée dans l'heure. Le service adopte la fiche pour les prochaines sorties.", "replique": "Les prochains patients ne sauront pas que c'est grâce à moi. Mais moi, je saurai.", "piste": "Quand tu crées le lien une fois, il sert à tous ceux qui suivent."}
+   ],
+   "questionMiroir": "Quand une info manque, est-ce que tu subis, est-ce que tu râles, ou est-ce que tu crées le lien ?",
+   "capsule": "equipe",
+   "apres": "Lucie a ses ordonnances. Ses enfants ont fait un calendrier pour cocher les jours d'injection.",
+   "source": "B1 — décret n° 2016-995 ; HAS, indicateur QLS ; travaux sur la transition des soins (Université de Lausanne)"
+  },
+  {
+   "id": "C2", "origine": "retex", "famille": "paperasse", "patient": "lucie", "etape": 2,
+   "titre": "Le bonjour d'abord",
+   "decor": "lucie", "elements": ["papiers"],
+   "phrase": "Carte, ordonnance, attestation, complémentaire santé (qui a changé) : tout à scanner avant de dire bonjour.",
+   "patientDit": "Bonjour quand même ! Enfin, si vous avez le temps.",
+   "choix": [
+    {"texte": "Scanner d'abord, dire bonjour après", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Le lecteur bipe quatre fois. Lucie attend, debout, dans l'entrée.", "replique": "Je peux m'asseoir, ou il faut aussi me scanner ?", "piste": "La machine est contente. Lucie, un peu moins."},
+    {"texte": "Dire bonjour, la regarder, puis faire les papiers", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Trente secondes pour elle. Elle dit qu'elle a mal dormi. Les papiers attendent sans se plaindre.", "replique": "Ça va mieux quand on commence par là.", "piste": "Les papiers ne s'envolent pas. La confiance, si."},
+    {"texte": "Lui expliquer ce qu'on fait, et l'aider à tout ranger pour la prochaine fois", "type": "agir", "humeur": "content", "cafes": 0, "effet": "Une pochette « Infirmière » sur le frigo. La prochaine fois : dix secondes.", "replique": "Une pochette ! Je suis organisée, maintenant. Mon mari ne va pas me reconnaître.", "piste": "Ranger ensemble, c'est gagner du temps pour l'humain, la prochaine fois."}
+   ],
+   "questionMiroir": "Les trente premières secondes chez un patient : elles sont pour lui ou pour la machine ?",
+   "capsule": "presence",
+   "apres": "La pochette est sur le frigo. Les trente premières secondes sont pour Lucie.",
+   "source": "C2 — témoignage d'une infirmière à domicile, Le Spécialiste (Belgique)"
+  },
+  {
+   "id": "B4", "origine": "retex", "famille": "infos", "patient": "henri-paulette", "etape": 1,
+   "titre": "Le pilulier en double",
+   "decor": "henri-paulette", "elements": ["pilulier"],
+   "phrase": "Dans le pilulier d'Henri : l'ancien traitement ET le nouveau. Le pharmacien n'était pas au courant.",
+   "patientDit": "Paulette : « Je les ai tous mis. Dans le doute. C'est bien, non ? »",
+   "choix": [
+    {"texte": "Refaire le pilulier comme d'habitude", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Le pilulier est joli. Le doute, lui, reste dans la boîte.", "replique": "Paulette : « Vous êtes sûre ? Parce que moi, je ne le suis plus. »", "piste": "L'habitude rassure. Elle ne vérifie rien."},
+    {"texte": "Appeler le pharmacien pour vérifier ensemble", "type": "lien", "humeur": "rassure", "cafes": 1, "effet": "Le pharmacien compare les deux ordonnances. Deux comprimés retirés.", "replique": "Paulette : « Deux de moins ? Henri, tu entends, tu es en promotion. »", "piste": "Un appel de cinq minutes, et le doute change de camp."},
+    {"texte": "Organiser un point à trois avec le médecin et le pharmacien", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Point à trois au téléphone. Une seule liste, à jour, scotchée sur le placard.", "replique": "Henri : « Une seule liste. Comme au service militaire. J'aime bien. »", "piste": "À trois, on ne se partage pas le travail : on se partage la sécurité."}
+   ],
+   "questionMiroir": "Quand tu doutes, est-ce que tu oses appeler, ou est-ce que tu as peur de déranger ?",
+   "capsule": "drivers",
+   "apres": "Une seule liste sur le placard. Henri tremble moins, Paulette dort mieux.",
+   "source": "B4 — HAS, checklist de sortie d'hospitalisation supérieure à 24 h"
+  },
+  {
+   "id": "A4", "origine": "retex", "famille": "attente", "patient": "henri-paulette", "etape": 2,
+   "titre": "« On vous rappelle »",
+   "decor": "henri-paulette", "elements": ["telephone", "horloge"],
+   "phrase": "Dix jours qu'Henri attend qu'on le rappelle pour une date d'examen. Paulette garde le téléphone dans sa poche, même la nuit.",
+   "patientDit": "Paulette : « Il a sonné une fois. C'était pour une isolation des combles. »",
+   "choix": [
+    {"texte": "« Ils vont rappeler »", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Paulette hoche la tête. Le téléphone retourne dans sa poche.", "replique": "Paulette : « Oui. Ils vont rappeler. Ça fait dix jours qu'ils vont rappeler. »", "piste": "Dire « ça va s'arranger » rassure celui qui le dit."},
+    {"texte": "Appeler avec eux, sur haut-parleur", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Musique d'attente, deux transferts, et une date. Paulette applaudit.", "replique": "Henri : « Mardi 9 h. Je n'ai rien compris, mais c'est mardi. »", "piste": "Faire avec, plutôt que faire à la place : ils sauront le refaire."},
+    {"texte": "Noter la démarche dans le cahier de liaison pour que toute l'équipe suive", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Le kiné relance le lendemain. L'aide à domicile note la date en gros sur le calendrier.", "replique": "Paulette : « Toute l'équipe sait ? Alors je peux poser le téléphone. »", "piste": "Une démarche suivie par l'équipe ne dépend plus d'une seule mémoire."}
+   ],
+   "questionMiroir": "Et toi, combien de « je vous rappelle » as-tu en attente ?",
+   "capsule": "depend",
+   "apres": "L'examen est fait. Paulette a rangé le téléphone dans le tiroir, la nuit.",
+   "source": "A4 — enquête flash France Assos Santé, crise de l'hôpital (2022)"
+  },
+  {
+   "id": "B3", "origine": "retex", "famille": "infos", "patient": "henri-paulette", "etape": 3,
+   "titre": "Le cahier de liaison",
+   "decor": "henri-paulette", "elements": ["cahier-liaison"],
+   "phrase": "Le kiné a écrit « attention, chute ce matin » dans le cahier. Le soir, personne ne l'a ouvert.",
+   "patientDit": "Henri : « Je suis tombé, mais avec élégance. Paulette n'a rien vu. Enfin, elle a tout vu. »",
+   "choix": [
+    {"texte": "Chacun son métier", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Le soin du soir se passe bien. Le bleu sur la hanche d'Henri, personne ne le regarde.", "replique": "Paulette : « Il fallait le dire à qui, alors ? »", "piste": "Chacun son métier, oui. Mais un seul patient."},
+    {"texte": "Lire le cahier avant chaque soin", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Tu lis, tu regardes la hanche, tu adaptes le lever. Henri se sent surveillé, dans le bon sens.", "replique": "Henri : « Vous avez lu le cahier ? C'est le kiné qui va être content. »", "piste": "Trente secondes de lecture, et toute l'équipe entre avec toi."},
+    {"texte": "Proposer une réunion de 15 minutes avec le kiné et l'aide à domicile", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Quinze minutes, un café, un plan : barre d'appui, lever accompagné, cahier lu à chaque passage.", "replique": "Paulette : « Une réunion chez nous ? Je fais un gâteau. »", "piste": "Quinze minutes ensemble évitent des heures de rattrapage, chacun de son côté."}
+   ],
+   "questionMiroir": "Ton équipe, elle s'arrête à ton cabinet, ou elle va jusqu'au kiné, à l'aide à domicile et à la famille ?",
+   "capsule": "rituels",
+   "apres": "Le lit médicalisé arrive la semaine suivante. Tout le monde lit le cahier, même le petit-fils.",
+   "source": "B3 — mémoire sur la coordination par l'infirmier libéral des sorties d'hospitalisation (2012)"
+  },
+  {
+   "id": "A2", "origine": "retex", "famille": "attente", "patient": "bernard", "etape": 1,
+   "titre": "Convoqué à 8 h",
+   "decor": "bernard", "elements": ["horloge"],
+   "phrase": "Bilan à jeun, convocation à 8 h. Bernard est passé à 15 h.",
+   "patientDit": "Sept heures à jeun. Même mes vaches, je ne les fais pas attendre comme ça.",
+   "choix": [
+    {"texte": "Rien : ce n'est pas mon problème", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Le prochain bilan est dans trois mois. Bernard dit qu'il n'ira pas.", "replique": "La prochaine fois, je reste au pré.", "piste": "Ce n'est pas ton problème. Mais c'est un peu ton patient."},
+    {"texte": "Lui conseiller de prendre de quoi manger et de demander l'heure réelle", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Bernard prépare un sac : une pomme, un livre, ses comprimés du matin à part.", "replique": "Un pique-nique à l'hôpital. Je vais leur apprendre la vie.", "piste": "Préparer quelqu'un à attendre, c'est déjà prendre soin."},
+    {"texte": "Appeler le service la veille pour savoir ce qu'il peut prendre", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Le service répond : traitement du matin autorisé avec un verre d'eau, passage prévu vers 11 h.", "replique": "11 h ? Ils m'ont donné une heure ? Vous connaissez du monde, vous.", "piste": "Un coup de fil la veille économise une journée entière à quelqu'un."}
+   ],
+   "questionMiroir": "Toi aussi, tu donnes des heures de passage. Est-ce qu'elles sont tenues ? Et quand tu es en retard, est-ce que tu préviens ?",
+   "capsule": "place",
+   "apres": "Le bilan est fait. Le médecin adapte le traitement dans l'heure : pas d'hospitalisation.",
+   "source": "A2 — livrets d'accueil publics d'hôpitaux de jour"
+  },
+  {
+   "id": "C4", "origine": "retex", "famille": "paperasse", "patient": "bernard", "etape": 2,
+   "titre": "Le mot du spécialiste",
+   "decor": "bernard", "elements": ["lettre-sortie"],
+   "phrase": "Cinq minutes de consultation, et un nouveau mot que Bernard n'a pas compris.",
+   "patientDit": "Il a dit « fraction d'éjection ». J'ai dit oui. Je n'ai pas osé dire que je ne savais pas ce que c'était.",
+   "choix": [
+    {"texte": "« Demandez à votre médecin »", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Bernard range le papier dans le tiroir à factures. Il n'en parlera plus.", "replique": "Mon médecin, je le vois dans six semaines.", "piste": "Renvoyer est juste. Renvoyer seul, c'est laisser le mot faire peur six semaines."},
+    {"texte": "Expliquer avec des mots simples ce que je sais, sans dépasser mon rôle", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Une pompe, une force, un pourcentage. Bernard dessine un cœur sur le dos de l'enveloppe.", "replique": "Ah, c'est la force de la pompe. Ça, je comprends, j'ai un puits.", "piste": "Deux minutes de mots simples, et le mot ne fait plus peur."},
+    {"texte": "Expliquer, et l'aider à écrire ses questions pour la prochaine fois", "type": "agir", "humeur": "content", "cafes": 0, "effet": "Trois questions sur une fiche, glissée dans le carnet de pesée.", "replique": "La prochaine fois, c'est moi qui pose les questions. Il va voir.", "piste": "Quand le système va vite, tu peux aider le patient à reprendre la parole."}
+   ],
+   "questionMiroir": "Quand le système va trop vite, est-ce que toi, tu peux ralentir deux minutes ?",
+   "capsule": "patience",
+   "apres": "Bernard est revenu de sa consultation suivante avec ses trois réponses, et un traitement simplifié.",
+   "source": "C4 — enquête flash France Assos Santé (2022)"
+  },
+  {
+   "id": "C1", "origine": "retex", "famille": "paperasse", "patient": "bernard", "etape": 3,
+   "titre": "Le merci de 20 h 40",
+   "decor": "bernard", "elements": ["telephone", "papiers"],
+   "phrase": "20 h 40. La tournée est finie depuis une heure. La télétransmission tourne encore. Le téléphone sonne.",
+   "patientDit": "Allô ? C'est Bernard. Je voulais juste vous dire merci. C'est tout. Bonne soirée.",
+   "choix": [
+    {"texte": "Laisser sonner : j'ai la paperasse", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Le message tombe sur le répondeur. Tu l'écouteras demain, entre deux factures.", "replique": "(répondeur) … voilà, c'était pour dire merci. Bon. Au revoir.", "piste": "La paperasse attend toujours. Un merci, parfois, ne rappelle pas."},
+    {"texte": "Décrocher deux minutes", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Deux minutes. Bernard raconte ses vaches. Tu raccroches en souriant.", "replique": "Je ne vous dérange pas, au moins ? Non ? Bon. Merci, alors.", "piste": "Deux minutes de merci rechargent plus qu'une heure de télétransmission."},
+    {"texte": "Décrocher, et demain bloquer un créneau fixe pour l'administratif", "type": "agir", "humeur": "content", "cafes": 0, "effet": "Mardi et vendredi, 14 h-15 h : paperasse. Le soir, le téléphone sonne pour les bonnes raisons.", "replique": "Vous avez l'air reposé, vous. Ça vous va bien.", "piste": "Ton temps, si tu ne le ranges pas, d'autres le rangent pour toi."}
+   ],
+   "questionMiroir": "Ton temps, qui le décide : toi, ou ce qui crie le plus fort ?",
+   "capsule": "sas",
+   "apres": "Bernard remonte voir ses vaches tous les matins. Il connaît ses signes d'alerte, et il sait qui appeler.",
+   "source": "C1 — baromètre La Ruche 2026 sur le temps administratif des infirmières libérales"
+  }
+ ]
+}

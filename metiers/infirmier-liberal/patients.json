@@ -1,0 +1,212 @@
+{
+ "patients": [
+  {
+   "id": "germaine",
+   "nom": "Germaine",
+   "age": 86,
+   "image": "idel-patient-germaine",
+   "imageAutonomie": "idel-patient-germaine-autonomie",
+   "presentation": "Germaine vit seule dans sa ferme, au bout d'un chemin. Un ulcère à la jambe l'empêche d'aller au marché du village, son grand plaisir du jeudi.",
+   "etapes": [
+    {
+     "titre": "Le premier pansement",
+     "cout": 1,
+     "texte": "Tu nettoies la plaie, tu poses le pansement. Germaine te montre les photos de ses petits-enfants pendant ce temps."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "La douleur se calme",
+     "cout": 1,
+     "texte": "Avec le médecin, vous adaptez l'antidouleur. Germaine dort enfin une nuit entière."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Les bas de contention",
+     "cout": 1,
+     "texte": "Le pharmacien prend les mesures, tu lui montres comment les enfiler avec l'enfile-bas. Elle y arrive au troisième essai."
+    },
+    {
+     "titre": "La plaie se referme",
+     "cout": 2,
+     "texte": "Semaine après semaine, la plaie rétrécit. Germaine mesure elle-même les progrès avec un double décimètre."
+    },
+    {
+     "titre": "Le marché du jeudi",
+     "cout": 2,
+     "texte": "Germaine retourne au marché à pied, avec sa canne et son panier. Elle a gardé une place pour les œufs."
+    }
+   ],
+   "carte": "Merci pour ma jambe, et pour toutes les nouvelles du village. Jeudi, je vous ai gardé six œufs, les plus gros. Germaine"
+  },
+  {
+   "id": "josiane",
+   "nom": "Josiane",
+   "age": 58,
+   "image": "idel-patient-josiane",
+   "imageAutonomie": "idel-patient-josiane-autonomie",
+   "presentation": "Josiane tient un rayon au supermarché de la vallée. On vient de lui découvrir un diabète, avec de l'insuline. Elle a peur des aiguilles.",
+   "etapes": [
+    {
+     "titre": "Le lecteur de glycémie",
+     "cout": 1,
+     "texte": "Tu lui expliques le lecteur. Elle note ses chiffres dans un carnet à fleurs acheté exprès."
+    },
+    {
+     "titre": "La première injection",
+     "cout": 1,
+     "texte": "C'est toi qui piques, elle regarde. Elle dit que finalement, la prise de sang chez le dentiste, c'était pire."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Elle tient le stylo",
+     "cout": 2,
+     "texte": "Josiane pique elle-même, ta main à côté de la sienne. Elle respire, elle y arrive."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Toute seule",
+     "cout": 1,
+     "texte": "Josiane se pique seule, avant de partir au travail. Tu ne passes plus qu'une fois par semaine, pour le plaisir de parler jardin."
+    }
+   ],
+   "carte": "Je n'aurais jamais cru y arriver. Maintenant c'est moi qui explique à ma sœur. Merci de m'avoir laissé faire à mon rythme. Josiane"
+  },
+  {
+   "id": "lucie",
+   "nom": "Lucie",
+   "age": 41,
+   "image": "idel-patient-lucie",
+   "imageAutonomie": "idel-patient-lucie-autonomie",
+   "presentation": "Lucie sort de l'hôpital après une opération du ventre. Deux enfants, une maison à étage, et un pansement à surveiller.",
+   "etapes": [
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Les injections du soir",
+     "cout": 1,
+     "texte": "Chaque soir, l'injection pour les veines. Les enfants cochent les jours sur leur calendrier."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Les fils retirés",
+     "cout": 2,
+     "texte": "La cicatrice est belle. Tu retires les fils un par un, Lucie compte avec toi."
+    },
+    {
+     "titre": "Les escaliers",
+     "cout": 2,
+     "texte": "Avec le kiné, elle remonte l'escalier sans s'arrêter. Elle peut de nouveau border ses enfants."
+    },
+    {
+     "titre": "Au volant",
+     "cout": 2,
+     "texte": "Lucie reprend la voiture et le travail. Elle te fait un appel de phares en te croisant sur la route."
+    }
+   ],
+   "carte": "Les enfants voulaient vous dessiner. Sur le dessin, vous êtes la voiture blanche avec un grand sourire. Merci pour tout. Lucie"
+  },
+  {
+   "id": "henri-paulette",
+   "nom": "Henri et Paulette",
+   "age": 79,
+   "image": "idel-patient-henri-paulette",
+   "imageAutonomie": "idel-patient-henri-paulette-autonomie",
+   "presentation": "Henri a la maladie de Parkinson. Paulette, sa femme, fait tout à la maison, et commence à fatiguer. Ils sont mariés depuis 55 ans.",
+   "etapes": [
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "La toilette à deux",
+     "cout": 2,
+     "texte": "Tu fais la toilette d'Henri le matin. Paulette souffle, et prend son café assise, pour une fois."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Le lit médicalisé",
+     "cout": 1,
+     "texte": "Le lit arrive, l'ergothérapeute règle tout. Henri se lève seul, avec la barre."
+    },
+    {
+     "titre": "La réunion de famille",
+     "cout": 2,
+     "texte": "Réunion pluripro à la maison : médecin, kiné, aide à domicile, toi. Paulette dit enfin qu'elle est épuisée, et tout le monde l'écoute."
+    },
+    {
+     "titre": "La chorale du mardi",
+     "cout": 2,
+     "texte": "L'aide à domicile vient le mardi. Paulette retourne à sa chorale, Henri l'attend avec les mots croisés."
+    }
+   ],
+   "carte": "Henri a écrit la première ligne, moi le reste. Merci d'avoir pensé à moi aussi. La chorale vous salue. Paulette et Henri"
+  },
+  {
+   "id": "bernard",
+   "nom": "Bernard",
+   "age": 67,
+   "image": "idel-patient-bernard",
+   "imageAutonomie": "idel-patient-bernard-autonomie",
+   "presentation": "Bernard a gardé quelques vaches à la retraite. Son cœur fatigue, ses jambes gonflent, et il ne veut surtout pas « aller à l'hôpital pour rien ».",
+   "etapes": [
+    {
+     "titre": "La pesée du matin",
+     "cout": 1,
+     "texte": "Une balance dans la salle de bains, un cahier sur la table. Bernard note son poids tous les matins, au gramme près."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Le traitement ajusté",
+     "cout": 2,
+     "texte": "Deux kilos en trois jours : tu appelles le médecin, qui adapte le traitement dans l'heure. Pas d'hospitalisation. Au passage, la chasse au sel caché commence."
+    },
+    {
+     "titre": "Le cardiologue",
+     "cout": 2,
+     "texte": "Le cardiologue de l'hôpital le voit le lendemain de ton appel. La consultation dure cinq minutes."
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "scene": true,
+     "cout": 1
+    },
+    {
+     "titre": "Retour au pré",
+     "cout": 2,
+     "texte": "Bernard remonte voir ses vaches à pied, tous les matins. Il connaît ses signes d'alerte et sait qui appeler."
+    }
+   ],
+   "carte": "Les vaches vont bien, moi aussi. Je me pèse toujours, promis. Passez quand vous voulez, la porte est ouverte. Bernard"
+  }
+ ]
+}

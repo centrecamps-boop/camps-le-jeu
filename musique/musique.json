@@ -1,0 +1,37 @@
+{
+ "aide": "Écrit par `npm run musique` (§ 25, 12/12) : les 7 morceaux retenus par Samuel, en boucle. Un moment sans morceau reste silencieux (plus de musique générée).",
+ "univers": {
+  "dance": {
+   "menu": {
+    "boucle": true,
+    "A": "musique/dance/menu-A.mp3"
+   },
+   "journee": {
+    "boucle": true,
+    "A": "musique/dance/journee-A.mp3"
+   },
+   "quiz": {
+    "boucle": true,
+    "A": "musique/dance/quiz-A.mp3"
+   },
+   "reunion": {
+    "boucle": true,
+    "A": "musique/dance/reunion-A.mp3"
+   },
+   "victoire": {
+    "boucle": true,
+    "A": "musique/dance/victoire-A.mp3"
+   },
+   "defaite": {
+    "boucle": true,
+    "A": "musique/dance/defaite-A.mp3"
+   }
+  },
+  "rock": {
+   "carte": {
+    "boucle": true,
+    "A": "musique/rock/carte-A.mp3"
+   }
+  }
+ }
+}

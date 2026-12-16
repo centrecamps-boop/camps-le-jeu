@@ -1,0 +1,31 @@
+{
+ "id": "generaliste",
+ "nom": "Médecin généraliste",
+ "nomF": "Médecin généraliste",
+ "journee": "journée de consultation",
+ "horloge": "Fin des consultations dans",
+ "jouable": false,
+ "piecesPrevues": [
+  "le stéthoscope glacé",
+  "l'abaisse-langue",
+  "le marteau à réflexes",
+  "le bloc d'ordonnances",
+  "le certificat de sport",
+  "l'arrêt de travail",
+  "le lecteur de carte",
+  "le tampon du médecin"
+ ],
+ "obstaclesPrevus": [
+  "le lapin",
+  "la salle d'attente qui déborde",
+  "l'urine dans le pot de confiture",
+  "l'épidémie de gastro (boss)"
+ ],
+ "objetNom": "le tensiomètre jusqu'au bras",
+ "pouvoir": {
+  "id": "synthese",
+  "nom": "La synthèse",
+  "texte": "Il a la vue d'ensemble : il pose un défibrillateur à l'endroit le plus utile."
+ },
+ "collegue": "collegue-generaliste"
+}

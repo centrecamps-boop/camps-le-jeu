@@ -1,0 +1,395 @@
+{
+ "repliques": {
+  "debut": [
+   "Premier jour, hein ? Je me souviens du mien, j'avais les mains moites… J'ai été soignant longtemps, aujourd'hui je suis coach. Allez, on y va ensemble.",
+   "Coffre chargé, GPS qui hésite : c'est parti. Le mien m'envoyait toujours dans un chemin de vaches.",
+   "Premier patient à 6 h 45. Moi, à cette heure-là, je cherchais encore mes clés de voiture.",
+   "Les clés sont sous le pot de géranium, comme d'habitude. Tu verras, on finit par connaître tous les pots de fleurs du canton.",
+   "Pas de réseau dans la vallée ? Tant mieux, personne ne t'appellera pendant le soin.",
+   "Vingt-trois patients, cent quarante kilomètres et un chien qui aboie fort. Une journée normale, quoi.",
+   "Les transmissions de ta collègue sont nickel. Ça, crois-moi, ça vaut de l'or.",
+   "La voiture démarre du premier coup. Je prends ça comme un signe.",
+   "Glacière, mallette, ordonnances : tout est là. Et toute l'équipe derrière toi."
+  ],
+  "carte": [
+   "Chaque virage a son patient. Et chaque patient a son histoire.",
+   "On ne compte pas les kilomètres. Enfin si, pour les indemnités.",
+   "Ici, l'adresse, c'est « après le deuxième calvaire, à gauche ». Le GPS ne connaît pas.",
+   "Je me souviens d'une tournée où j'ai fait trois fois le tour du même rond-point. Tu vas faire mieux.",
+   "Le plein est fait. Les patients t'attendent.",
+   "Tu connais chaque nid-de-poule par son prénom. Moi, j'en avais un préféré.",
+   "Le cabinet t'a laissé un mot : « Bonne tournée, on se retrouve ce soir. »",
+   "Une petite route, une voiture blanche, et toute une équipe derrière toi."
+  ],
+  "joker-lh": [
+   "Attention, la cadre arrive en rollers, planning à la main !",
+   "Elle a trouvé un remplaçant pour samedi. Elle fonce l'annoncer.",
+   "Planning bouclé en un seul passage. Respect.",
+   "Dans mon ancien service, la cadre courait aussi. Sans les rollers, par contre.",
+   "La cadre traverse. Tout le monde s'écarte en souriant.",
+   "Un trou dans le planning ? Plus maintenant.",
+   "Elle t'a gardé ton mercredi. Elle file.",
+   "Zéro frein, zéro problème. Je l'adore."
+  ],
+  "joker-lv": [
+   "Attention, la cadre descend en rollers, planning à la main !",
+   "Elle dévale toute la colonne. Le planning de la semaine est sauvé.",
+   "Moi, à sa place, j'aurais fini dans le chariot de soins. Elle, non.",
+   "Elle a trouvé quelqu'un pour la garde de dimanche. Elle fonce.",
+   "Un trou dans le planning ? Elle l'a bouché en passant.",
+   "Tout droit, sans freiner. Je n'ai jamais su faire ça, même à pied.",
+   "Elle t'a gardé ton week-end. Dis-lui merci quand elle repasse.",
+   "Une colonne entière, dégagée. Respect."
+  ],
+  "joker-fl": [
+   "En plein dans le mille !",
+   "Seringue lancée, cible atteinte.",
+   "Des années de prises de sang, ça donne du coup d'œil.",
+   "Pas besoin de garrot pour celle-là.",
+   "Ma première prise de sang, j'ai tremblé dix minutes. Toi, tu vises de loin.",
+   "Même à contre-jour, tu ne la rates pas.",
+   "Une seringue, une cible, zéro hématome.",
+   "Ça, c'est de l'injection à distance. Ne le refais pas en vrai, hein."
+  ],
+  "joker-bin": [
+   "On choque !",
+   "Tout le monde s'écarte… On choque !",
+   "Charge à deux cents. Et ça repart.",
+   "Mon premier vrai choc, je m'en souviens encore. Celui-là, au moins, il fait rire.",
+   "Rythme retrouvé. La tournée repart.",
+   "Électrodes en place, plateau dégagé.",
+   "Bip, bip, boum. Ça repart.",
+   "Le défibrillateur ne rate jamais son entrée."
+  ],
+  "joker-pot": [
+   "Mr CAMPS à la rescousse !",
+   "Cape au vent, j'arrive ! Ne rigole pas, elle m'a coûté cher.",
+   "Toute une sorte d'un coup. Ça, c'est de l'équipe.",
+   "Quand tu n'en peux plus, l'équipe arrive. Et moi avec.",
+   "Je passais par là. Pure coïncidence.",
+   "Personne ne sauve une tournée tout seul. J'ai essayé, longtemps.",
+   "Une sorte entière, envolée. On respire.",
+   "Mon super-pouvoir ? Être là au bon moment. Et la cape."
+  ],
+  "combo": [
+   "Belle cascade !",
+   "Ça s'enchaîne tout seul !",
+   "Ta tournée prend de l'avance !",
+   "Combo ! Le GPS n'en revient pas.",
+   "Ça tombe pile, comme un patient prêt à l'heure.",
+   "Joli ! Même la route se dégage.",
+   "Ah ben voilà ! Moi, je n'ai jamais eu une matinée pareille.",
+   "Encore ! Encore !"
+  ],
+  "rate": [
+   "Pas comme ça. Essaie l'autre sens.",
+   "Raté. On recommence, tranquille.",
+   "Ça ne s'aligne pas. Respire, regarde.",
+   "Hmm, non. Mais l'idée était bonne.",
+   "Rien à aligner ici. Regarde un peu plus loin.",
+   "Pas grave : personne n'a vu. Moi non plus, d'ailleurs.",
+   "On ne force pas. Ni une veine, ni un échange.",
+   "Presque ! Il manquait une pièce."
+  ],
+  "melange": [
+   "On remet de l'ordre dans le coffre.",
+   "Coffre rangé, matériel à portée de main.",
+   "Plus rien ne bouge ? On secoue la mallette.",
+   "Mon coffre, à l'époque, c'était pire que ça. Bien pire.",
+   "Ta collègue a refait le stock. Tout est bien rangé.",
+   "Allez, on rebat les cartes. Et les gants.",
+   "Tout est remélangé. Repars tranquillement.",
+   "Un coup de propre dans la mallette."
+  ],
+  "victoire": [
+   "Relève à l'heure ! L'équipe t'attend en salle de pause.",
+   "Tournée bouclée. Tu rentres avant la nuit, pour une fois.",
+   "Chaque patient vu, chaque pansement fait. Je suis fier de toi.",
+   "Fini en avance ! Moi, ça m'est arrivé deux fois. En quinze ans.",
+   "Belle tournée. Et le plus beau : personne n'a attendu.",
+   "La voiture est garée, la journée est rangée. Va te poser.",
+   "Tes collègues t'ont gardé une place sur le canapé.",
+   "Fin de tournée. Et toi, tu fais quoi de ta soirée ?"
+  ],
+  "defaite": [
+   "La tournée a débordé. Ça m'est arrivé plus souvent que je ne l'avoue.",
+   "Pas fini à l'heure. Les imprévus, ça ne se planifie pas.",
+   "Une journée qui déborde, c'est quand même une journée de soin.",
+   "Le tracteur, le logiciel, la facture… tout s'en est mêlé.",
+   "Tu as fait ce que tu as pu. Et c'était déjà beaucoup.",
+   "Un soir comme ça, je suis resté dix minutes dans la voiture avant de rentrer. On remet ça demain ?",
+   "80 %, c'est suffisant. Vraiment.",
+   "Ce soir, pas de culpabilité. Juste un bon repas."
+  ],
+  "reste": [
+   "Vas-y, je reste 15 minutes de plus.",
+   "File, je finis les deux derniers. Tu me rendras la pareille.",
+   "Je passe chez Germaine, c'est sur ma route.",
+   "Je reste. Tu as les enfants à récupérer, non ?",
+   "Laisse, je connais le code du portail.",
+   "Je prends la dernière glycémie, rentre.",
+   "Je reste un peu. La dernière fois, c'est toi qui l'as fait.",
+   "Va, je m'occupe des transmissions."
+  ],
+  "livraison": [
+   "Tube au labo, et avant le coursier !",
+   "Le labo a reçu le tube. Résultat ce soir.",
+   "Pas hémolysé, bien étiqueté : un tube parfait.",
+   "Livré ! Le médecin aura sa kaliémie.",
+   "Le coursier te fait signe. Il est à l'heure, lui aussi.",
+   "Moi, j'ai retrouvé un jour un tube dans la poche de ma blouse. Le soir. Celui-là, il est arrivé.",
+   "Le labo dit merci. Le patient aussi.",
+   "Un tube de plus au labo, un souci de moins."
+  ],
+  "facture": [
+   "Facture rejetée. Le motif ? Mystère.",
+   "« REJET ». Cinq lettres, une heure de perdue.",
+   "La Sécu a trouvé une virgule mal placée.",
+   "Rejetée pour « motif non précisé ». Merci, c'est précis.",
+   "Ressaisie, re-signature, re-télétransmission. Allez.",
+   "Moi, j'ai eu un rejet le jour de mon anniversaire. Ils savaient, j'en suis sûr.",
+   "Tiens, un rejet. Tu croyais que la journée serait simple ?",
+   "Encore un alignement et elle passe."
+  ],
+  "teletransmission": [
+   "La télétransmission a planté. Évidemment, à 18 h.",
+   "Le logiciel tourne. Et tourne. Et tourne.",
+   "« Connexion perdue. » Toi aussi, un peu.",
+   "Mise à jour obligatoire. Maintenant. En pleine tournée.",
+   "Le lecteur de carte a encore fait des siennes.",
+   "Je me souviens d'une mise à jour lancée à 18 h 02. Finie à 19 h 40. J'ai tout vu, la barre, les pourcentages.",
+   "Éteindre, rallumer. Ça marche toujours. Enfin, souvent.",
+   "Le réseau de la vallée a pris sa pause."
+  ],
+  "veine": [
+   "Cette veine roule. Elle a fait du sport.",
+   "Elle était là. Elle n'y est plus.",
+   "On ne poursuit pas une veine. On l'attend.",
+   "Un monsieur aux veines invisibles me disait : « Prenez votre temps, j'ai l'habitude. » Je pense souvent à lui.",
+   "La veine fait du slalom.",
+   "Patience. Même les veines finissent par se poser.",
+   "Elle se cache, mais tu la connais.",
+   "Garrot, tapotement, sourire. Et hop."
+  ],
+  "veine-piquee": [
+   "Piquée du premier coup !",
+   "Tube rempli. Même pas mal.",
+   "Celle-là, elle ne roulera plus.",
+   "Veine trouvée, patient soulagé.",
+   "Du premier coup. Note-le quelque part.",
+   "Et voilà le travail.",
+   "Ni vu ni connu, c'est piqué.",
+   "Joli geste. Moi, il m'a fallu des années."
+  ],
+  "tracteur": [
+   "Un tracteur devant toi. Sur la seule route.",
+   "Le tracteur roule à 25. Toi aussi, du coup.",
+   "Il te fait signe de doubler. Dans le virage. Non merci.",
+   "Le foin aussi a sa tournée.",
+   "Bouchon de campagne : un tracteur, une voiture, trois vaches.",
+   "Un jour, j'ai suivi le même tracteur sur trois patients d'affilée. On était presque collègues.",
+   "Patience : lui aussi rentre chez lui.",
+   "Le tracteur prend toute la ligne. Joue ailleurs."
+  ],
+  "tracteur-part": [
+   "Le tracteur s'écarte. La route est à toi.",
+   "Il tourne dans un champ. Enfin.",
+   "Merci, monsieur le tracteur.",
+   "Ça roule de nouveau. On rattrape les dix minutes ?",
+   "Route libre !",
+   "Le tracteur te salue de la main.",
+   "Bon foin, et bonne route.",
+   "La ligne se libère."
+  ],
+  "indu": [
+   "L'indu de la Sécu. Avec trois ans de retard.",
+   "Un courrier recommandé. Tu sais déjà ce que c'est.",
+   "L'indu te reprend 10 minutes. On va le mettre au carré.",
+   "« Remboursement des sommes indûment perçues. » Moi, la première fois, j'ai relu la lettre cinq fois.",
+   "Il réclame des minutes. Pas question de lui laisser ta soirée.",
+   "Une cotation de 2023 contestée. Tu t'en souviens ? Lui, oui.",
+   "L'indu ne lâche rien. Toi non plus.",
+   "Toute l'équipe se ligue contre l'indu."
+  ],
+  "reunion": [
+   "Réunion pluripro ! Qui vient t'aider ?",
+   "La table est pleine. On met tout le monde autour.",
+   "Cinq métiers, un patient, une seule équipe.",
+   "La réunion du jeudi : la meilleure heure de la semaine.",
+   "Quand on se parle, la tournée s'allège.",
+   "Tout le monde est là, et quelqu'un a apporté des chouquettes.",
+   "C'est en réunion que j'ai enfin compris un patient que je voyais depuis deux ans.",
+   "Seul on va vite, ensemble on rentre plus tôt."
+  ],
+  "aide-pharmacien": [
+   "Le pharmacien a repéré le doublon. Ouf.",
+   "« Celui-là, il le prend déjà sous un autre nom. »",
+   "Conciliation faite : trois boîtes en trop dans le placard.",
+   "Le pharmacien appelle avant que tu aies besoin de demander. Le mien faisait pareil.",
+   "Il a tout mis en piluliers. Tout.",
+   "Il connaît l'ordonnance mieux que l'ordonnance.",
+   "Une interaction évitée, une hospitalisation de moins.",
+   "« Je vous le prépare pour demain matin. » Merci."
+  ],
+  "aide-generaliste": [
+   "Le médecin a la vue d'ensemble. Il pose ça là.",
+   "« On fait le point ensemble ? » Oui.",
+   "Il rappelle dans l'heure. Il l'a vraiment fait.",
+   "Synthèse faite : un médicament en moins, un sourire en plus.",
+   "Il connaît la famille depuis trois générations.",
+   "Une visite à domicile, et tout s'éclaire.",
+   "Je me souviens d'un médecin qui passait le soir, après ses consultations. Ça ne s'oublie pas.",
+   "« Tu as bien fait de m'appeler. »"
+  ],
+  "aide-ide-service": [
+   "La collègue du service surveille. Rien ne bouge.",
+   "La sortie d'hôpital est prête, transmissions comprises.",
+   "Elle a appelé la veille de la sortie. Tout est calé.",
+   "Surveillance renforcée : les ennuis attendent leur tour.",
+   "Elle a l'œil. Dans mon ancien service, on l'aurait appelée le radar.",
+   "« Je te le renvoie avec tout ce qu'il faut. »",
+   "Trois coups de calme. Profites-en.",
+   "Les constantes sont stables. Toi aussi."
+  ],
+  "aide-medecin-hospitalier": [
+   "Le médecin de l'hôpital tranche. Le plus gros obstacle tombe.",
+   "Avis spécialisé rendu en dix minutes. Record.",
+   "« Envoyez-le-moi demain, je le vois. »",
+   "Il a décroché au premier appel. Si, si.",
+   "Un avis clair. Tu vas pouvoir rassurer la famille.",
+   "Le gros souci du jour ? Réglé.",
+   "Il a lu le dossier avant de rappeler. Respect.",
+   "Un coup de fil entre collègues, et ça passe."
+  ],
+  "aide-infirmier-liberal": [
+   "L'infirmière libérale l'a vu venir. Les ennuis ne grandissent plus.",
+   "« Il n'était pas comme d'habitude ce matin. » Alerte précoce.",
+   "Elle passe tous les jours. Elle sent les choses.",
+   "Prévenue à temps, la complication n'a pas eu lieu.",
+   "Cinq coups de tranquillité, offerts par la tournée.",
+   "Elle a pesé, mesuré, appelé. Tout est sous contrôle.",
+   "Elle connaît le patient, sa maison et son chat.",
+   "Un coup de fil au bon moment change toute une semaine."
+  ],
+  "outil-bassin": [
+   "Bong ! Le coup de bassin résonne.",
+   "L'inox a parlé.",
+   "Un bassin bien placé règle bien des choses.",
+   "Bong ! Même la facture a tremblé.",
+   "Le bassin : objet de soin, et d'autorité.",
+   "Un son de cloche. De bassin, plutôt.",
+   "Je n'avais jamais pensé à utiliser un bassin comme ça. J'ai raté quelque chose.",
+   "Bong. Et c'est réglé."
+  ],
+  "outil-brancard": [
+   "Brancard lancé ! Toute la ligne y passe.",
+   "Attention, ça roule !",
+   "Le brancard file droit. Comme toi aujourd'hui.",
+   "Une ligne entière, emmenée en un aller.",
+   "Dans mon ancien service, on rêvait d'un brancard qui roule droit.",
+   "Il ne freine pour personne.",
+   "Ligne dégagée. Le brancard revient à vide.",
+   "Les roulettes chantent dans le couloir."
+  ],
+  "outil-ascenseur": [
+   "L'ascenseur descend. Très vite.",
+   "Rez-de-chaussée, tout le monde descend !",
+   "Chute libre contrôlée. Plus ou moins.",
+   "Une colonne entière, du haut jusqu'en bas.",
+   "Mon ancien ascenseur mettait trois minutes pour un étage. Celui-là, non.",
+   "Ding ! Colonne vidée.",
+   "Prochain arrêt : tout en bas.",
+   "Pas besoin d'attendre l'ascenseur, cette fois."
+  ],
+  "outil-sirene": [
+   "Pin-pon ! Tout le monde s'écarte.",
+   "La sirène du SAMU : même le tracteur se range.",
+   "Gyrophare allumé, obstacles secoués.",
+   "Pin-pon, et tout le plateau respire.",
+   "Quand le SAMU passe, tout le monde aide.",
+   "Chaque obstacle prend un coup. Merci les collègues.",
+   "Pin-pon ! J'ai toujours un petit frisson quand je l'entends.",
+   "Le SAMU arrive. Les ennuis partent."
+  ],
+  "pause": [
+   "Trois tournées d'affilée. On fait une pause ?",
+   "Ta tournée peut attendre deux minutes. Toi, non.",
+   "Une fenêtre, un verre d'eau, deux minutes. Ça te dit ?",
+   "Si tu prends la pause, l'équipe te fait gagner des minutes.",
+   "Moi, pendant des années, j'ai mangé au volant. Je ne recommencerais pas.",
+   "Deux minutes de pause, et tu repars plus clair.",
+   "Respire. La route sera encore là.",
+   "On souffle ? Je m'assois avec toi."
+  ],
+  "pause-finie": [
+   "Ça va mieux ? On y retourne quand tu veux.",
+   "La pause est finie. L'équipe t'a gardé des minutes.",
+   "Deux minutes pour toi : ce n'était pas du luxe.",
+   "Ça fait du bien, hein ?",
+   "Tu repars avec les idées claires.",
+   "Minutes offertes par l'équipe. Elle est contente de te voir souffler.",
+   "Pause faite. On reprend tranquillement.",
+   "Tu vois, le monde ne s'est pas arrêté. Moi aussi, j'ai mis du temps à le croire."
+  ],
+  "achat": [
+   "Installé ! La salle de l'équipe prend vie.",
+   "L'équipe adore. Elle te le dit avec des croissants.",
+   "Encore un coin où se poser.",
+   "Dans mon ancien service, la salle de pause, c'était un placard avec une chaise. Là, ça change.",
+   "Installé. Tout le monde va vouloir l'essayer.",
+   "Un vrai lieu pour l'équipe. Enfin.",
+   "On s'y retrouvera après les tournées.",
+   "Ils vont demander qui a eu l'idée. Tu peux dire que c'est toi."
+  ],
+  "patient": [
+   "Une étape de plus vers l'autonomie.",
+   "Ce sourire-là, il vaut toutes les étoiles.",
+   "Une dame a refait ses lacets toute seule après trois mois. On a pleuré tous les deux.",
+   "Ton patient avance. Toi aussi.",
+   "Tu n'as pas fait à sa place. Tu as fait avec lui. Ça se voit.",
+   "Il a repris la main. Je crois que c'était tout le but.",
+   "Une belle étape. Il s'en souviendra, et toi aussi.",
+   "C'est pour ces moments-là qu'on fait ce métier."
+  ],
+  "prime": [
+   "Une prime du terrain ! File au casier.",
+   "Une petite victoire de la journée. Garde-la.",
+   "Ça, c'est le genre de prime qui fait tenir.",
+   "Prime gagnée. Elle va briller dans ton casier.",
+   "Ma prime préférée, c'était un patient qui m'attendait avec les mots croisés déjà ouverts.",
+   "Tiens, une bonne nouvelle. Profite.",
+   "Une journée réussie, une prime. Logique.",
+   "Ton casier se remplit de bons moments."
+  ],
+  "aide": [
+   "Regarde les pièces qui bougent : il y a un coup là.",
+   "Petit indice : là, ça s'aligne.",
+   "Je te montre ? Juste là.",
+   "Prends ton temps. Il y a un coup ici.",
+   "Moi aussi, je bloquais là-dessus. Regarde par ici.",
+   "Là, regarde. Ça va te plaire.",
+   "Un coup d'œil de collègue : celui-là.",
+   "Respire. Il y en a un juste là."
+  ],
+  "apres-scene": [
+   "On ne dit rien pendant un moment, d'accord ?",
+   "Je me souviens d'une visite comme celle-là. J'y pense encore, des années après.",
+   "Prends une minute. On repart quand tu veux.",
+   "Moi, après un moment pareil, je restais un peu dans la voiture avant de démarrer.",
+   "Ça remue, hein. Moi aussi.",
+   "Il y a des visites qu'on emporte avec soi. Celle-là en est une.",
+   "Je suis là. C'est tout.",
+   "Tu as été là pour lui. Ça compte."
+  ],
+  "coaching": [
+   "Qu'est-ce qui t'a donné de l'énergie aujourd'hui ?",
+   "Petite question de coaching, pas plus : si ta journée avait un titre, ce serait lequel ?",
+   "J'ai mis longtemps à voir que je disais oui à tout. Et toi, tu dis oui à quoi, en ce moment ?",
+   "Quel moment de la tournée tu aimerais revivre ?",
+   "Qu'est-ce que tu as fait aujourd'hui que personne n'a vu ?",
+   "La première fois que j'ai demandé de l'aide, j'avais les joues rouges. Et toi, demander, c'est facile ?",
+   "Qu'est-ce qui compte le plus pour toi, dans ce métier ?",
+   "Si tu pouvais changer une seule chose demain, tu choisirais quoi ?"
+  ]
+ }
+}

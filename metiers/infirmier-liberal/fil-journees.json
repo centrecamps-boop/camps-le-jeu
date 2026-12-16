@@ -1,0 +1,110 @@
+{
+ "statut": "v1 à valider",
+ "fil": [
+  {
+   "journee": 1,
+   "nom": "Première tournée",
+   "notion": "cap",
+   "pourquoi": "Première tournée : on repart du pourquoi de ce métier.",
+   "sources": "CAP-13"
+  },
+  {
+   "journee": 2,
+   "nom": "Les gants (la cadre arrive en renfort)",
+   "notion": "reconnaissance",
+   "pourquoi": "La cadre en rollers vient aider : on apprend à dire merci, précisément.",
+   "sources": "CAP-32"
+  },
+  {
+   "journee": 3,
+   "nom": "La réunion pluripro du jeudi",
+   "notion": "equipe",
+   "pourquoi": "Première réunion pluripro : ce qui fait qu'une équipe ose parler.",
+   "sources": "CAP-18"
+  },
+  {
+   "journee": 4,
+   "nom": "Le tube au labo",
+   "notion": "80",
+   "pourquoi": "Le tube doit arriver, pas forcément de la plus belle façon : l'utile plutôt que le parfait.",
+   "sources": "CAP-21"
+  },
+  {
+   "journee": 5,
+   "nom": "La facture rejetée",
+   "notion": "depend",
+   "pourquoi": "Après la facture rejetée : la frustration, et ce qui dépend de moi.",
+   "sources": "CAP-01"
+  },
+  {
+   "journee": 6,
+   "nom": "La seringue fléchette",
+   "notion": "question",
+   "pourquoi": "Viser juste : la bonne question avant la réponse.",
+   "sources": "CAP-28"
+  },
+  {
+   "journee": 7,
+   "nom": "Le tracteur devant toi",
+   "notion": "patience",
+   "pourquoi": "Derrière le tracteur : la patience, ça s'entraîne.",
+   "sources": "CAP-01 · CAP-19"
+  },
+  {
+   "journee": 8,
+   "nom": "Le défibrillateur",
+   "notion": "coherence",
+   "pourquoi": "Une journée qui secoue : le souffle qui recharge.",
+   "sources": "CAP-11"
+  },
+  {
+   "journee": 9,
+   "nom": "La télétransmission qui plante",
+   "notion": "emotions",
+   "pourquoi": "Le logiciel plante à 18 h : la colère comme information, et SOPA.",
+   "sources": "CAP-09"
+  },
+  {
+   "journee": 10,
+   "nom": "Mr CAMPS super-héros",
+   "notion": "drivers",
+   "pourquoi": "Même un super-héros a le droit de demander de l'aide : le Sois fort et sa permission.",
+   "sources": "CAP-06"
+  },
+  {
+   "journee": 11,
+   "nom": "La veine qui roule",
+   "notion": "erreur",
+   "pourquoi": "La veine du premier coup ne vient pas toujours : le droit à l'erreur.",
+   "sources": "CAP-20"
+  },
+  {
+   "journee": 12,
+   "nom": "Le samedi de garde",
+   "notion": "sas",
+   "pourquoi": "Fin d'un samedi chargé : le sas entre la tournée et la maison.",
+   "sources": "CAP-22"
+  },
+  {
+   "journee": 13,
+   "nom": "Le pont",
+   "notion": "changement",
+   "pourquoi": "Traverser le pont : le changement et la transition.",
+   "sources": "CAP-04"
+  },
+  {
+   "journee": 14,
+   "nom": "La veille de Noël",
+   "notion": "aider",
+   "pourquoi": "Les fêtes, les familles, les solitudes : aider sans porter.",
+   "sources": "CAP-23"
+  },
+  {
+   "journee": 15,
+   "nom": "Boss : l'indu de la Sécu",
+   "notion": "stress",
+   "pourquoi": "Après l'indu : le stress, ses trois phases, et comment récupérer.",
+   "sources": "CAP-11"
+  }
+ ]
+}

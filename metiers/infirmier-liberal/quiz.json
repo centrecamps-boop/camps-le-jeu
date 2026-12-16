@@ -1,0 +1,286 @@
+{
+ "lot": 1,
+ "statut": "v1 à valider",
+ "questions": [
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Quelle date a été choisie pour la Journée internationale des infirmières ?",
+   "r": [
+    "Le 12 mai",
+    "Le 1er avril",
+    "Le 14 juillet",
+    "Le 25 décembre"
+   ],
+   "explication": "Le 12 mai est la date de naissance de Florence Nightingale, née en 1820. Elle est célébrée dans le monde entier.",
+   "statut": "v1 à valider",
+   "id": "idel-01"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Florence Nightingale est surnommée…",
+   "r": [
+    "La dame à la lampe",
+    "La dame au chapeau",
+    "La dame de fer",
+    "La dame blanche"
+   ],
+   "explication": "Pendant la guerre de Crimée, elle faisait le tour des blessés la nuit, une lampe à la main. Elle a fondé l'une des premières écoles d'infirmières, à Londres.",
+   "statut": "v1 à valider",
+   "id": "idel-02"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Florence Nightingale s'est fait connaître pendant quelle guerre ?",
+   "r": [
+    "La guerre de Crimée",
+    "La guerre de Cent Ans",
+    "La guerre de Sécession",
+    "La Seconde Guerre mondiale"
+   ],
+   "explication": "Elle a réorganisé les soins aux soldats blessés pendant la guerre de Crimée, dans les années 1850. Elle a montré, chiffres à l'appui, le poids de l'hygiène.",
+   "statut": "v1 à valider",
+   "id": "idel-03"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "En France, le premier brevet de capacité d'infirmière date de…",
+   "r": [
+    "1922",
+    "1789",
+    "1870",
+    "1968"
+   ],
+   "explication": "Un décret de 1922 crée le brevet de capacité professionnelle d'infirmière. Le métier se dote alors d'une formation reconnue par l'État.",
+   "statut": "v1 à valider",
+   "id": "idel-04"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "L'Ordre national des infirmiers a été créé par une loi de…",
+   "r": [
+    "2006",
+    "1945",
+    "1981",
+    "2020"
+   ],
+   "explication": "La loi du 21 décembre 2006 crée l'Ordre national des infirmiers. Il veille notamment à la déontologie de la profession.",
+   "statut": "v1 à valider",
+   "id": "idel-05"
+  },
+  {
+   "theme": "metier",
+   "notion": "aider",
+   "q": "Virginia Henderson a décrit combien de besoins fondamentaux de la personne ?",
+   "r": [
+    "14",
+    "4",
+    "7",
+    "21"
+   ],
+   "explication": "Les 14 besoins fondamentaux de Virginia Henderson (respirer, boire et manger, dormir, communiquer…) sont enseignés dans les instituts de formation. Ils aident à voir la personne entière.",
+   "statut": "v1 à valider",
+   "id": "idel-06"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Combien d'années dure la formation d'infirmier en France ?",
+   "r": [
+    "3 ans",
+    "1 an",
+    "5 ans",
+    "7 ans"
+   ],
+   "explication": "La formation en institut de formation en soins infirmiers dure trois ans. Depuis la réforme de 2009, le diplôme donne le grade de licence.",
+   "statut": "v1 à valider",
+   "id": "idel-07"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Que signifie le sigle IFSI ?",
+   "r": [
+    "Institut de formation en soins infirmiers",
+    "Infirmier formé en soins intensifs",
+    "Inspection fédérale des services infirmiers",
+    "Indemnité forfaitaire de soins infirmiers"
+   ],
+   "explication": "C'est l'école où l'on devient infirmier. On y alterne cours et stages pendant trois ans.",
+   "statut": "v1 à valider",
+   "id": "idel-08"
+  },
+  {
+   "theme": "metier",
+   "notion": "depend",
+   "q": "Que signifie NGAP ?",
+   "r": [
+    "Nomenclature générale des actes professionnels",
+    "Nouvelle gestion administrative des patients",
+    "Norme générale d'aide à la personne",
+    "Numéro général d'agrément professionnel"
+   ],
+   "explication": "La NGAP liste les actes et leur cotation. C'est elle qui transforme un soin en ligne de facture… et parfois en facture rejetée.",
+   "statut": "v1 à valider",
+   "id": "idel-09"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Avant de s'installer en libéral, une infirmière doit en principe justifier de…",
+   "r": [
+    "24 mois d'exercice en équipe de soins",
+    "6 mois de stage",
+    "10 ans d'ancienneté",
+    "Aucune expérience"
+   ],
+   "explication": "La convention demande 24 mois d'exercice professionnel au cours des six années précédentes. L'expérience en équipe prépare au travail seul au domicile.",
+   "statut": "v1 à valider",
+   "id": "idel-10"
+  },
+  {
+   "theme": "metier",
+   "notion": "equipe",
+   "q": "Que signifie le sigle IPA ?",
+   "r": [
+    "Infirmier en pratique avancée",
+    "Infirmier principal adjoint",
+    "Indemnité pour acte",
+    "Institut public d'aide"
+   ],
+   "explication": "La pratique avancée infirmière a été créée par la loi de 2016 et ses textes de 2018. L'IPA suit des patients en lien étroit avec le médecin.",
+   "statut": "v1 à valider",
+   "id": "idel-11"
+  },
+  {
+   "theme": "metier",
+   "notion": "presence",
+   "q": "La friction hydroalcoolique des mains dure, selon l'OMS, environ…",
+   "r": [
+    "20 à 30 secondes",
+    "3 secondes",
+    "2 minutes",
+    "5 minutes"
+   ],
+   "explication": "Il faut 20 à 30 secondes pour couvrir toutes les zones des mains et laisser sécher. Un geste court, mais à faire en entier.",
+   "statut": "v1 à valider",
+   "id": "idel-12"
+  },
+  {
+   "theme": "metier",
+   "notion": "depend",
+   "q": "Les déchets piquants, comme les aiguilles, vont dans…",
+   "r": [
+    "Un collecteur rigide spécial, le plus souvent jaune",
+    "La poubelle de la cuisine",
+    "Un sac en papier",
+    "Le bac de tri sélectif"
+   ],
+   "explication": "Ce sont des déchets d'activités de soins à risques infectieux. Le collecteur rigide protège le soignant, le patient et ceux qui ramassent les déchets.",
+   "statut": "v1 à valider",
+   "id": "idel-13"
+  },
+  {
+   "theme": "metier",
+   "notion": "depend",
+   "q": "Que signifie le sigle DASRI ?",
+   "r": [
+    "Déchets d'activités de soins à risques infectieux",
+    "Dossier administratif de soins remboursés",
+    "Demande d'aide sociale régionale",
+    "Dispositif d'alerte en soins rapides"
+   ],
+   "explication": "Les DASRI suivent une filière d'élimination à part. Le libéral reste responsable des déchets qu'il produit.",
+   "statut": "v1 à valider",
+   "id": "idel-14"
+  },
+  {
+   "theme": "metier",
+   "notion": "cap",
+   "q": "Le mot « infirmier » vient du latin infirmus, qui veut dire…",
+   "r": [
+    "Faible, malade",
+    "Fort, solide",
+    "Rapide",
+    "Savant"
+   ],
+   "explication": "L'infirmier est d'abord celui qui prend soin de la personne affaiblie. Le métier porte son sens dans son nom.",
+   "statut": "v1 à valider",
+   "id": "idel-15"
+  },
+  {
+   "theme": "metier",
+   "notion": "depend",
+   "q": "La carte qui permet à l'infirmier de signer et de télétransmettre ses feuilles de soins s'appelle…",
+   "r": [
+    "La carte de professionnel de santé (CPS)",
+    "La carte Vitale",
+    "La carte grise",
+    "La carte de tiers payant"
+   ],
+   "explication": "La carte Vitale est celle du patient ; la CPS est celle du soignant. Il faut les deux pour télétransmettre… quand le lecteur veut bien.",
+   "statut": "v1 à valider",
+   "id": "idel-16"
+  },
+  {
+   "theme": "metier",
+   "notion": "aider",
+   "q": "Le bilan de soins infirmiers (BSI) concerne surtout…",
+   "r": [
+    "Les patients dépendants suivis à domicile",
+    "Les étudiants en stage",
+    "Les infirmiers eux-mêmes",
+    "Les urgences hospitalières"
+   ],
+   "explication": "Le BSI évalue les besoins du patient dépendant et organise ses soins. Il est partagé avec le médecin.",
+   "statut": "v1 à valider",
+   "id": "idel-17"
+  },
+  {
+   "theme": "metier",
+   "notion": "equipe",
+   "q": "Pour un infirmier libéral, l'exercice coordonné, c'est…",
+   "r": [
+    "Travailler en lien avec les autres professionnels autour du patient",
+    "Travailler seul sans rendre de comptes",
+    "Coordonner uniquement les horaires de sa tournée",
+    "Remplacer le médecin"
+   ],
+   "explication": "Maison de santé, réunions pluriprofessionnelles, messagerie sécurisée : on soigne mieux ensemble. C'est aussi ce qui casse l'isolement du libéral.",
+   "statut": "v1 à valider",
+   "id": "idel-18"
+  },
+  {
+   "theme": "metier",
+   "notion": "sas",
+   "q": "La « tournée », pour un infirmier libéral, c'est…",
+   "r": [
+    "L'enchaînement des visites aux patients à domicile",
+    "Le tour de garde à l'hôpital",
+    "La pause de midi",
+    "La réunion du lundi"
+   ],
+   "explication": "On parle de tournée du matin et de tournée du soir. Entre les deux : la route, les papiers… et parfois un tracteur.",
+   "statut": "v1 à valider",
+   "id": "idel-19"
+  },
+  {
+   "theme": "metier",
+   "notion": "rumination",
+   "q": "Le cahier de liaison au domicile du patient sert à…",
+   "r": [
+    "Transmettre les informations entre les intervenants",
+    "Noter ses impressions personnelles",
+    "Tenir la comptabilité du cabinet",
+    "Écrire ses horaires de passage pour la caisse"
+   ],
+   "explication": "Infirmiers, aide à domicile, kiné, famille : chacun y lit et y écrit l'essentiel. Une transmission claire évite bien des oublis.",
+   "statut": "v1 à valider",
+   "id": "idel-20"
+  }
+ ]
+}

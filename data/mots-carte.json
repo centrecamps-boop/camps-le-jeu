@@ -1,0 +1,1096 @@
+{
+ "devine": [
+  {
+   "palier": 1,
+   "mot": "SOIN",
+   "indices": [
+    "Ton métier en un mot.",
+    "Il se fait à domicile, matin et soir.",
+    "Prendre … de quelqu’un."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "GANT",
+   "indices": [
+    "Il va par paire.",
+    "On l’enfile avant le geste, on le jette après.",
+    "En nitrile, à usage unique, il protège la main."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "PLAIE",
+   "indices": [
+    "Elle demande de la patience.",
+    "On la nettoie, on la protège, on la surveille.",
+    "Le pansement est fait pour elle."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "BANDE",
+   "indices": [
+    "Elle tourne, elle tourne.",
+    "On l’enroule autour d’une jambe.",
+    "Elle tient le pansement en place."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "ROUTE",
+   "indices": [
+    "Ton deuxième bureau.",
+    "Virages, tracteurs et nids-de-poule.",
+    "Celle de la tournée, tu la connais par cœur."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "STYLO",
+   "indices": [
+    "Il signe tout.",
+    "Il disparaît pile au moment où on en a besoin.",
+    "Bleu ou noir, dans la poche de la blouse."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "SAVON",
+   "indices": [
+    "Il mousse.",
+    "Il glisse des doigts quand on le lâche.",
+    "Avec de l’eau, il lave les mains."
+   ]
+  },
+  {
+   "palier": 1,
+   "mot": "PEUR",
+   "indices": [
+    "Une émotion.",
+    "Celle du premier jour, mains moites comprises.",
+    "Elle signale un danger."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "TOURNEE",
+   "indices": [
+    "Elle commence tôt.",
+    "Une liste d’adresses, une voiture, des patients.",
+    "Celle de l’infirmier libéral, du matin ou du soir."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "TENSION",
+   "indices": [
+    "Il y en a parfois dans l’équipe.",
+    "Elle se prend au bras, avec un brassard.",
+    "Artérielle, elle se note en deux chiffres."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "CABINET",
+   "indices": [
+    "Une pièce, une plaque, un numéro.",
+    "On y vient pour la prise de sang du matin.",
+    "Le local des infirmiers, avec la plaque dehors."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "FACTURE",
+   "indices": [
+    "Elle arrive toujours après le soin.",
+    "Le logiciel l’adore, toi beaucoup moins.",
+    "Elle part en télétransmission, si tout va bien."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "VACCIN",
+   "indices": [
+    "Il fait la queue au frigo.",
+    "Il se conserve entre 2 et 8 °C.",
+    "Contre la grippe, chaque automne."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "CARNET",
+   "indices": [
+    "Il reste posé sur la table.",
+    "Le médecin, le kiné et toi y écrivez.",
+    "Celui « de liaison », chez le patient."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "COLERE",
+   "indices": [
+    "Une émotion qui chauffe.",
+    "Elle dit qu’une règle a été piétinée.",
+    "Un rejet de facture la déclenche souvent."
+   ]
+  },
+  {
+   "palier": 2,
+   "mot": "PILULIER",
+   "indices": [
+    "Une boîte à cases.",
+    "Matin, midi, soir, coucher.",
+    "On y prépare les médicaments de la semaine."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "DOMICILE",
+   "indices": [
+    "Là où tout se passe.",
+    "On y entre avec la clé confiée.",
+    "Soins à … : chez le patient."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "COMPRESSE",
+   "indices": [
+    "Carrée et blanche.",
+    "Souvent stérile, vendue en paquet.",
+    "On la pose sur la plaie, sous la bande."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "GLYCEMIE",
+   "indices": [
+    "Un chiffre du matin.",
+    "Une goutte au bout du doigt, un lecteur.",
+    "Le taux de sucre dans le sang."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "INSULINE",
+   "indices": [
+    "Elle vient du pancréas.",
+    "Elle s’injecte, souvent au stylo.",
+    "L’hormone qui fait baisser le sucre dans le sang."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "PANSEMENT",
+   "indices": [
+    "Il se refait.",
+    "Simple ou complexe, selon l’ordonnance.",
+    "Il protège la plaie."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "PERFUSION",
+   "indices": [
+    "Goutte à goutte.",
+    "Elle se règle avec un débit.",
+    "Une poche, une tubulure, une veine."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "ESCARRE",
+   "indices": [
+    "On la prévient en changeant de position.",
+    "Elle guette les talons et le bas du dos.",
+    "Plaie due à un appui prolongé."
+   ]
+  },
+  {
+   "palier": 3,
+   "mot": "SERENITE",
+   "indices": [
+    "Le contraire de l’agitation.",
+    "Calme intérieur, même un vendredi à 18 h.",
+    "Traverser ses émotions sans être gouverné par elles."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "ORDONNANCE",
+   "indices": [
+    "Un papier très attendu.",
+    "Une date, une signature, parfois une écriture illisible.",
+    "Le médecin la rédige, toi tu la suis."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "TRANSMISSION",
+   "indices": [
+    "Ce qui passe d’une personne à l’autre.",
+    "Écrite ou orale, entre deux passages.",
+    "Ce qu’on note pour la collègue qui passe après toi."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "TENSIOMETRE",
+   "indices": [
+    "Un appareil qui serre.",
+    "Il a un brassard.",
+    "Il mesure la pression artérielle."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "PRELEVEMENT",
+   "indices": [
+    "Il part au labo.",
+    "Tubes, étiquettes, garrot.",
+    "La prise de sang, en langage officiel."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "SATUROMETRE",
+   "indices": [
+    "Il se pince au bout du doigt.",
+    "Il affiche un pourcentage.",
+    "Il mesure l’oxygène dans le sang."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "ANTALGIQUE",
+   "indices": [
+    "Il soulage.",
+    "Sur l’échelle de 0 à 10, il fait baisser le chiffre.",
+    "Médicament contre la douleur."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "HYPOGLYCEMIE",
+   "indices": [
+    "Elle arrive vite, parfois avant le repas.",
+    "Sueurs, tremblements, faim soudaine.",
+    "Trop peu de sucre dans le sang."
+   ]
+  },
+  {
+   "palier": 4,
+   "mot": "COORDINATION",
+   "indices": [
+    "Tout le monde au même tempo.",
+    "Médecin, kiné, pharmacie, infirmière : on s’accorde.",
+    "Le travail d’équipe autour du patient, bien organisé."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "TELETRANSMISSION",
+   "indices": [
+    "Elle part le soir.",
+    "Elle plante pile le vendredi à 18 h.",
+    "L’envoi des factures par voie électronique."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "CICATRISATION",
+   "indices": [
+    "Une affaire de semaines.",
+    "Bourgeonnement, puis épidermisation.",
+    "Quand la plaie se referme."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "ANTICOAGULANT",
+   "indices": [
+    "Il se surveille de près.",
+    "Il rend le sang plus lent à coaguler.",
+    "Médicament qui empêche les caillots de se former."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "NOMENCLATURE",
+   "indices": [
+    "Une longue liste officielle.",
+    "Elle dit combien vaut chaque acte.",
+    "Celle des actes infirmiers : ta lecture du soir préférée."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "DESHYDRATATION",
+   "indices": [
+    "Elle guette pendant la canicule.",
+    "Bouche sèche, fatigue, peu d’urines.",
+    "Manque d’eau dans le corps."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "BIENVEILLANCE",
+   "indices": [
+    "Une qualité.",
+    "Un regard positif, sans juger.",
+    "Ce qu’on attend de toi, et que tu mérites aussi."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "CONTENTION",
+   "indices": [
+    "Elle serre, mais pour la bonne cause.",
+    "Des bas ou des bandes, enfilés le matin.",
+    "Elle aide le sang des jambes à remonter."
+   ]
+  },
+  {
+   "palier": 5,
+   "mot": "RECONNAISSANCE",
+   "indices": [
+    "Ça ne se facture pas.",
+    "Un merci, un regard, un mot dans le cahier.",
+    "Ce que le système oublie souvent de te donner."
+   ]
+  }
+ ],
+ "meles": [
+  {
+   "palier": 1,
+   "mots": [
+    "SOIN",
+    "GANT",
+    "ROUTE",
+    "PLAIE"
+   ]
+  },
+  {
+   "palier": 1,
+   "mots": [
+    "BANDE",
+    "SAVON",
+    "STYLO",
+    "AGENDA"
+   ]
+  },
+  {
+   "palier": 1,
+   "mots": [
+    "CARTE",
+    "SAC",
+    "CLES",
+    "MAINS"
+   ]
+  },
+  {
+   "palier": 1,
+   "mots": [
+    "PEUR",
+    "JOIE",
+    "CALME",
+    "RIRE"
+   ]
+  },
+  {
+   "palier": 2,
+   "mots": [
+    "TOURNEE",
+    "VACCIN",
+    "CABINET",
+    "FACTURE",
+    "CARNET"
+   ]
+  },
+  {
+   "palier": 2,
+   "mots": [
+    "TENSION",
+    "PATIENT",
+    "COLERE",
+    "SOURIRE",
+    "MERCI"
+   ]
+  },
+  {
+   "palier": 2,
+   "mots": [
+    "PILULE",
+    "SIROP",
+    "POMMADE",
+    "GOUTTES",
+    "CREME"
+   ]
+  },
+  {
+   "palier": 2,
+   "mots": [
+    "MEDECIN",
+    "KINE",
+    "AIDANT",
+    "FAMILLE",
+    "VOISIN"
+   ]
+  },
+  {
+   "palier": 3,
+   "mots": [
+    "DOMICILE",
+    "ESCALIER",
+    "PORTAIL",
+    "SONNETTE",
+    "CHIEN",
+    "VOLETS"
+   ]
+  },
+  {
+   "palier": 3,
+   "mots": [
+    "GLYCEMIE",
+    "INSULINE",
+    "LECTEUR",
+    "AIGUILLE",
+    "REPAS",
+    "SUCRE"
+   ]
+  },
+  {
+   "palier": 3,
+   "mots": [
+    "COMPRESSE",
+    "PANSEMENT",
+    "SERUM",
+    "SPARADRAP",
+    "CISEAUX",
+    "PINCE"
+   ]
+  },
+  {
+   "palier": 3,
+   "mots": [
+    "FATIGUE",
+    "PATIENCE",
+    "DOUTE",
+    "FIERTE",
+    "TRISTESSE",
+    "SERENITE"
+   ]
+  },
+  {
+   "palier": 4,
+   "mots": [
+    "ORDONNANCE",
+    "MUTUELLE",
+    "FACTURE",
+    "LOGICIEL",
+    "TAMPON",
+    "REJET"
+   ]
+  },
+  {
+   "palier": 4,
+   "mots": [
+    "GARROT",
+    "TUBES",
+    "ETIQUETTE",
+    "COTON",
+    "BRASSARD",
+    "VEINE"
+   ]
+  },
+  {
+   "palier": 4,
+   "mots": [
+    "TELEPHONE",
+    "MESSAGE",
+    "CAHIER",
+    "REUNION",
+    "SYNTHESE",
+    "EQUIPE"
+   ]
+  },
+  {
+   "palier": 4,
+   "mots": [
+    "NEIGE",
+    "TRACTEUR",
+    "BOUCHON",
+    "CREVAISON",
+    "DETOUR",
+    "VERGLAS"
+   ]
+  },
+  {
+   "palier": 5,
+   "mots": [
+    "INSULINE",
+    "GLYCEMIE",
+    "CATHETER",
+    "ESCARRE",
+    "PERFUSION",
+    "SONDE",
+    "DIURESE"
+   ]
+  },
+  {
+   "palier": 5,
+   "mots": [
+    "PILULIER",
+    "POSOLOGIE",
+    "GELULE",
+    "COMPRIME",
+    "SACHET",
+    "INJECTION",
+    "PATCH"
+   ]
+  },
+  {
+   "palier": 5,
+   "mots": [
+    "LOGICIEL",
+    "FACTURE",
+    "MUTUELLE",
+    "REJET",
+    "DOSSIER",
+    "SIGNATURE",
+    "BORDEREAU"
+   ]
+  },
+  {
+   "palier": 5,
+   "mots": [
+    "EMPATHIE",
+    "ECOUTE",
+    "PRESENCE",
+    "CONFIANCE",
+    "LIMITES",
+    "HUMOUR",
+    "RESPIRER"
+   ]
+  }
+ ],
+ "croises": [
+  {
+   "palier": 1,
+   "grille": [
+    {
+     "mot": "SOIN",
+     "def": "Ce que tu fais toute la journée"
+    },
+    {
+     "mot": "GANT",
+     "def": "Il s’enfile avant le geste"
+    },
+    {
+     "mot": "PLAIE",
+     "def": "Le pansement la protège"
+    },
+    {
+     "mot": "ROUTE",
+     "def": "Ton deuxième bureau, avec virages"
+    }
+   ]
+  },
+  {
+   "palier": 1,
+   "grille": [
+    {
+     "mot": "BANDE",
+     "def": "Elle s’enroule autour de la jambe"
+    },
+    {
+     "mot": "SAVON",
+     "def": "Il mousse avec l’eau"
+    },
+    {
+     "mot": "STYLO",
+     "def": "Il disparaît au moment de signer"
+    },
+    {
+     "mot": "CLES",
+     "def": "Celles du patient, confiées"
+    }
+   ]
+  },
+  {
+   "palier": 1,
+   "grille": [
+    {
+     "mot": "SAC",
+     "def": "Il porte tout ton matériel"
+    },
+    {
+     "mot": "PLUIE",
+     "def": "Elle tombe entre la voiture et la porte"
+    },
+    {
+     "mot": "CARTE",
+     "def": "On la passe dans le lecteur"
+    },
+    {
+     "mot": "MERCI",
+     "def": "Le plus beau mot de la tournée"
+    }
+   ]
+  },
+  {
+   "palier": 1,
+   "grille": [
+    {
+     "mot": "PEUR",
+     "def": "Émotion qui signale un danger"
+    },
+    {
+     "mot": "JOIE",
+     "def": "Une plaie enfin fermée en donne"
+    },
+    {
+     "mot": "ESPOIR",
+     "def": "Ce qui fait tenir pendant les plaies longues"
+    },
+    {
+     "mot": "RIRE",
+     "def": "Il détend l’équipe"
+    }
+   ]
+  },
+  {
+   "palier": 2,
+   "grille": [
+    {
+     "mot": "TOURNEE",
+     "def": "Elle commence tôt et finit tard"
+    },
+    {
+     "mot": "VACCIN",
+     "def": "Il dort au frigo, entre 2 et 8 °C"
+    },
+    {
+     "mot": "FACTURE",
+     "def": "Elle part après le soin… et revient parfois"
+    },
+    {
+     "mot": "CABINET",
+     "def": "Le local avec la plaque dehors"
+    }
+   ]
+  },
+  {
+   "palier": 2,
+   "grille": [
+    {
+     "mot": "TENSION",
+     "def": "Elle se prend au bras"
+    },
+    {
+     "mot": "PATIENT",
+     "def": "Il t’attend derrière la porte"
+    },
+    {
+     "mot": "COLERE",
+     "def": "Émotion d’une règle piétinée"
+    },
+    {
+     "mot": "SOURIRE",
+     "def": "Il ne se facture pas, mais il soigne"
+    }
+   ]
+  },
+  {
+   "palier": 2,
+   "grille": [
+    {
+     "mot": "PILULE",
+     "def": "Petite, ronde, avalée avec de l’eau"
+    },
+    {
+     "mot": "SIROP",
+     "def": "Médicament à la cuillère"
+    },
+    {
+     "mot": "POMMADE",
+     "def": "Elle s’étale sur la peau"
+    },
+    {
+     "mot": "GOUTTES",
+     "def": "Elles se comptent une par une"
+    }
+   ]
+  },
+  {
+   "palier": 2,
+   "grille": [
+    {
+     "mot": "MEDECIN",
+     "def": "Il signe l’ordonnance"
+    },
+    {
+     "mot": "KINE",
+     "def": "Il fait marcher, toi tu soignes"
+    },
+    {
+     "mot": "AIDANT",
+     "def": "Proche qui veille au quotidien"
+    },
+    {
+     "mot": "VOISIN",
+     "def": "Il a souvent un double des clés"
+    }
+   ]
+  },
+  {
+   "palier": 3,
+   "grille": [
+    {
+     "mot": "DOMICILE",
+     "def": "Lieu des soins, chez le patient"
+    },
+    {
+     "mot": "ESCALIER",
+     "def": "Trois étages, sans ascenseur"
+    },
+    {
+     "mot": "PORTAIL",
+     "def": "Il grince, mais il connaît ta voiture"
+    },
+    {
+     "mot": "SONNETTE",
+     "def": "Elle ne marche jamais"
+    },
+    {
+     "mot": "CHIEN",
+     "def": "Il t’accueille avant tout le monde"
+    }
+   ]
+  },
+  {
+   "palier": 3,
+   "grille": [
+    {
+     "mot": "GLYCEMIE",
+     "def": "Le sucre dans le sang"
+    },
+    {
+     "mot": "INSULINE",
+     "def": "Hormone qui fait baisser le sucre"
+    },
+    {
+     "mot": "LECTEUR",
+     "def": "Il lit la goutte au bout du doigt"
+    },
+    {
+     "mot": "AIGUILLE",
+     "def": "Fine, stérile, à usage unique"
+    },
+    {
+     "mot": "REPAS",
+     "def": "À ne pas sauter après l’insuline rapide"
+    }
+   ]
+  },
+  {
+   "palier": 3,
+   "grille": [
+    {
+     "mot": "COMPRESSE",
+     "def": "Carrée, blanche, souvent stérile"
+    },
+    {
+     "mot": "SPARADRAP",
+     "def": "Il colle, puis il arrache"
+    },
+    {
+     "mot": "SERUM",
+     "def": "Physiologique, pour rincer"
+    },
+    {
+     "mot": "CISEAUX",
+     "def": "Ils coupent la bande"
+    },
+    {
+     "mot": "PINCE",
+     "def": "Elle saisit sans toucher"
+    }
+   ]
+  },
+  {
+   "palier": 3,
+   "grille": [
+    {
+     "mot": "FATIGUE",
+     "def": "Elle s’invite en fin de tournée"
+    },
+    {
+     "mot": "PATIENCE",
+     "def": "Vertu des plaies qui traînent"
+    },
+    {
+     "mot": "DOUTE",
+     "def": "Il frappe à trois heures du matin"
+    },
+    {
+     "mot": "FIERTE",
+     "def": "Après une belle cicatrisation"
+    },
+    {
+     "mot": "TRISTESSE",
+     "def": "Émotion de la perte"
+    }
+   ]
+  },
+  {
+   "palier": 4,
+   "grille": [
+    {
+     "mot": "ORDONNANCE",
+     "def": "Indispensable, parfois illisible"
+    },
+    {
+     "mot": "MUTUELLE",
+     "def": "Elle complète le remboursement"
+    },
+    {
+     "mot": "FACTURE",
+     "def": "Le logiciel l’adore"
+    },
+    {
+     "mot": "LOGICIEL",
+     "def": "Il se met à jour pile ce matin"
+    },
+    {
+     "mot": "TAMPON",
+     "def": "Il donne un air officiel"
+    },
+    {
+     "mot": "REJET",
+     "def": "Mot redouté au retour de facturation"
+    }
+   ]
+  },
+  {
+   "palier": 4,
+   "grille": [
+    {
+     "mot": "GARROT",
+     "def": "Il serre avant la prise de sang"
+    },
+    {
+     "mot": "TUBES",
+     "def": "Ils partent au labo, étiquetés"
+    },
+    {
+     "mot": "ETIQUETTE",
+     "def": "Nom, prénom, date de naissance"
+    },
+    {
+     "mot": "COTON",
+     "def": "On appuie avec après la piqûre"
+    },
+    {
+     "mot": "BRASSARD",
+     "def": "Il serre le bras du tensiomètre"
+    },
+    {
+     "mot": "VEINE",
+     "def": "Elle roule parfois sous l’aiguille"
+    }
+   ]
+  },
+  {
+   "palier": 4,
+   "grille": [
+    {
+     "mot": "TELEPHONE",
+     "def": "Il sonne pendant le pansement"
+    },
+    {
+     "mot": "MESSAGE",
+     "def": "Laissé sur le répondeur du médecin"
+    },
+    {
+     "mot": "CAHIER",
+     "def": "Celui de liaison, chez le patient"
+    },
+    {
+     "mot": "REUNION",
+     "def": "Concertation autour d’un patient"
+    },
+    {
+     "mot": "SYNTHESE",
+     "def": "Résumé pour l’équipe"
+    },
+    {
+     "mot": "EQUIPE",
+     "def": "Seul on va vite, ensemble on va loin"
+    }
+   ]
+  },
+  {
+   "palier": 4,
+   "grille": [
+    {
+     "mot": "NEIGE",
+     "def": "Trente centimètres et pas de chasse-neige"
+    },
+    {
+     "mot": "TRACTEUR",
+     "def": "Devant toi, à 20 km/h"
+    },
+    {
+     "mot": "BOUCHON",
+     "def": "Le jour du marché"
+    },
+    {
+     "mot": "CREVAISON",
+     "def": "La roue a dit stop"
+    },
+    {
+     "mot": "DETOUR",
+     "def": "Route barrée, on contourne"
+    },
+    {
+     "mot": "VERGLAS",
+     "def": "Invisible et glissant, à l’aube"
+    }
+   ]
+  },
+  {
+   "palier": 5,
+   "grille": [
+    {
+     "mot": "CATHETER",
+     "def": "Petit tuyau laissé dans la veine"
+    },
+    {
+     "mot": "PERFUSION",
+     "def": "Goutte à goutte réglé"
+    },
+    {
+     "mot": "ESCARRE",
+     "def": "Plaie due à un appui prolongé"
+    },
+    {
+     "mot": "DIURESE",
+     "def": "Volume d’urine sur 24 heures"
+    },
+    {
+     "mot": "SONDE",
+     "def": "Urinaire, elle se change sur prescription"
+    },
+    {
+     "mot": "TUBULURE",
+     "def": "Elle relie la poche au cathéter"
+    },
+    {
+     "mot": "DEBIT",
+     "def": "Gouttes par minute"
+    }
+   ]
+  },
+  {
+   "palier": 5,
+   "grille": [
+    {
+     "mot": "PILULIER",
+     "def": "Matin, midi, soir, coucher"
+    },
+    {
+     "mot": "POSOLOGIE",
+     "def": "Combien, quand, comment"
+    },
+    {
+     "mot": "GELULE",
+     "def": "Capsule à avaler"
+    },
+    {
+     "mot": "COMPRIME",
+     "def": "Parfois sécable, jamais croustillant"
+    },
+    {
+     "mot": "INJECTION",
+     "def": "Sous-cutanée ou intramusculaire"
+    },
+    {
+     "mot": "PATCH",
+     "def": "Il colle et diffuse à travers la peau"
+    },
+    {
+     "mot": "SACHET",
+     "def": "Poudre à verser dans un verre d’eau"
+    }
+   ]
+  },
+  {
+   "palier": 5,
+   "grille": [
+    {
+     "mot": "FACTURATION",
+     "def": "Ta soirée du vendredi"
+    },
+    {
+     "mot": "NOMENCLATURE",
+     "def": "La liste qui dit combien vaut chaque acte"
+    },
+    {
+     "mot": "INDU",
+     "def": "Courrier qui réclame un vieux paiement"
+    },
+    {
+     "mot": "DOSSIER",
+     "def": "Il grossit à chaque passage"
+    },
+    {
+     "mot": "SIGNATURE",
+     "def": "Celle du médecin, en bas de la feuille"
+    },
+    {
+     "mot": "BORDEREAU",
+     "def": "Papier de l’envoi groupé"
+    },
+    {
+     "mot": "LOGICIEL",
+     "def": "Il veut une mise à jour, maintenant"
+    }
+   ]
+  },
+  {
+   "palier": 5,
+   "grille": [
+    {
+     "mot": "EMPATHIE",
+     "def": "Sentir avec l’autre, sans s’y noyer"
+    },
+    {
+     "mot": "ECOUTE",
+     "def": "Active, elle soigne aussi"
+    },
+    {
+     "mot": "PRESENCE",
+     "def": "Être là, vraiment"
+    },
+    {
+     "mot": "CONFIANCE",
+     "def": "Une clé confiée en est le signe"
+    },
+    {
+     "mot": "LIMITES",
+     "def": "Les poser, c’est se protéger"
+    },
+    {
+     "mot": "HUMOUR",
+     "def": "Il sauve des journées entières"
+    },
+    {
+     "mot": "RESPIRER",
+     "def": "À faire avant de répondre au téléphone"
+    }
+   ]
+  }
+ ]
+}

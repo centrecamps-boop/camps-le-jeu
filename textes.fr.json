@@ -1,0 +1,529 @@
+{
+  "titre": "CAMPS, le jeu",
+  "sousTitre": "Le jeu des soignants qui finissent à l'heure",
+  "chargement": [
+    "On charge le coffre…",
+    "On cherche les clés de la voiture…",
+    "On cherche une place de parking…",
+    "On prépare les transmissions…"
+  ],
+  "interface": {
+    "jouer": "Jouer",
+    "toucher": "Touche pour commencer",
+    "retour": "Retour",
+    "rejouer": "Rejouer",
+    "suivant": "Journée suivante",
+    "compris": "C'est parti",
+    "oui": "Oui",
+    "non": "Non",
+    "quitter": "Quitter la journée ?",
+    "quitterAide": "Ta progression dans cette journée sera perdue.",
+    "choixMetier": "Quel est ton métier ?",
+    "choixMetierAide": "Le jeu s'adapte : pièces, obstacles, blagues. Tu pourras changer dans les réglages.",
+    "bientot": "Bientôt",
+    "bientotAide": "Ce métier arrive bientôt, avec ses pièces, ses obstacles et ses blagues.",
+    "journee": "Journée",
+    "carte": "La tournée",
+    "salle": "La salle",
+    "patients": "Mes patients",
+    "casier": "Mon casier",
+    "reglages": "Réglages",
+    "cafes": "minutes gagnées",
+    "etoiles": "étoiles",
+    "avance": "Tu pars {m} en avance !",
+    "aLHeure": "Pile à l'heure !",
+    "tasses": "5 minutes par tranche d'avance : l'équipe t'attend en salle de pause.",
+    "bonusEquipe": "L'équipe t'attendait : +1 étoile",
+    "reste": "Un collègue reste",
+    "resteAide": "« Vas-y, je reste 15 minutes de plus » : +15 minutes, une fois par journée.",
+    "fait": "du travail fait",
+    "pasAssez": "Il te manque {n} étoile(s).",
+    "soigner": "Soigner",
+    "etape": "Étape",
+    "autonomie": "Autonomie retrouvée !",
+    "carteRemerciement": "Une carte de remerciement est arrivée",
+    "lireCarte": "Lire la carte",
+    "installer": "Installer",
+    "installe": "Installé",
+    "outilParJour": "Offre chaque journée :",
+    "outilsDuJour": "Tes outils du jour",
+    "primeGagnee": "Prime gagnée !",
+    "doublon": "Déjà dans ton casier : +2 étoiles",
+    "pause": "Une pause ?",
+    "pauseOui": "Je prends la pause",
+    "pauseNon": "Plus tard",
+    "pauseBonus": "+15 minutes gagnées si tu la prends",
+    "pauseFinie": "Pause terminée",
+    "reprendre": "Reprendre",
+    "reunionTitre": "Réunion pluripro !",
+    "reunionAide": "Qui vient t'aider ?",
+    "jaugeAide": "Chaque alignement remplit une chaise",
+    "carteDe": "La carte de {n}",
+    "ok": "D'accord",
+    "salleTitre": "La salle de l'équipe",
+    "pasAssezCafes": "Encore {n} minutes à gagner. Finis tes journées en avance : l'équipe t'attend en salle de pause.",
+    "pasAssezEtoiles": "Encore {n} étoiles. Chaque journée réussie en rapporte.",
+    "pauseCourte": "Pause courte (mode test)",
+    "metier": "Mon métier",
+    "cafeEquipe": "Les minutes de l'équipe",
+    "patientsAide": "Tes étoiles soignent tes patients, étape par étape, jusqu'à leur autonomie.",
+    "salleAide": "Tes minutes gagnées aménagent la salle. Chaque objet offre un outil par journée.",
+    "casierAide": "{n} sur {t}. Une prime par journée réussie ; un doublon rapporte 2 étoiles.",
+    "pauseEnCours": "Pause en cours",
+    "pauseAide": "Pose ton téléphone, regarde au loin, respire. Les minutes arrivent à la fin des 2 minutes.",
+    "son": "Sons",
+    "musique": "Musique",
+    "vibrations": "Vibrations",
+    "changerMetier": "Changer de métier",
+    "revoirTuto": "Revoir les explications",
+    "effacer": "Tout effacer",
+    "effacerConfirme": "Effacer toute ta progression ?",
+    "aPropos": "CAMPS, le jeu. Aucune donnée ne quitte ton appareil.",
+    "pasEncore": "Termine la journée d'avant pour ouvrir celle-ci.",
+    "introuvable": "Cette journée n'existe pas.",
+    "objectifs": "À faire",
+    "nouveau": "Nouveau !"
+  },
+  "bannieres": {
+    "combo4": "BELLE CASCADE !",
+    "combo6": "TOUTE L'ÉQUIPE S'Y MET !",
+    "victoire": "RELÈVE À L'HEURE !",
+    "defaite": "80 %, C'EST SUFFISANT",
+    "melange": "ON RANGE LE COFFRE",
+    "reunion": "RÉUNION PLURIPRO !",
+    "pot": "MR CAMPS À LA RESCOUSSE !",
+    "fleche": "EN PLEIN DANS LE MILLE !",
+    "defibrillateur": "ON CHOQUE !"
+  },
+  "mecaniques": {
+    "aligner": {
+      "titre": "Aligne 3 pièces",
+      "mots": "Trois pareilles : elles partent.",
+      "image": "idel-piece-boite-aiguilles"
+    },
+    "cadre": {
+      "titre": "La cadre en rollers",
+      "mots": "4 alignées : elle balaie la ligne.",
+      "image": "joker-cadre-rollers"
+    },
+    "reunion": {
+      "titre": "La réunion pluripro",
+      "mots": "Table pleine : un collègue t'aide.",
+      "image": "reunion-table"
+    },
+    "objet": {
+      "titre": "Le tube de sang",
+      "mots": "Fais-le descendre jusqu'au labo.",
+      "image": "idel-objectif-tube"
+    },
+    "facture": {
+      "titre": "La facture rejetée",
+      "mots": "Aligne à côté, trois fois.",
+      "image": "idel-obstacle-facture-rejetee"
+    },
+    "fleche": {
+      "titre": "La seringue fléchette",
+      "mots": "Carré de 4 : elle vise juste.",
+      "image": "joker-seringue-flechette"
+    },
+    "tracteur": {
+      "titre": "Le tracteur devant toi",
+      "mots": "Il bloque une ligne, patience.",
+      "image": "idel-obstacle-tracteur"
+    },
+    "defibrillateur": {
+      "titre": "Le défibrillateur",
+      "mots": "L ou T : on choque !",
+      "image": "joker-defibrillateur"
+    },
+    "teletransmission": {
+      "titre": "La télétransmission qui plante",
+      "mots": "Gros bloc : six alignements à côté.",
+      "image": "idel-obstacle-teletransmission"
+    },
+    "pot": {
+      "titre": "Mr CAMPS super-héros",
+      "mots": "5 alignées : toute une sorte s'envole.",
+      "image": "joker-mr-camps-heros"
+    },
+    "combinaison": {
+      "titre": "Deux jokers ensemble",
+      "mots": "Glisse un joker sur un joker.",
+      "image": "joker-defibrillateur"
+    },
+    "veine": {
+      "titre": "La veine qui roule",
+      "mots": "Aligne-la : elle est piquée.",
+      "image": "idel-obstacle-veine"
+    },
+    "indu": {
+      "titre": "L'indu de la Sécu",
+      "mots": "Il reprend du temps. Vite !",
+      "image": "idel-boss-indu"
+    },
+    "trois": {
+      "titre": "Aligne 3 pièces",
+      "mots": "Trois pareilles : elles partent.",
+      "image": "idel-piece-boite-aiguilles"
+    },
+    "quatre": {
+      "titre": "Plus de pièces à ramasser",
+      "mots": "Quatre pièces, on vise plus haut.",
+      "image": "idel-piece-couche"
+    },
+    "cinq": {
+      "titre": "Une 5e pièce",
+      "mots": "Le thermomètre arrive aussi.",
+      "image": "idel-piece-thermometre"
+    },
+    "ramasser": {
+      "titre": "Ramasse ce qu’on demande",
+      "mots": "Regarde le haut : ta liste.",
+      "image": "idel-piece-seringue"
+    },
+    "sixieme": {
+      "titre": "Une 6e pièce",
+      "mots": "Les gants : plus de choix.",
+      "image": "idel-piece-gants"
+    },
+    "stylo": {
+      "titre": "Le stylo rouge",
+      "mots": "Il raye une pièce. Vise bien.",
+      "image": "stylo-rouge-patient"
+    },
+    "boss": {
+      "titre": "La photocopieuse qui bourre",
+      "mots": "Pile au moment des transmissions.",
+      "image": "idel-boss-indu"
+    },
+    "outil-bassin": {
+      "titre": "Le bassin",
+      "mots": "Un nouvel outil, en bas.",
+      "image": "outil-bassin"
+    },
+    "outil-brancard": {
+      "titre": "Le brancard",
+      "mots": "Un nouvel outil, en bas.",
+      "image": "outil-brancard"
+    },
+    "outil-ascenseur": {
+      "titre": "L’ascenseur",
+      "mots": "Un nouvel outil, en bas.",
+      "image": "outil-ascenseur"
+    },
+    "outil-sirene": {
+      "titre": "La sirène",
+      "mots": "Un nouvel outil, en bas.",
+      "image": "outil-sirene"
+    }
+  },
+  "jokers": {
+    "lh": {
+      "nom": "La cadre en rollers",
+      "effet": "4 en ligne : vide toute la ligne ou la colonne."
+    },
+    "fl": {
+      "nom": "La seringue fléchette",
+      "effet": "Carré de 4 : frappe autour d'elle, puis vole vers l'objectif le plus utile et le fait sauter avec ses voisins."
+    },
+    "bin": {
+      "nom": "Le défibrillateur",
+      "effet": "L ou T : dégage un carré de 5 × 5."
+    },
+    "pot": {
+      "nom": "Mr CAMPS super-héros",
+      "effet": "5 en ligne : glisse-le sur une pièce, toute la sorte s'envole."
+    }
+  },
+  "outils": {
+    "bassin": {
+      "nom": "Le coup de bassin",
+      "court": "Bassin",
+      "image": "outil-bassin",
+      "aide": "Touche une case : elle casse avec ses 4 voisines. Même un bloc.",
+      "banniere": "BONG !"
+    },
+    "brancard": {
+      "nom": "Le brancard lancé",
+      "court": "Brancard",
+      "image": "outil-brancard",
+      "aide": "Touche une case : toute la ligne y passe.",
+      "banniere": "BRANCARD LANCÉ !"
+    },
+    "ascenseur": {
+      "nom": "L'ascenseur en chute libre",
+      "court": "Ascenseur",
+      "image": "outil-ascenseur",
+      "aide": "Touche une case : toute la colonne descend.",
+      "banniere": "CHUTE LIBRE !"
+    },
+    "sirene": {
+      "nom": "La sirène du SAMU",
+      "court": "Sirène",
+      "image": "outil-sirene",
+      "aide": "Touche le plateau : chaque obstacle prend un coup.",
+      "banniere": "PIN-PON !"
+    }
+  },
+  "combinaisons": [
+    [
+      "lh+lh",
+      "RÉUNION DE CADRES !",
+      "Une ligne et une colonne en croix."
+    ],
+    [
+      "fl+lh",
+      "LIVRAISON EXPRESS !",
+      "La seringue emmène la cadre sur l'objectif, qui balaie la ligne."
+    ],
+    [
+      "bin+lh",
+      "LA CADRE SURVOLTÉE !",
+      "3 lignes et 3 colonnes."
+    ],
+    [
+      "lh+pot",
+      "TOUTES LES CADRES EN ROLLERS !",
+      "Toute une sorte devient des cadres, qui partent."
+    ],
+    [
+      "fl+fl",
+      "TRIPLE DANS LE MILLE !",
+      "3 seringues vers 3 objectifs."
+    ],
+    [
+      "bin+fl",
+      "CHOC À DISTANCE !",
+      "La seringue emmène le défibrillateur sur l'objectif."
+    ],
+    [
+      "fl+pot",
+      "PLUIE DE SERINGUES !",
+      "Toute une sorte devient des seringues vers les objectifs."
+    ],
+    [
+      "bin+bin",
+      "DOUBLE CHOC !",
+      "Explosion de 5 × 5."
+    ],
+    [
+      "bin+pot",
+      "ON CHOQUE TOUT LE MONDE !",
+      "Toute une sorte devient des défibrillateurs."
+    ],
+    [
+      "pot+pot",
+      "LA RELÈVE EST ARRIVÉE !",
+      "Tout le plateau."
+    ]
+  ],
+  "salle": [
+    {
+      "id": "canape",
+      "nom": "Le canapé",
+      "famille": "Se poser",
+      "cout": 3,
+      "outil": "bassin",
+      "ligne": "Un vrai canapé. Celui où on s'assoit cinq minutes et où on reste dix."
+    },
+    {
+      "id": "fauteuil-massant",
+      "nom": "Le fauteuil massant",
+      "famille": "Se poser",
+      "cout": 8,
+      "outil": "sirene",
+      "ligne": "Il masse le dos de ceux qui portent tout le monde."
+    },
+    {
+      "id": "coin-sieste",
+      "nom": "Le coin sieste",
+      "famille": "Se poser",
+      "cout": 9,
+      "outil": "ascenseur",
+      "ligne": "Vingt minutes de sieste entre deux tournées. Le meilleur soin du monde."
+    },
+    {
+      "id": "fenetre",
+      "nom": "La fenêtre avec vue",
+      "famille": "Se poser",
+      "cout": 5,
+      "outil": "brancard",
+      "ligne": "Une fenêtre sur les monts. On y regarde loin, ça repose les yeux et le reste."
+    },
+    {
+      "id": "table",
+      "nom": "La grande table commune",
+      "famille": "Partager",
+      "cout": 6,
+      "outil": "sirene",
+      "ligne": "La table où se tiennent les réunions pluripro. Tout le monde a sa chaise."
+    },
+    {
+      "id": "machine-cafe",
+      "nom": "La machine à café qui marche",
+      "famille": "Partager",
+      "cout": 3,
+      "outil": "brancard",
+      "ligne": "Elle marche. Du premier coup. Tous les jours."
+    },
+    {
+      "id": "frigo",
+      "nom": "Le frigo partagé",
+      "famille": "Partager",
+      "cout": 5,
+      "outil": "bassin",
+      "ligne": "Un frigo propre, avec une étagère pour chacun. Et les yaourts restent à leur place."
+    },
+    {
+      "id": "panier-gateaux",
+      "nom": "Le panier à gâteaux",
+      "famille": "Partager",
+      "cout": 4,
+      "outil": "ascenseur",
+      "ligne": "Toujours un gâteau dedans. Personne ne sait qui le remplit, tout le monde dit merci."
+    },
+    {
+      "id": "plantes",
+      "nom": "Les plantes",
+      "famille": "Se faire du bien",
+      "cout": 3,
+      "outil": "ascenseur",
+      "ligne": "Des plantes vertes, arrosées par tout le monde, à tour de rôle."
+    },
+    {
+      "id": "bouilloire",
+      "nom": "La bouilloire et les tisanes",
+      "famille": "Se faire du bien",
+      "cout": 4,
+      "outil": "bassin",
+      "ligne": "Verveine, tilleul, thym du jardin. Pour les fins de journée."
+    },
+    {
+      "id": "photo-equipe",
+      "nom": "La photo d'équipe",
+      "famille": "Se reconnaître",
+      "cout": 5,
+      "outil": "brancard",
+      "ligne": "Toute l'équipe sur une photo. Tout le monde sourit, même ceux qui ont fermé les yeux."
+    },
+    {
+      "id": "planning",
+      "nom": "Le planning lisible",
+      "famille": "Se reconnaître",
+      "cout": 6,
+      "outil": "sirene",
+      "ligne": "Un planning clair, affiché, à jour. Chacun sait quand il souffle."
+    },
+    {
+      "id": "casiers",
+      "nom": "Les casiers neufs",
+      "famille": "Se reconnaître",
+      "cout": 6,
+      "outil": "bassin",
+      "ligne": "Un casier par personne, avec son nom dessus. Et une clé qui tourne."
+    }
+  ],
+  "raretes": [
+    {
+      "nom": "Commune",
+      "couleur": "#c9956a",
+      "poids": 55
+    },
+    {
+      "nom": "Rare",
+      "couleur": "#6b7a2e",
+      "poids": 28
+    },
+    {
+      "nom": "Épique",
+      "couleur": "#2a9d8f",
+      "poids": 13
+    },
+    {
+      "nom": "Légendaire",
+      "couleur": "#e5ad3c",
+      "poids": 4
+    }
+  ],
+  "primes": [
+    {
+      "id": "cafe-pret",
+      "r": 0,
+      "nom": "La place de parking libre devant le cabinet",
+      "ligne": "Quelqu'un a bougé sa voiture pour toi. Ça change une matinée."
+    },
+    {
+      "id": "papiers-prets",
+      "r": 0,
+      "nom": "Les papiers prêts sur la toile cirée",
+      "ligne": "Carte Vitale, ordonnance, mutuelle : tout est là, aligné. Un rêve."
+    },
+    {
+      "id": "transmissions-claires",
+      "r": 0,
+      "nom": "Les transmissions claires",
+      "ligne": "Tout est écrit, tout est lisible. Tu sais exactement où tu vas."
+    },
+    {
+      "id": "ordonnance-lisible",
+      "r": 0,
+      "nom": "L'ordonnance lisible",
+      "ligne": "Pas besoin de deviner. Tu peux même lire la posologie."
+    },
+    {
+      "id": "pharmacie-stock",
+      "r": 1,
+      "nom": "La pharmacie qui a tout en stock",
+      "ligne": "Tout. En stock. Le jour même."
+    },
+    {
+      "id": "medocs-seul",
+      "r": 1,
+      "nom": "Le patient qui a pris ses médocs tout seul",
+      "ligne": "Le pilulier est vide pile où il faut. L'autonomie, c'est beau."
+    },
+    {
+      "id": "selle-du-jour",
+      "r": 1,
+      "nom": "La selle du jour",
+      "ligne": "Après quatre jours d'attente, enfin. Tout le monde respire, surtout le patient."
+    },
+    {
+      "id": "veine-premier-coup",
+      "r": 2,
+      "nom": "La veine du premier coup",
+      "ligne": "Garrot, piqûre, tube rempli. Du premier coup."
+    },
+    {
+      "id": "medecin-rappelle",
+      "r": 2,
+      "nom": "Le médecin qui rappelle dans l'heure",
+      "ligne": "Tu as laissé un message à 10 h. Il rappelle à 10 h 40."
+    },
+    {
+      "id": "nuit-sans-sonnette",
+      "r": 3,
+      "nom": "La nuit sans sonnette",
+      "ligne": "Pas un appel, pas un bip. La nuit entière pour dormir."
+    }
+  ],
+  "metiers": [
+    "infirmier-liberal",
+    "pharmacien",
+    "generaliste",
+    "ide-service",
+    "medecin-hospitalier"
+  ],
+  "decouvertes": {
+    "reunion-de-cadres": "Deux cadres en rollers ensemble : une ligne et une colonne partent en croix. Celle-là, je l'ai trouvée par hasard, moi aussi.",
+    "livraison-express": "La seringue emmène la cadre droit sur ce qu'il te reste à ramasser, et elle balaie la ligne. J'en rêvais, les jours de grosse tournée.",
+    "cadre-survoltee": "La cadre et le défibrillateur : trois lignes et trois colonnes d'un coup. Garde-la pour quand le plateau coince.",
+    "toutes-les-cadres": "La cadre avec moi en super-héros : toute une sorte de pièces devient des cadres, et elles partent. Ça, c'est une équipe.",
+    "triple-dans-le-mille": "Deux seringues ensemble : trois partent vers tes objectifs. Moi, je n'ai jamais visé aussi bien.",
+    "choc-a-distance": "La seringue emmène le défibrillateur sur ton objectif, et on choque là-bas, sur cinq cases sur cinq. Pratique quand tu ne peux pas être partout.",
+    "pluie-de-seringues": "La seringue avec moi : toute une sorte devient des seringues qui filent vers tes objectifs. Tu n'as même pas à viser.",
+    "double-choc": "Deux défibrillateurs : une explosion de sept cases sur sept. Recule un peu, quand même.",
+    "on-choque-tout-le-monde": "Le défibrillateur avec moi : toute une sorte devient des défibrillateurs. Personne ne l'avait prévu, moi non plus.",
+    "la-releve-est-arrivee": "Deux fois moi : tout le plateau part d'un coup. Ce jour-là, tout le monde rentre à l'heure."
+  }
+}

@@ -1,0 +1,364 @@
+{
+  "faits": [
+    {
+      "id": "f01",
+      "texte": "En 1816, Laennec roule une feuille de papier en tube pour écouter le cœur d'une jeune patiente sans coller l'oreille contre sa poitrine. Le stéthoscope est né… par pudeur.",
+      "source": "R. Laennec, De l'auscultation médiate, 1819",
+      "theme": "medecine"
+    },
+    {
+      "id": "f02",
+      "texte": "Les gants en caoutchouc du bloc opératoire sont nés vers 1889 pour protéger les mains d'une infirmière, Caroline Hampton, abîmées par les antiseptiques.",
+      "source": "S. Lathan, Proceedings (Baylor Univ. Med. Center), 2010",
+      "theme": "soin"
+    },
+    {
+      "id": "f03",
+      "texte": "On a longtemps dit que le corps portait 10 bactéries pour 1 cellule humaine. En 2016, des chercheurs ont recompté : il y en a à peu près autant des deux.",
+      "source": "Sender, Fuchs, Milo, PLoS Biology, 2016",
+      "theme": "corps"
+    },
+    {
+      "id": "f04",
+      "texte": "La pasteurisation n'a pas été inventée pour le lait, mais pour le vin : Pasteur dépose son brevet en 1865 pour l'empêcher de tourner.",
+      "source": "Institut Pasteur, Notre histoire : 1862-1877",
+      "theme": "culture"
+    },
+    {
+      "id": "f05",
+      "texte": "En 1847, à Vienne, Semmelweis fait laver les mains des médecins au chlorure de chaux : la mortalité des jeunes accouchées chute. Il faudra des années pour qu'on le croie.",
+      "source": "I. Semmelweis, Die Ätiologie des Kindbettfiebers, 1861",
+      "theme": "medecine"
+    },
+    {
+      "id": "f06",
+      "texte": "Florence Nightingale était aussi statisticienne : en 1858, elle devient la première femme admise à la Société de statistique de Londres.",
+      "source": "MacTutor History of Mathematics, Univ. St Andrews",
+      "theme": "soin"
+    },
+    {
+      "id": "f07",
+      "texte": "La « carte de la langue » (le sucré au bout, l'amer au fond) est une légende : toutes les zones de la langue perçoivent toutes les saveurs.",
+      "source": "Chandrashekar et al., Nature, 2006",
+      "theme": "corps"
+    },
+    {
+      "id": "f08",
+      "texte": "Le mot « vaccin » vient du latin vacca, la vache : Jenner protégeait de la variole avec la vaccine, une maladie bénigne des vaches.",
+      "source": "E. Jenner, An Inquiry into the Variolae Vaccinae, 1798",
+      "theme": "culture"
+    },
+    {
+      "id": "f09",
+      "texte": "L'une des toutes premières radiographies, en décembre 1895, montre la main d'Anna Bertha, l'épouse de Röntgen, avec son alliance.",
+      "source": "Wellcome Collection, « Hand mit Ringen », 1895",
+      "theme": "medecine"
+    },
+    {
+      "id": "f10",
+      "texte": "Dès 1633, Louise de Marillac et Vincent de Paul fondent les Filles de la Charité, qui soignent les malades pauvres chez eux. Les soins à domicile ont près de 400 ans.",
+      "source": "Encyclopædia Universalis, « Filles de la Charité »",
+      "theme": "soin"
+    },
+    {
+      "id": "f11",
+      "texte": "Un bébé naît avec des rotules en cartilage : elles ne deviennent des os que plus tard, pendant l'enfance.",
+      "source": "Gray's Anatomy, 42e édition, 2020",
+      "theme": "corps"
+    },
+    {
+      "id": "f12",
+      "texte": "La grippe de 1918 n'avait rien d'espagnol : l'Espagne, neutre pendant la guerre, était l'un des rares pays où la presse en parlait librement.",
+      "source": "J. M. Barry, The Great Influenza, 2004",
+      "theme": "culture"
+    },
+    {
+      "id": "f13",
+      "texte": "La variole est la seule maladie humaine éradiquée de la planète : l'OMS l'a déclaré officiellement en 1980.",
+      "source": "OMS, Variole",
+      "theme": "medecine"
+    },
+    {
+      "id": "f14",
+      "texte": "Le 12 mai, Journée internationale des infirmières, n'est pas une date au hasard : c'est l'anniversaire de Florence Nightingale, née en 1820.",
+      "source": "Conseil international des infirmières (CII)",
+      "theme": "soin"
+    },
+    {
+      "id": "f15",
+      "texte": "Le cerveau pèse environ 2 % du poids du corps, mais il consomme à lui seul près de 20 % de son énergie au repos.",
+      "source": "Raichle et Gusnard, PNAS, 2002",
+      "theme": "corps"
+    },
+    {
+      "id": "f16",
+      "texte": "« Hôpital » et « hôtel » sont cousins : les deux viennent du latin hospes, l'hôte. Au départ, l'hôpital accueillait les pauvres et les voyageurs.",
+      "source": "CNRTL, étymologie d'« hôpital »",
+      "theme": "culture"
+    },
+    {
+      "id": "f17",
+      "texte": "En 1928, au retour de vacances, Fleming trouve une boîte de culture envahie par une moisissure qui tue les bactéries autour d'elle : la pénicilline.",
+      "source": "A. Fleming, Br. J. Exp. Pathol., 1929",
+      "theme": "medecine"
+    },
+    {
+      "id": "f18",
+      "texte": "Une friction hydro-alcoolique bien faite dure 20 à 30 secondes : on frotte jusqu'à ce que les mains soient sèches.",
+      "source": "OMS, Recommandations pour l'hygiène des mains, 2009",
+      "theme": "soin"
+    },
+    {
+      "id": "f19",
+      "texte": "Les ongles des mains poussent environ deux fois plus vite que ceux des pieds.",
+      "source": "Yaemsiri et al., J. Eur. Acad. Dermatol. Venereol., 2010",
+      "theme": "corps"
+    },
+    {
+      "id": "f20",
+      "texte": "Le mot « quarantaine » vient des quarante jours d'isolement imposés aux navires, à la fin du Moyen Âge, pour se protéger de la peste.",
+      "source": "CDC, History of Quarantine",
+      "theme": "culture"
+    },
+    {
+      "id": "f21",
+      "texte": "Le 6 juillet 1885, Pasteur vaccine contre la rage Joseph Meister, 9 ans, mordu par un chien. L'enfant survit et deviendra plus tard gardien de l'Institut Pasteur.",
+      "source": "Institut Pasteur, Louis Pasteur et la rage",
+      "theme": "medecine"
+    },
+    {
+      "id": "f22",
+      "texte": "Le premier Samu de France est né à Toulouse en 1968, avec une idée simple : faire venir les soins au patient plutôt que l'inverse.",
+      "source": "Samu-Urgences de France, Histoire de la médecine d'urgence",
+      "theme": "soin"
+    },
+    {
+      "id": "f23",
+      "texte": "Le plus petit os du corps, l'étrier, se cache dans l'oreille : il mesure à peine 3 millimètres.",
+      "source": "Gray's Anatomy, 42e édition, 2020",
+      "theme": "corps"
+    },
+    {
+      "id": "f24",
+      "texte": "« Placebo » veut dire « je plairai » en latin.",
+      "source": "CNRTL, étymologie de « placebo »",
+      "theme": "culture"
+    },
+    {
+      "id": "f25",
+      "texte": "En 1537, à court d'huile bouillante pour les plaies, Ambroise Paré essaie un baume doux : ses blessés vont mieux. Sa devise : « Je le pansai, Dieu le guérit. »",
+      "source": "A. Paré, La Méthode de traicter les playes, 1545",
+      "theme": "medecine"
+    },
+    {
+      "id": "f26",
+      "texte": "Avec l'âge, la sensation de soif diminue : une personne âgée peut manquer d'eau sans avoir soif. D'où l'habitude de proposer à boire souvent.",
+      "source": "Santé publique France, Canicule et santé",
+      "theme": "soin"
+    },
+    {
+      "id": "f27",
+      "texte": "Mis bout à bout, l'ADN d'une seule de nos cellules mesurerait environ 2 mètres.",
+      "source": "Alberts et al., Biologie moléculaire de la cellule",
+      "theme": "corps"
+    },
+    {
+      "id": "f28",
+      "texte": "Louis Braille, aveugle depuis l'enfance, publie son écriture en points en relief en 1829. Il n'a que 20 ans.",
+      "source": "L. Braille, Procédé pour écrire les paroles…, 1829",
+      "theme": "culture"
+    },
+    {
+      "id": "f29",
+      "texte": "En 1747, James Lind, médecin de marine, compare six traitements du scorbut chez douze marins : ceux qui mangent des agrumes guérissent. Un des premiers essais cliniques.",
+      "source": "J. Lind, A Treatise of the Scurvy, 1753",
+      "theme": "medecine"
+    },
+    {
+      "id": "f30",
+      "texte": "Une tique se retire au tire-tique, le plus tôt possible, sans mettre d'éther ni d'alcool avant : ces produits n'aident pas.",
+      "source": "Gouvernement (info.gouv.fr), Tiques : prévenir et agir",
+      "theme": "soin"
+    },
+    {
+      "id": "f31",
+      "texte": "Le cœur bat environ 100 000 fois par jour, sans jamais prendre de vacances.",
+      "source": "Fédération française de cardiologie",
+      "theme": "corps"
+    },
+    {
+      "id": "f32",
+      "texte": "L'umami, la cinquième saveur, a été identifié par le chimiste japonais Kikunae Ikeda en étudiant un bouillon d'algues.",
+      "source": "K. Ikeda, Journal of the Tokyo Chemical Society, 1909",
+      "theme": "culture"
+    },
+    {
+      "id": "f33",
+      "texte": "Karl Landsteiner découvre les groupes sanguins A, B et O en 1901. La Journée mondiale du don de sang, le 14 juin, est le jour de sa naissance.",
+      "source": "OMS, Journée mondiale du donneur de sang",
+      "theme": "medecine"
+    },
+    {
+      "id": "f34",
+      "texte": "En France, depuis 2007, tout le monde a le droit d'utiliser un défibrillateur automatisé externe, même sans être soignant. L'appareil guide à la voix.",
+      "source": "ANSM ; décret n° 2007-705 du 4 mai 2007",
+      "theme": "soin"
+    },
+    {
+      "id": "f35",
+      "texte": "Même de vrais jumeaux n'ont pas les mêmes empreintes digitales.",
+      "source": "Jain, Prabhakar, Pankanti, Pattern Recognition, 2002",
+      "theme": "corps"
+    },
+    {
+      "id": "f36",
+      "texte": "« Clinique » vient du grec klinê, le lit : la médecine clinique, c'est celle qui se fait au chevet du malade.",
+      "source": "CNRTL, étymologie de « clinique »",
+      "theme": "culture"
+    },
+    {
+      "id": "f37",
+      "texte": "Pendant la Grande Guerre, Marie Curie équipe des voitures de radiologie, les « petites Curie », et apprend à conduire pour aller elle-même près du front.",
+      "source": "Musée Curie, Les « petites Curie »",
+      "theme": "medecine"
+    },
+    {
+      "id": "f38",
+      "texte": "Les « ambulances volantes » du chirurgien Larrey, imaginées en 1792, vont chercher les blessés pendant la bataille au lieu d'attendre la fin des combats.",
+      "source": "Académie nationale de chirurgie, e-mémoires, 2004",
+      "theme": "soin"
+    },
+    {
+      "id": "f39",
+      "texte": "Un globule rouge vit environ 120 jours : chaque seconde, le corps en fabrique des millions pour les remplacer.",
+      "source": "Guyton et Hall, Traité de physiologie médicale",
+      "theme": "corps"
+    },
+    {
+      "id": "f40",
+      "texte": "« Patient » vient du latin patiens, « celui qui endure ». Rien à voir, au départ, avec la salle d'attente.",
+      "source": "CNRTL, étymologie de « patient »",
+      "theme": "culture"
+    },
+    {
+      "id": "f41",
+      "texte": "En 1875, Madeleine Brès devient la première Française docteure en médecine. Sa thèse portait sur l'allaitement.",
+      "source": "BIU Santé, L'entrée des femmes en médecine",
+      "theme": "medecine"
+    },
+    {
+      "id": "f42",
+      "texte": "Les plaquettes données ne se conservent que 7 jours, contre 42 pour les globules rouges : d'où les appels réguliers au don.",
+      "source": "EFS, Guide du donneur, 2025",
+      "theme": "soin"
+    },
+    {
+      "id": "f43",
+      "texte": "Le corps d'un adulte est fait d'environ 60 % d'eau.",
+      "source": "Guyton et Hall, Traité de physiologie médicale",
+      "theme": "corps"
+    },
+    {
+      "id": "f44",
+      "texte": "« Infirmier » vient d'« infirme », du latin infirmus : « qui n'est pas ferme ». L'infirmier, c'est celui qui s'occupe des plus fragiles.",
+      "source": "CNRTL, étymologie d'« infirmier »",
+      "theme": "culture"
+    },
+    {
+      "id": "f45",
+      "texte": "Le 16 octobre 1846, à Boston, une opération est faite sous éther devant des médecins : c'est la naissance de l'anesthésie moderne.",
+      "source": "H. J. Bigelow, Boston Med. Surg. Journal, 1846",
+      "theme": "medecine"
+    },
+    {
+      "id": "f46",
+      "texte": "L'OMS résume l'hygiène des mains en 5 moments : avant de toucher le patient, avant un geste propre, après un risque d'exposition, après le patient, après son environnement.",
+      "source": "OMS, Les 5 indications de l'hygiène des mains, 2009",
+      "theme": "soin"
+    },
+    {
+      "id": "f47",
+      "texte": "La cornée, à l'avant de l'œil, n'a pas de vaisseaux sanguins : elle prend une bonne part de son oxygène directement dans l'air.",
+      "source": "Gray's Anatomy, 42e édition, 2020",
+      "theme": "corps"
+    },
+    {
+      "id": "f48",
+      "texte": "Le mot « vitamine » a été inventé en 1912 par Casimir Funk : « vital » + « amine ». On a compris ensuite que toutes ne sont pas des amines.",
+      "source": "C. Funk, Journal of State Medicine, 1912",
+      "theme": "culture"
+    },
+    {
+      "id": "f49",
+      "texte": "En 1854, à Londres, John Snow pointe sur une carte les morts du choléra et remonte jusqu'à une pompe à eau. L'épidémiologie moderne est née.",
+      "source": "J. Snow, On the Mode of Communication of Cholera, 1855",
+      "theme": "medecine"
+    },
+    {
+      "id": "f50",
+      "texte": "C'est un décret de 1922 qui crée en France le brevet permettant de porter le titre d'infirmière diplômée de l'État.",
+      "source": "Décret du 27 juin 1922, Journal officiel",
+      "theme": "soin"
+    },
+    {
+      "id": "f51",
+      "texte": "Le bâillement est contagieux : voir quelqu'un bâiller, ou même y penser, suffit souvent à déclencher le sien. Ça marche, là ?",
+      "source": "R. Provine, American Scientist, 2005",
+      "theme": "corps"
+    },
+    {
+      "id": "f52",
+      "texte": "Le serpent du logo de l'OMS s'enroule sur le bâton d'Asclépios, dieu grec de la médecine. Le caducée à deux serpents, lui, est celui d'Hermès.",
+      "source": "OMS, Le drapeau et l'emblème de l'OMS",
+      "theme": "culture"
+    },
+    {
+      "id": "f53",
+      "texte": "En janvier 1922, à Toronto, Leonard Thompson, 14 ans, reçoit l'une des premières injections d'insuline. Le diabète de type 1 cesse d'être une condamnation.",
+      "source": "Nobel Prize, Physiologie ou médecine 1923",
+      "theme": "medecine"
+    },
+    {
+      "id": "f54",
+      "texte": "Un massage cardiaque se fait à un rythme de 100 à 120 compressions par minute : plus vite qu'on ne l'imagine.",
+      "source": "European Resuscitation Council, recommandations 2021",
+      "theme": "soin"
+    },
+    {
+      "id": "f55",
+      "texte": "On passe environ un tiers de sa vie à dormir.",
+      "source": "Inserm, dossier Sommeil",
+      "theme": "corps"
+    },
+    {
+      "id": "f56",
+      "texte": "La maladie de Lyme doit son nom à Lyme, une petite ville du Connecticut où une série d'arthrites a été étudiée dans les années 1970.",
+      "source": "Steere et al., Arthritis & Rheumatism, 1977",
+      "theme": "culture"
+    },
+    {
+      "id": "f57",
+      "texte": "Les 37 °C de la température normale ont été popularisés par Wunderlich en 1868. On sait aujourd'hui que la moyenne est un peu plus basse.",
+      "source": "Mackowiak et al., JAMA, 1992",
+      "theme": "medecine"
+    },
+    {
+      "id": "f58",
+      "texte": "Les thermomètres médicaux à mercure ne peuvent plus être mis en vente en France depuis le 1er mars 1999.",
+      "source": "Arrêté du 24 décembre 1998, Légifrance",
+      "theme": "soin"
+    },
+    {
+      "id": "f59",
+      "texte": "Le foie sait repousser : on peut en donner une partie de son vivant, et l'organe retrouve presque sa taille en quelques mois.",
+      "source": "Agence de la biomédecine, Le don du vivant",
+      "theme": "corps"
+    },
+    {
+      "id": "f60",
+      "texte": "Henry Dunant fonde la Croix-Rouge après avoir vu les blessés de Solférino, en 1859. En 1901, il reçoit le tout premier prix Nobel de la paix, partagé.",
+      "source": "CICR, Histoire du CICR",
+      "theme": "culture"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": 1,
+  "titre": "Les géraniums de Mme Bonnet",
+  "type": "patient",
+  "statut": "v1 à valider",
+  "resume": "Rose Bonnet, 84 ans, a un ulcère de jambe qui ne cicatrise pas depuis des semaines, malgré des pansements bien faits. On cherche du côté du pansement, puis de l'infection : fausse piste. En lui demandant ce qui compte pour elle, on découvre qu'elle passe ses après-midis assise devant la fenêtre, jambes pendantes, à guetter le facteur qui apporte les cartes de son petit-fils parti au Canada. Le kiné installe un repose-jambes devant la fenêtre, l'infirmière l'aide à appeler son petit-fils en visio chaque semaine : la plaie se referme. Message : deux minutes pour savoir ce qui compte pour le patient, ça soigne aussi.",
+  "enigmes": {
+    "cas": "Pourquoi l'ulcère de Mme Bonnet ne cicatrise-t-il pas ?",
+    "soignant": "Qu'est-ce qu'on ne lui a jamais demandé, et pourquoi ?"
+  },
+  "personnages": {
+    "rose": { "nom": "Rose Bonnet", "role": "84 ans, patiente", "image": "ch01-rose" },
+    "kine": { "nom": "Yanis", "role": "kiné du village", "image": "ch01-kine" },
+    "medecin": { "nom": "Dr Claire Vidal", "role": "médecin traitante", "image": "ch01-medecin" },
+    "pharma": { "nom": "Hélène", "role": "pharmacienne", "image": "ch01-pharma" },
+    "theo": { "nom": "Théo", "role": "petit-fils de Rose, à Montréal", "image": "ch01-theo" }
+  },
+  "mots": ["ULCERE", "JAMBE", "FENETRE", "FACTEUR", "CARTE", "CANADA", "GERANIUM", "PANSEMENT", "CHEVILLE", "OEDEME", "FAUTEUIL", "VISIO", "TABLETTE", "COUSSIN", "PLAIE", "KINE", "ECOUTE", "LETTRE"],
+  "ouverture": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "neutre", "texte": "Mardi, 8 h 10. Une petite maison au bout du village. Des géraniums rouges à la fenêtre, et un ulcère à la jambe droite qui ne se referme pas." },
+    { "decor": "domicile", "qui": "rose", "humeur": "content", "texte": "Ah, c'est vous ! Entrez, la porte est ouverte. Elle est toujours ouverte, de toute façon." },
+    { "decor": "domicile", "qui": "mr", "humeur": "neutre", "texte": "Premier jour, hein ? Je me souviens du mien, j'avais les mains moites. J'ai été soignant longtemps, aujourd'hui je suis coach. Allez, on y va ensemble." },
+    { "decor": "domicile", "qui": "rose", "humeur": "inquiet", "texte": "Trois semaines que vous changez ce pansement, et ça ne bouge pas. Je dois être trop vieille pour guérir, voilà tout.", "marque": "enigme" }
+  ],
+  "niveaux": [
+    {
+      "jeu": "journee",
+      "titre": "La première visite",
+      "fonction": "évaluer",
+      "indice": "La plaie est propre, le pansement bien posé. Le problème est ailleurs.",
+      "avant": [
+        { "decor": "domicile", "qui": "mr", "humeur": "content", "texte": "On commence doucement. Trois objets dans ta mallette, c'est tout. Le reste viendra." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "neutre", "texte": "Pas d'odeur, pas de rougeur autour. La plaie est propre. Alors pourquoi elle ne se referme pas ?", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Le soin du soir",
+      "fonction": "soigner",
+      "indice": "Le soir, ses chevilles sont gonflées. Le matin, beaucoup moins.",
+      "avant": [
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Repasser le soir, ça change tout. Tu vois la même personne, mais pas la même jambe." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "18 h 40. Les chevilles de Rose ont doublé depuis ce matin. Qu'est-ce qu'elle fait de ses journées ?", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "devine",
+      "titre": "Ce qu'elle regarde",
+      "fonction": "évaluer",
+      "indice": "Son fauteuil est tourné vers la fenêtre, pas vers la télé.",
+      "devine": { "mot": "FENETRE", "indices": ["Rose y passe ses après-midis.", "Les géraniums rouges sont devant.", "On regarde la rue à travers."] },
+      "avant": [
+        { "decor": "officine", "qui": "pharma", "humeur": "neutre", "texte": "Et si on changeait de pansement ? J'ai un hydrocolloïde qui marche bien sur ce genre de plaie.", "marque": "fausse-piste" },
+        { "decor": "officine", "qui": "mr", "humeur": "neutre", "texte": "On a tous fait ça : changer le produit quand on ne comprend pas. Moi le premier. Regarde d'abord la pièce où elle vit." }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Le prélèvement",
+      "fonction": "surveiller",
+      "indice": "Le prélèvement revient normal : pas d'infection.",
+      "avant": [
+        { "decor": "telephone", "qui": "medecin", "humeur": "inquiet", "texte": "Trois semaines sans progrès, je préfère éliminer une infection. Vous me faites un prélèvement demain ?", "marque": "fausse-piste" }
+      ],
+      "apres": [
+        { "decor": "telephone", "qui": "medecin", "humeur": "neutre", "texte": "Le labo a rappelé : rien. Pas d'infection. On cherche encore." },
+        { "decor": "voiture", "qui": "mr", "humeur": "rassure", "texte": "Bon. Le nouveau pansement n'a rien changé, l'infection non plus. Et si tu lui demandais, à elle ?" }
+      ]
+    },
+    {
+      "jeu": "scene",
+      "titre": "Ce qui compte pour elle",
+      "fonction": "écouter",
+      "indice": "Rose guette le facteur chaque après-midi, jambes pendantes devant la fenêtre.",
+      "scene": {
+        "titre": "Deux minutes assis",
+        "decor": "domicile",
+        "patient": "rose",
+        "phrase": "Le pansement est fini. Rose regarde déjà la fenêtre.",
+        "patientDit": "Vous savez, le facteur passe vers 15 h. Théo m'écrit du Canada. Enfin… il m'écrivait. Je l'attends quand même.",
+        "choix": [
+          { "texte": "Ranger le matériel : la tournée est longue", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Tu refermes la mallette. Rose se tourne vers la rue.", "replique": "Allez, filez, vous avez du monde qui attend.", "piste": "Le soin est fait. Ce qui la fait tenir, on ne l'a pas encore entendu." },
+          { "texte": "M'asseoir à côté d'elle et lui demander ce qui compte pour elle", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Rose parle de Théo, de Montréal, de la neige qu'il lui décrit. Elle reste là chaque après-midi, sans bouger, de 14 h à 17 h.", "replique": "On ne me demande jamais ça. On me demande si j'ai mal.", "piste": "Deux minutes assis, et l'énigme vient de changer de forme." },
+          { "texte": "Lui demander si quelqu'un peut l'aider à joindre Théo", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Rose sort une carte postale du buffet : un numéro est écrit au dos, de la main de Théo.", "replique": "Il m'a laissé son numéro. Je n'ai jamais osé, ça coûte cher, le Canada.", "piste": "Ce qu'elle attend à la fenêtre a un nom. Il a aussi un numéro." }
+        ],
+        "questionMiroir": "Et toi, dans tes visites, tu demandes quand ce qui compte pour la personne ?",
+        "capsule": "question",
+        "apres": "Rose passe trois heures par jour assise, les jambes pendantes, à guetter le facteur. Le sang descend, les chevilles gonflent, la plaie ne guérit pas."
+      },
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "Trois heures par jour, jambes pendantes. Le pansement n'y peut rien.", "marque": "rebondissement" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "La réunion de la maison de santé",
+      "fonction": "coordonner",
+      "indice": "Chacun apporte sa part : le kiné, la médecin, la pharmacienne et toi.",
+      "avant": [
+        { "decor": "reunion", "qui": "kine", "humeur": "content", "texte": "Si elle reste à la fenêtre, on n'a qu'à surélever ses jambes là-bas. J'ai un repose-jambes réglable au cabinet, je passe l'installer jeudi.", "marque": "resolution" },
+        { "decor": "reunion", "qui": "pharma", "humeur": "content", "texte": "Et pour Théo ? Une visio, ça ne coûte rien. Ma tablette de démonstration dort dans un tiroir.", "marque": "resolution" },
+        { "decor": "reunion", "qui": "medecin", "humeur": "rassure", "texte": "Je garde le même pansement. Et je note dans son dossier : demander ce qui compte pour elle. On ne l'avait jamais écrit." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "theo", "humeur": "content", "texte": "Mamie ? Tu m'entends ? Il neige ici, regarde !", "marque": "resolution" }
+      ]
+    }
+  ],
+  "denouement": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "Six semaines plus tard. Le fauteuil est toujours devant la fenêtre. Mais les jambes de Rose reposent sur le coussin du kiné." },
+    { "decor": "domicile", "qui": "rose", "humeur": "content", "texte": "Théo m'appelle le dimanche à 16 h. Le facteur, je l'attends quand même : c'est devenu un ami." },
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "La plaie est fermée. Sur la table, une carte de Montréal : « Merci d'avoir pris le temps de demander. Théo. »" },
+    { "decor": "voiture", "qui": "mr", "humeur": "content", "texte": "Tu sais ce qui m'a le plus aidé, quand je courais d'une visite à l'autre ? Me rappeler que j'avais le droit de m'asseoir deux minutes." }
+  ],
+  "messages": [
+    "Deux minutes pour savoir ce qui compte pour le patient, ça soigne aussi.",
+    "Personne n'avait la réponse seul : le kiné, la pharmacienne, la médecin et toi en aviez chacun un morceau."
+  ],
+  "capsule": { "notion": "question", "question": "", "pourquoi": "Une seule question ouverte (« qu'est-ce qui compte pour vous ? ») a fait plus que trois semaines de pansements." }
+}
