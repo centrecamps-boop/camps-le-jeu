@@ -1,0 +1,103 @@
+{
+  "scenes": [
+    {
+      "id": "a01",
+      "titre": "Le téléphone",
+      "statut": "validée",
+      "actif": true,
+      "format": "interactive",
+      "lieu": "réunion du lundi",
+      "metiers": ["médecin", "kiné", "infirmière", "pharmacien", "coordinatrice"],
+      "ecrans": [
+        { "decor": "reunion", "texte": "Réunion du lundi. Le nouveau médecin arrive en retard, rivé à son téléphone." },
+        { "decor": "reunion", "texte": "La kiné lève les yeux au ciel. L'infirmière parle de mépris. Le pharmacien s'agace. La coordinatrice le reprend." }
+      ],
+      "reaction": { "question": "Et toi, sur le moment ?", "choix": ["Il pourrait au moins le poser.", "Je lève les yeux au ciel aussi.", "J'attends de savoir."] },
+      "revelation": "« Ma fille est en réanimation depuis cette nuit… je n'ai pas voulu vous laisser sans médecin. »",
+      "equipe": ["La kiné pose la main sur son bras.", "L'infirmière prend ses visites de l'après-midi."],
+      "chute": ""
+    },
+    {
+      "id": "a02",
+      "titre": "Le fils qui ne vient jamais",
+      "statut": "validée",
+      "actif": true,
+      "format": "texte",
+      "lieu": "concertation",
+      "metiers": ["coordinatrice", "médecin", "aide-soignante"],
+      "ecrans": [
+        { "decor": "reunion", "texte": "Concertation pour Mme Delmas, 86 ans, troisième chute." },
+        { "decor": "reunion", "texte": "L'équipe juge le fils absent. La coordinatrice note : « isolement familial »." }
+      ],
+      "revelation": "La jeune aide-soignante : il l'appelle chaque soir à 21 h. Sa femme a un Alzheimer précoce, à 54 ans.",
+      "equipe": ["Le médecin raye la mention."],
+      "chute": "« Personne ne me l'a demandé. »"
+    },
+    {
+      "id": "a03",
+      "titre": "La porte",
+      "statut": "validée",
+      "actif": true,
+      "format": "interactive",
+      "lieu": "service, chambre",
+      "metiers": ["équipe soignante", "élève"],
+      "ecrans": [
+        { "decor": "couloir", "texte": "Mme Ferrand, 79 ans. « La patiente difficile » : elle refuse la toilette." },
+        { "decor": "reunion", "texte": "On parle d'un avis psy. On envisage un traitement." }
+      ],
+      "reaction": { "question": "Et toi, sur le moment ?", "choix": ["Un avis psy, ce serait bien.", "Elle a peut-être mal quelque part.", "On réessaie demain."] },
+      "revelation": "Une élève ferme la porte et tire le rideau. Mme Ferrand a été sage-femme quarante ans. Elle n'a jamais laissé une femme nue devant un couloir ouvert.",
+      "equipe": [],
+      "chute": "Une affichette sur la porte : « Porte fermée. Toujours. »"
+    },
+    {
+      "id": "a04",
+      "titre": "Le pilier",
+      "statut": "validée",
+      "actif": true,
+      "format": "texte",
+      "lieu": "service",
+      "metiers": ["infirmière", "médecin", "aide-soignante", "coordinatrice"],
+      "ecrans": [
+        { "decor": "couloir", "texte": "Nadia dit oui à tout. « Notre pilier. »" },
+        { "decor": "pause", "texte": "Le médecin plaisante. Les collègues lui confient encore deux patients." }
+      ],
+      "revelation": "L'aide-soignante la trouve en pleurs dans sa voiture, incapable de démarrer.",
+      "equipe": ["Réunion silencieuse.", "La coordinatrice raye son prénom sur trois lignes du planning."],
+      "chute": "« Vous ne m'avez jamais demandé si j'allais bien. Vous me demandiez si je pouvais. »"
+    },
+    {
+      "id": "a05",
+      "titre": "Il cuve",
+      "statut": "validée",
+      "actif": true,
+      "format": "interactive",
+      "lieu": "urgences, samedi soir",
+      "metiers": ["interne", "IAO", "brancardier", "aide-soignante"],
+      "ecrans": [
+        { "decor": "urgences", "texte": "Urgences, samedi soir. Un homme confus sur un brancard." },
+        { "decor": "couloir", "texte": "L'interne, l'IAO et le brancardier le jugent ivre. On le laisse dans le couloir." }
+      ],
+      "reaction": { "question": "Et toi, sur le moment ?", "choix": ["Il cuve, on verra demain.", "Je reprends ses constantes.", "Je ne sais pas."] },
+      "revelation": "À 2 h, l'aide-soignante sent une haleine de pomme. Glycémie « HI ». Acidocétose diabétique.",
+      "equipe": ["« Je ne l'ai même pas regardé. »"],
+      "chute": "« C'est l'odeur qui m'a arrêtée. »"
+    },
+    {
+      "id": "a06",
+      "titre": "La stagiaire qui dort",
+      "statut": "validée",
+      "actif": true,
+      "format": "video",
+      "lieu": "service",
+      "metiers": ["étudiante infirmière", "tutrice", "équipe"],
+      "ecrans": [
+        { "decor": "couloir", "texte": "Lucie, ESI 3e année. Jugée lente, « pas faite pour ce métier ». On la croit fêtarde." },
+        { "decor": "pause", "texte": "On la retrouve endormie en salle de pause. Elle est convoquée." }
+      ],
+      "revelation": "Depuis la mort de son père, elle travaille toutes les nuits comme ASH en EHPAD, pour payer le loyer et les études de son frère.",
+      "equipe": ["La tutrice déchire l'évaluation.", "L'équipe décale ses horaires."],
+      "chute": "Un mot sur son casier : « Courage. On est là. »"
+    }
+  ]
+}

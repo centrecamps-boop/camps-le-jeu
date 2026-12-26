@@ -1,0 +1,10 @@
+{
+ "aide": "Prompt 27 : les vidéos des capsules. « avant » = la vidéo passe juste avant ce niveau de la carte (une seule fois). « libre » = visible sans la version complète.",
+ "videos": [
+  { "id": "cap01-ep1", "capsule": "CAP-01", "episode": 1, "titre": "Les deux paniers", "avant": 2, "libre": true },
+  { "id": "cap01-ep2", "capsule": "CAP-01", "episode": 2, "titre": "La petite voix", "avant": 4, "libre": true },
+  { "id": "cap01-ep3", "capsule": "CAP-01", "episode": 3, "titre": "Le voyageur", "avant": 6, "libre": true },
+  { "id": "cap02-ep1", "capsule": "CAP-02", "episode": 1, "titre": "Le filet", "avant": 8, "libre": false },
+  { "id": "cap02-ep2", "capsule": "CAP-02", "episode": 2, "titre": "Les trois clés", "avant": 11, "libre": false }
+ ]
+}

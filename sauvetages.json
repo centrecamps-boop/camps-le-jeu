@@ -1,0 +1,127 @@
+{
+ "aide": "Niveaux « sauvetage de Mr CAMPS » (§ 16) : un toutes les 5 journées, juste avant le quiz qui peut compléter la sacoche. Mécanique générique : Mr CAMPS (l'objet) descend dès qu'un chemin s'ouvre ; il est sauvé en touchant le bas. Le danger monte d'un cran à chaque coup. Les coups sont réglés par le robot (npm run sauvetages).",
+ "obstacles": [
+  {
+   "id": "brique",
+   "nom": "Briques",
+   "court": "Briques",
+   "image": "sauvetage-brique",
+   "meca": "bloc",
+   "car": "K",
+   "pv": 1
+  },
+  {
+   "id": "carton",
+   "nom": "Cartons d'archives",
+   "court": "Cartons",
+   "image": "sauvetage-carton",
+   "meca": "bloc",
+   "car": "R",
+   "pv": 2
+  }
+ ],
+ "dangers": {
+  "perf": {
+   "nom": "La perf qui coule",
+   "image": "sauvetage-danger-perf",
+   "rate": "Trempé de la tête aux bottes. Il crache un peu d'eau : « 80 %, c'est suffisant. »",
+   "couleur": "#7fc4e8",
+   "intro": "La poche de perfusion fuit au-dessus de Mr CAMPS. Casse les briques pour qu'il descende avant d'être trempé !",
+   "gagne": "Sorti au sec ! Enfin, presque.",
+   "imageRate": "sauvetage-rate-perf"
+  },
+  "bassin": {
+   "nom": "Le lave-bassin qui déborde",
+   "image": "sauvetage-danger-bassin",
+   "rate": "Rincé, mais propre comme un sou neuf. « Au moins, je suis désinfecté. »",
+   "couleur": "#9fd3c7",
+   "intro": "Le lave-bassin s'emballe et déborde. Fais descendre Mr CAMPS avant que la mousse ne l'atteigne !",
+   "gagne": "Sauvé du débordement ! Le lave-bassin, lui, attend le technicien.",
+   "imageRate": "sauvetage-rate-bassin"
+  },
+  "paperasse": {
+   "nom": "La montagne de paperasse",
+   "image": "sauvetage-danger-paperasse",
+   "rate": "Il sort couvert de feuilles, un post-it sur le front : « J'ai tout lu. Enfin, 80 %. »",
+   "couleur": "#f2e0b0",
+   "intro": "Les formulaires tombent du ciel. Ouvre un chemin à Mr CAMPS avant qu'il ne disparaisse sous la paperasse !",
+   "gagne": "Sorti avant le formulaire en trois exemplaires !",
+   "imageRate": "sauvetage-rate-paperasse"
+  },
+  "mousse": {
+   "nom": "La mousse de gel hydroalcoolique",
+   "image": "sauvetage-danger-mousse",
+   "rate": "Il sort en bonhomme de mousse, ça sent le propre : « Hygiène des mains : validée. »",
+   "couleur": "#d8f3ff",
+   "intro": "Le distributeur de gel hydroalcoolique s'est coincé en position mousse. Vite, un chemin vers la sortie !",
+   "gagne": "Sorti à temps, et les mains parfaitement propres.",
+   "imageRate": "sauvetage-rate-mousse"
+  }
+ },
+ "sauvetages": [
+  {
+   "id": 1,
+   "danger": "perf",
+   "coups": 9,
+   "plateau": [
+    "#..O...#",
+    "#.KRK..#",
+    "#......#",
+    "#..KR..#",
+    "#......#",
+    "#.K..K.#",
+    "#......#",
+    "#......#"
+   ],
+   "ramasser": 16
+  },
+  {
+   "id": 2,
+   "danger": "bassin",
+   "coups": 12,
+   "plateau": [
+    "#...O..#",
+    "#..RRR.#",
+    "#......#",
+    "#...K..#",
+    "#..K.K.#",
+    "#...R..#",
+    "#......#",
+    "#......#"
+   ],
+   "ramasser": 20
+  },
+  {
+   "id": 3,
+   "danger": "paperasse",
+   "coups": 10,
+   "plateau": [
+    "#..O...#",
+    "#.KKKK.#",
+    "#.KRRK.#",
+    "#......#",
+    "#..KK..#",
+    "#......#",
+    "#......#",
+    "#......#"
+   ],
+   "ramasser": 16
+  },
+  {
+   "id": 4,
+   "danger": "mousse",
+   "coups": 9,
+   "plateau": [
+    "#....O.#",
+    "#...RK.#",
+    "#....K.#",
+    "#..KKR.#",
+    "#....K.#",
+    "#......#",
+    "#......#",
+    "#......#"
+   ],
+   "ramasser": 14
+  }
+ ]
+}

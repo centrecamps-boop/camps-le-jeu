@@ -1,0 +1,447 @@
+{
+ "journees": [
+  {
+   "nom": "La première tournée",
+   "court": "Première tournée",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "gants"
+   ],
+   "objectifs": {
+    "aiguilles": 12
+   },
+   "tuto": true,
+   "nouveau": "aligner",
+   "intro": "Ta première tournée. Le coffre est plein, la route est belle. Aligne 3 boîtes à aiguilles pour les ranger.",
+   "id": 1
+  },
+  {
+   "nom": "Les gants à commander",
+   "court": "Les gants",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "gants"
+   ],
+   "objectifs": {
+    "gants": 16,
+    "thermometre": 14
+   },
+   "tuto": true,
+   "nouveau": "cadre",
+   "intro": "Plus de gants dans la mallette. Aligne-en 4 : la cadre en rollers arrive et balaie toute une ligne.",
+   "id": 2
+  },
+  {
+   "nom": "La réunion pluripro du jeudi",
+   "court": "La réunion du jeudi",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "seringue": 18,
+    "couche": 16
+   },
+   "tuto": true,
+   "nouveau": "reunion",
+   "jauge": 7,
+   "intro": "Jeudi, c'est réunion pluripro. Chaque alignement remplit une chaise. Table pleine : un collègue d'un autre métier vient t'aider.",
+   "id": 3
+  },
+  {
+   "nom": "Le tube pour le labo",
+   "court": "Le tube",
+   "coups": 19,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "gants"
+   ],
+   "objectifs": {
+    "objet": 2,
+    "thermometre": 58
+   },
+   "objets": 2,
+   "nouveau": "objet",
+   "jauge": 26,
+   "plateau": [
+    "..O.....",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........"
+   ],
+   "intro": "Prise de sang à jeun. Le coursier passe à 10 h. Fais descendre le tube jusqu'au labo, en bas du plateau.",
+   "id": 4
+  },
+  {
+   "nom": "La facture rejetée",
+   "court": "La facture",
+   "coups": 20,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "facture": 1,
+    "garrot": 58
+   },
+   "nouveau": "facture",
+   "jauge": 27,
+   "plateau": [
+    "........",
+    ".F....F.",
+    "........",
+    "...FF...",
+    "........",
+    ".F....F.",
+    "........",
+    "........"
+   ],
+   "intro": "Trois factures rejetées, motif « non précisé ». Aligne juste à côté pour les faire passer.",
+   "id": 5
+  },
+  {
+   "nom": "La seringue fléchette",
+   "court": "La fléchette",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "gants"
+   ],
+   "objectifs": {
+    "facture": 1,
+    "seringue": 48
+   },
+   "nouveau": "fleche",
+   "jauge": 24,
+   "plateau": [
+    "F......F",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "F......F"
+   ],
+   "intro": "Un carré de 4 pièces : la seringue fléchette part toute seule vers ce qui te reste à faire. En plein dans le mille.",
+   "id": 6
+  },
+  {
+   "nom": "Le tracteur devant toi",
+   "court": "Le tracteur",
+   "coups": 19,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "objet": 2,
+    "couche": 14
+   },
+   "objets": 2,
+   "periodiques": [
+    "tracteur"
+   ],
+   "nouveau": "tracteur",
+   "jauge": 15,
+   "plateau": [
+    "O......O",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........"
+   ],
+   "intro": "Une seule route, et un tracteur dessus. De temps en temps, il bloque une ligne pendant 3 coups. Patience.",
+   "id": 7
+  },
+  {
+   "nom": "Le défibrillateur",
+   "court": "Le défibrillateur",
+   "coups": 19,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "aiguilles": 32,
+    "garrot": 32,
+    "gants": 32
+   },
+   "dur": true,
+   "nouveau": "defibrillateur",
+   "jauge": 22,
+   "intro": "Grosse journée. Aligne en L ou en T : le défibrillateur dégage tout autour. On choque !",
+   "id": 8
+  },
+  {
+   "nom": "La télétransmission qui plante",
+   "court": "La télétransmission",
+   "coups": 20,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "teletransmission": 2,
+    "thermometre": 28
+   },
+   "nouveau": "teletransmission",
+   "jauge": 17,
+   "plateau": [
+    "........",
+    ".T+..T+.",
+    ".++..++.",
+    "........",
+    "........",
+    "........",
+    "........",
+    "........"
+   ],
+   "intro": "Le lot de la semaine ne part pas. La télétransmission tient 6 alignements à côté. Courage, elle finira par passer.",
+   "id": 9
+  },
+  {
+   "nom": "Mr CAMPS en renfort",
+   "court": "Mr CAMPS",
+   "coups": 19,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "couche": 56,
+    "facture": 1
+   },
+   "nouveau": "pot",
+   "jauge": 25,
+   "plateau": [
+    "........",
+    "........",
+    "........",
+    "F..FF..F",
+    "........",
+    "........",
+    "........",
+    "........"
+   ],
+   "intro": "Aligne 5 pièces : Mr CAMPS arrive, cape au vent. Glisse-le sur une pièce, toute la sorte s'envole.",
+   "id": 10
+  },
+  {
+   "nom": "La veine qui roule",
+   "court": "La veine",
+   "coups": 19,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "veine": 4,
+    "garrot": 34
+   },
+   "nouveau": "veine",
+   "jauge": 16,
+   "plateau": [
+    "........",
+    "..V.....",
+    "........",
+    ".....V..",
+    "..V.....",
+    "........",
+    ".....V..",
+    "........"
+   ],
+   "intro": "Ces veines roulent toutes seules à chaque coup. Aligne-les avec deux pièces pareilles : elles sont piquées.",
+   "id": 11
+  },
+  {
+   "nom": "Le samedi de garde",
+   "court": "Le samedi",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "facture": 1,
+    "objet": 2,
+    "seringue": 16
+   },
+   "objets": 2,
+   "periodiques": [
+    "tracteur"
+   ],
+   "dur": true,
+   "nouveau": "combinaison",
+   "jauge": 15,
+   "plateau": [
+    "...O....",
+    "........",
+    "........",
+    ".F....F.",
+    "........",
+    "...FF...",
+    "........",
+    "........"
+   ],
+   "intro": "Samedi de garde. Astuce de pro : glisse un joker sur un autre joker. Il y a dix mélanges, essaie-les.",
+   "id": 12
+  },
+  {
+   "nom": "Le pont du 15 août",
+   "court": "Le pont",
+   "coups": 21,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "teletransmission": 1,
+    "veine": 3,
+    "gants": 34
+   },
+   "jauge": 20,
+   "plateau": [
+    "........",
+    "..V.....",
+    "........",
+    "...T+...",
+    "...++...",
+    "........",
+    ".....V..",
+    "..V....."
+   ],
+   "intro": "Tout le monde est en vacances, sauf les patients. Et la télétransmission, qui a choisi ce jour pour planter.",
+   "id": 13
+  },
+  {
+   "nom": "La veille de Noël",
+   "court": "La veille de Noël",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "facture": 1,
+    "teletransmission": 1,
+    "veine": 2,
+    "objet": 1,
+    "aiguilles": 20
+   },
+   "objets": 1,
+   "periodiques": [
+    "tracteur"
+   ],
+   "dur": true,
+   "jauge": 17,
+   "plateau": [
+    "O.......",
+    ".F....F.",
+    "........",
+    "..T+..V.",
+    "..++....",
+    "........",
+    ".V....F.",
+    "........"
+   ],
+   "intro": "Le 24 décembre : tout le monde veut sa prise de sang avant le réveillon. L'équipe est là, toi aussi.",
+   "id": 14
+  },
+  {
+   "nom": "Boss : l'indu de la Sécu",
+   "court": "L'indu de la Sécu",
+   "coups": 18,
+   "sortes": [
+    "aiguilles",
+    "couche",
+    "thermometre",
+    "seringue",
+    "garrot",
+    "gants"
+   ],
+   "objectifs": {
+    "indu": 1,
+    "facture": 1,
+    "aiguilles": 24
+   },
+   "periodiques": [
+    "tracteur"
+   ],
+   "boss": true,
+   "nouveau": "indu",
+   "jauge": 12,
+   "plateau": [
+    "........",
+    ".F....F.",
+    "........",
+    "...U+...",
+    "...++...",
+    "........",
+    ".F....F.",
+    "........"
+   ],
+   "intro": "Un recommandé. L'indu de la Sécu réclame des sommes de 2023. Tous les 3 coups, il te reprend 10 minutes. Toute l'équipe est avec toi.",
+   "id": 15
+  }
+ ]
+}

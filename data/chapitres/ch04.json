@@ -1,0 +1,159 @@
+{
+  "id": 4,
+  "titre": "Les nuits de Paulette",
+  "type": "relation",
+  "statut": "v1 à valider",
+  "resume": "Henri, 79 ans, parkinsonien, est de plus en plus bloqué le matin depuis quinze jours, alors qu'il marche bien l'après-midi. On croit que la maladie avance et le médecin pense augmenter le traitement : fausse piste. En s'asseyant avec Paulette, on découvre qu'elle veille Henri toutes les nuits, s'endort à l'aube et n'entend plus le réveil : le comprimé de 7 h arrive à 9 h. Henri, lui, faisait semblant de dormir pour qu'elle se repose. Quand le dos de Paulette lâche, toute l'équipe se met en route : garde de nuit, pilulier qui sonne, passage infirmier à 7 h 15, veilleuse et barre d'appui, aide à domicile le mardi pour que Paulette retrouve sa chorale.",
+  "enigmes": {
+    "cas": "Pourquoi Henri est-il bloqué chaque matin depuis quinze jours, et souple l'après-midi ?",
+    "soignant": "Qui prend soin de Paulette, et pourquoi personne ne lui a demandé comment elle allait ?"
+  },
+  "personnages": {
+    "henri": { "nom": "Henri", "role": "79 ans, maladie de Parkinson", "image": "ch04-henri" },
+    "paulette": { "nom": "Paulette", "role": "77 ans, sa femme depuis 55 ans", "image": "ch04-paulette" },
+    "medecin": { "nom": "Dr Simon Pradel", "role": "médecin traitant", "image": "ch04-medecin" },
+    "kine": { "nom": "Sophie", "role": "kiné", "image": "ch04-kine" },
+    "pharma": { "nom": "Karim", "role": "pharmacien", "image": "ch04-pharma" },
+    "coord": { "nom": "Nadège", "role": "coordinatrice de la maison de santé", "image": "ch04-coord" },
+    "aide": { "nom": "Maryse", "role": "aide à domicile", "image": "ch04-aide" },
+    "martine": { "nom": "Martine", "role": "fille d'Henri et Paulette, à Toulouse", "image": "ch04-martine" }
+  },
+  "mots": ["PARKINSON", "AIDANT", "FATIGUE", "NUIT", "CHUTE", "PILULIER", "DOSE", "HORAIRE", "REPIT", "CHORALE", "SOMMEIL", "RAIDEUR", "ALARME", "VEILLEUSE", "CARNET", "COUPLE", "SILENCE", "REVEIL"],
+  "ouverture": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "neutre", "texte": "Jeudi, 8 h 35. Une cuisine qui sent la soupe de la veille. Henri est assis au bord du lit, figé, une chaussette à la main." },
+    { "decor": "domicile", "qui": "paulette", "humeur": "content", "texte": "Entrez ! Il est un peu rouillé ce matin, c'est le froid. Moi ? Oh, je vais très bien. Je dors comme un loir." },
+    { "decor": "domicile", "qui": "mr", "humeur": "neutre", "texte": "Cinquante-cinq ans de mariage. Ils finissent les phrases l'un de l'autre. Et des fois, ils se taisent l'un pour l'autre." },
+    { "decor": "domicile", "qui": "henri", "humeur": "inquiet", "texte": "Depuis quinze jours, le matin, je suis en ciment. L'après-midi, je danse presque. Expliquez-moi ça, vous.", "marque": "enigme" }
+  ],
+  "niveaux": [
+    {
+      "jeu": "journee",
+      "titre": "Le lever du jeudi",
+      "fonction": "évaluer",
+      "indice": "Henri est bloqué le matin, souple l'après-midi. Et ça ne dure que depuis quinze jours.",
+      "avant": [
+        { "decor": "domicile", "qui": "mr", "humeur": "neutre", "texte": "Une toilette avec Henri, ça se fait à son rythme. Pas au tien. Moi, il m'a fallu des années pour arrêter de tirer sur les manches." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "8 h 35, Henri ne lève pas le pied. 16 h, d'après Paulette, il fait le tour du jardin. Qu'est-ce qui change entre les deux ?", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "mots-meles",
+      "titre": "Le carnet de liaison",
+      "fonction": "évaluer",
+      "indice": "Dans le carnet, Paulette écrit « médicaments : 7 h » chaque jour. Même stylo, même écriture, sans une rature.",
+      "mots": ["PILULIER", "DOSE", "HORAIRE", "CARNET", "REVEIL", "ALARME", "NUIT"],
+      "avant": [
+        { "decor": "domicile", "qui": "kine", "humeur": "neutre", "texte": "Le matin, je n'arrive à rien avec lui. L'après-midi, on fait trois tours de jardin. Je l'ai noté dans le carnet, page de mardi." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "neutre", "texte": "« Médicaments : 7 h. » Tous les jours, la même ligne, appliquée. Un peu trop appliquée ?", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Le pilulier",
+      "fonction": "soigner",
+      "indice": "Vendredi, 8 h 40 : la case « matin » du pilulier est encore pleine.",
+      "avant": [
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Aujourd'hui, tu passes plus tôt que prévu. Le patient d'avant a annulé. Ça arrive une fois par an, profite." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "8 h 40. La case « matin » est pleine. Paulette la vide d'un geste : « J'allais le faire, j'allais le faire. »", "marque": "indice" },
+        { "decor": "voiture", "qui": "mr", "humeur": "rassure", "texte": "Ne dis rien tout de suite. Moi, la première fois, j'ai fait la remarque devant le mari. Elle ne m'a plus jamais rien montré." }
+      ]
+    },
+    {
+      "jeu": "flechettes",
+      "titre": "Plus de comprimés ?",
+      "fonction": "alerter",
+      "indice": "Avec ce traitement, l'heure de la prise compte autant que la dose.",
+      "avant": [
+        { "decor": "cabinet", "qui": "medecin", "humeur": "inquiet", "texte": "Bloqué le matin, c'est la maladie qui avance. J'augmente la dose du matin et je demande un avis au neurologue.", "marque": "fausse-piste" },
+        { "decor": "cabinet", "qui": "mr", "humeur": "neutre", "texte": "Ajouter, c'est logique. Moi aussi j'aurais signé. Avant, regarde à quelle heure il prend ce qu'il a déjà." }
+      ],
+      "apres": [
+        { "decor": "officine", "qui": "pharma", "humeur": "neutre", "texte": "Pour ce traitement, l'horaire compte autant que la dose. Deux heures de retard, et la matinée devient très longue.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Le passage du soir",
+      "fonction": "surveiller",
+      "indice": "Le soir, Paulette s'endort dans le fauteuil. Henri baisse le son de la télé pour ne pas la réveiller.",
+      "avant": [
+        { "decor": "telephone", "qui": "martine", "humeur": "inquiet", "texte": "Maman me dit que tout va bien. Elle me dit toujours que tout va bien. Même le jour où le toit fuyait." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "19 h 10. Paulette dort dans le fauteuil, lunettes sur le nez. Henri a mis la télé en sourdine. Il te fait « chut » du doigt.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "scene",
+      "titre": "Ce qu'elle ne dit pas",
+      "fonction": "écouter",
+      "indice": "Paulette veille Henri toutes les nuits, s'endort à l'aube et n'entend plus le réveil de 7 h.",
+      "scene": {
+        "titre": "Le torchon",
+        "decor": "domicile",
+        "patient": "paulette",
+        "phrase": "Henri fait ses exercices avec la kiné, dans la chambre. Paulette essuie la même tasse depuis deux minutes.",
+        "patientDit": "La nuit, il se lève. Trois fois, quatre fois. Alors je ne dors plus, je l'écoute respirer. Mais ne le dites pas à Henri.",
+        "choix": [
+          { "texte": "La rassurer : « Vous vous en sortez très bien, Paulette »", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Paulette sourit, range la tasse. Le sujet est clos.", "replique": "Oui. On s'en sort. On s'en est toujours sortis.", "piste": "Un compliment peut aussi refermer une porte qui venait de s'entrouvrir." },
+          { "texte": "Poser ma sacoche, m'asseoir et lui demander comment elle va, elle", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Paulette s'assoit. Les nuits sur la chaise, le réveil qu'elle n'entend plus, le comprimé donné à 9 h, la honte. Tout sort.", "replique": "Deux ans que personne ne m'a demandé ça. Même pas moi.", "piste": "La question n'était pas pour Henri. C'est pourtant elle qui ouvre tout." },
+          { "texte": "Lui proposer d'en parler au médecin et à la coordinatrice, pour elle", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Paulette hésite, puis dit oui. À une condition : qu'Henri ne se sente jamais « un fardeau ».", "replique": "Un rendez-vous pour moi ? Je ne saurais même pas quoi mettre.", "piste": "Une aidante a le droit d'avoir son équipe, elle aussi." }
+        ],
+        "questionMiroir": "Et toi, dans les maisons où tu passes, qui demande à l'aidant comment il va ?",
+        "capsule": "epuisement",
+        "apres": "Paulette veille Henri chaque nuit. À l'aube, elle s'endort enfin et n'entend plus le réveil de 7 h. Le comprimé arrive à 9 h, et le matin d'Henri se fige."
+      },
+      "apres": [
+        { "decor": "voiture", "qui": "joueur", "humeur": "triste", "texte": "Le matin d'Henri, c'est la nuit de Paulette. Et elle ne l'avait dit à personne.", "marque": "rebondissement" }
+      ]
+    },
+    {
+      "jeu": "sauvetage",
+      "titre": "La nuit de trop",
+      "fonction": "alerter",
+      "danger": "paperasse",
+      "indice": "Il faut quelqu'un pour la nuit, dès ce soir : la coordinatrice monte un relais en urgence.",
+      "avant": [
+        { "decor": "telephone", "qui": "narrateur", "humeur": "inquiet", "texte": "Mardi, 6 h 10. Ton téléphone sonne avant ton réveil." },
+        { "decor": "telephone", "qui": "paulette", "humeur": "inquiet", "texte": "Henri s'est levé, j'ai voulu le retenir, mon dos a lâché. Lui va bien. Moi, je ne peux plus me baisser.", "marque": "rebondissement" },
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Là, il faut tout le monde, et vite. J'ai essayé de faire ça seul, une fois. Une seule. Appelle Nadège." }
+      ],
+      "apres": [
+        { "decor": "telephone", "qui": "coord", "humeur": "rassure", "texte": "La plateforme de répit envoie une garde de nuit ce soir et demain. Le dossier d'aide fait douze pages. On le remplit jeudi, ensemble.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "henri", "humeur": "triste", "texte": "Je savais qu'elle ne dormait plus. Je faisais semblant de dormir, pour qu'elle se repose. Ça ne marchait pas." }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "La réunion dans la cuisine",
+      "fonction": "coordonner",
+      "indice": "Chacun prend un morceau de la nuit de Paulette : le médecin, le pharmacien, la kiné, l'aide à domicile et toi.",
+      "avant": [
+        { "decor": "domicile", "qui": "medecin", "humeur": "rassure", "texte": "Je n'augmente rien. Je revois ses levers de nuit avec lui. Et je reçois Paulette jeudi. Pour elle, cette fois.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "pharma", "humeur": "content", "texte": "Un pilulier qui sonne à 7 h, j'en ai en rayon. Moins joli qu'un coucou suisse, mais lui, il est à l'heure.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "kine", "humeur": "content", "texte": "Une veilleuse au sol jusqu'aux toilettes, une barre au mur. La nuit, Henri se lèvera sans risque, et sans réveiller personne.", "marque": "resolution" }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "content", "texte": "Je change ma tournée : je passe chez vous en premier. 7 h 15, le comprimé, puis le lever.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "aide", "humeur": "content", "texte": "Le mardi après-midi, je reste avec Henri. Paulette, votre chorale, c'est bien à 14 h ?", "marque": "resolution" }
+      ]
+    }
+  ],
+  "denouement": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "Trois semaines plus tard. 7 h 15, le comprimé. 8 h 30, Henri boutonne sa chemise seul. Un bouton de travers. Il le laisse." },
+    { "decor": "domicile", "qui": "paulette", "humeur": "content", "texte": "Deux nuits par semaine, quelqu'un veille. La première fois, j'ai dormi onze heures. J'avais oublié que ça existait." },
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "Sur le frigo, une carte : « Henri a écrit la première ligne, moi le reste. Merci d'avoir pensé à moi aussi. La chorale vous salue. »" },
+    { "decor": "voiture", "qui": "mr", "humeur": "content", "texte": "Longtemps, je n'ai pas demandé aux aidants comment ils allaient. J'avais peur d'ouvrir une porte que je ne saurais pas refermer." }
+  ],
+  "messages": [
+    "Quand l'un est soigné, l'autre s'oublie souvent. Une question posée à l'aidant, et toute la maison respire.",
+    "Le médecin, le pharmacien, la kiné, la coordinatrice, l'aide à domicile et toi : chacun a pris un morceau de la nuit de Paulette."
+  ],
+  "capsule": { "notion": "aider", "question": "equipe-15", "pourquoi": "Paulette portait tout pour Henri jusqu'à s'épuiser : l'aidant aussi a besoin qu'on marche à côté de lui." }
+}

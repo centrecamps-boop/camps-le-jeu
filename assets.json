@@ -1,0 +1,3241 @@
+{
+ "theme": "camps",
+ "images": {
+  "obstacle-fissure-1": {
+   "fichier": "images/provisoire/obstacle-fissure-1.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "obstacle-fissure-2": {
+   "fichier": "images/provisoire/obstacle-fissure-2.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "mr-camps": {
+   "fichier": "images/provisoire/mr-camps.svg",
+   "provisoire": true,
+   "l": 205,
+   "h": 256
+  },
+  "mr-joie": {
+   "fichier": "images/reelles/mr-joie.webp",
+   "provisoire": false,
+   "l": 385,
+   "h": 640
+  },
+  "mr-facepalm": {
+   "fichier": "images/reelles/mr-facepalm.webp",
+   "provisoire": false,
+   "l": 359,
+   "h": 640
+  },
+  "mr-pause": {
+   "fichier": "images/reelles/mr-pause.webp",
+   "provisoire": false,
+   "l": 346,
+   "h": 640
+  },
+  "mr-clin-oeil": {
+   "fichier": "images/reelles/mr-clin-oeil.webp",
+   "provisoire": false,
+   "l": 353,
+   "h": 640
+  },
+  "mr-fete": {
+   "fichier": "images/provisoire/mr-fete.svg",
+   "provisoire": true,
+   "l": 205,
+   "h": 256
+  },
+  "ui-etoile": {
+   "fichier": "images/provisoire/ui-etoile.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-etoile-vide": {
+   "fichier": "images/provisoire/ui-etoile-vide.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-cadenas": {
+   "fichier": "images/provisoire/ui-cadenas.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-main": {
+   "fichier": "images/provisoire/ui-main.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-reglages": {
+   "fichier": "images/provisoire/ui-reglages.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-carte": {
+   "fichier": "images/provisoire/ui-carte.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-casier": {
+   "fichier": "images/provisoire/ui-casier.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-pause": {
+   "fichier": "images/provisoire/ui-pause.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-retour": {
+   "fichier": "images/provisoire/ui-retour.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-coeur": {
+   "fichier": "images/provisoire/ui-coeur.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-confetti": {
+   "fichier": "images/provisoire/ui-confetti.svg",
+   "provisoire": true,
+   "l": 24,
+   "h": 24
+  },
+  "ui-etincelle": {
+   "fichier": "images/provisoire/ui-etincelle.svg",
+   "provisoire": true,
+   "l": 48,
+   "h": 48
+  },
+  "ui-eclat": {
+   "fichier": "images/provisoire/ui-eclat.svg",
+   "provisoire": true,
+   "l": 48,
+   "h": 48
+  },
+  "ui-sucre": {
+   "fichier": "images/provisoire/ui-sucre.svg",
+   "provisoire": true,
+   "l": 20,
+   "h": 20
+  },
+  "ui-bouchon": {
+   "fichier": "images/provisoire/ui-bouchon.svg",
+   "provisoire": true,
+   "l": 48,
+   "h": 48
+  },
+  "casier-porte": {
+   "fichier": "images/provisoire/casier-porte.svg",
+   "provisoire": true,
+   "l": 960,
+   "h": 1600
+  },
+  "prime-commune": {
+   "fichier": "images/provisoire/prime-commune.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "prime-rare": {
+   "fichier": "images/provisoire/prime-rare.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "prime-epique": {
+   "fichier": "images/provisoire/prime-epique.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "prime-legendaire": {
+   "fichier": "images/provisoire/prime-legendaire.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "idel-piece-boite-aiguilles": {
+   "fichier": "images/reelles/idel-piece-boite-aiguilles.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-piece-couche": {
+   "fichier": "images/reelles/idel-piece-couche.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-piece-thermometre": {
+   "fichier": "images/reelles/idel-piece-thermometre.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-piece-seringue": {
+   "fichier": "images/reelles/idel-piece-seringue.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-piece-garrot": {
+   "fichier": "images/reelles/idel-piece-garrot.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-piece-gants": {
+   "fichier": "images/reelles/idel-piece-gants.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "joker-cadre-rollers": {
+   "fichier": "images/reelles/joker-cadre-rollers.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "joker-seringue-flechette": {
+   "fichier": "images/reelles/joker-seringue-flechette.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "joker-defibrillateur": {
+   "fichier": "images/reelles/joker-defibrillateur.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "joker-mr-camps-heros": {
+   "fichier": "images/reelles/joker-mr-camps-heros.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-obstacle-tracteur": {
+   "fichier": "images/reelles/idel-obstacle-tracteur.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 415
+  },
+  "idel-obstacle-teletransmission": {
+   "fichier": "images/reelles/idel-obstacle-teletransmission.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-obstacle-facture-rejetee": {
+   "fichier": "images/reelles/idel-obstacle-facture-rejetee.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-obstacle-veine": {
+   "fichier": "images/reelles/idel-obstacle-veine.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-boss-indu": {
+   "fichier": "images/reelles/idel-boss-indu.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "idel-objectif-tube": {
+   "fichier": "images/reelles/idel-objectif-tube.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-bassin": {
+   "fichier": "images/reelles/outil-bassin.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-brancard": {
+   "fichier": "images/reelles/outil-brancard.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-ascenseur": {
+   "fichier": "images/reelles/outil-ascenseur.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-sirene": {
+   "fichier": "images/reelles/outil-sirene.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "reunion-table": {
+   "fichier": "images/reelles/reunion-table.webp",
+   "provisoire": false,
+   "l": 640,
+   "h": 348
+  },
+  "collegue-pharmacien": {
+   "fichier": "images/reelles/collegue-pharmacien.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 632
+  },
+  "collegue-generaliste": {
+   "fichier": "images/reelles/collegue-generaliste.webp",
+   "provisoire": false,
+   "l": 452,
+   "h": 640
+  },
+  "collegue-ide-service": {
+   "fichier": "images/reelles/collegue-ide-service.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 639
+  },
+  "collegue-medecin-hospitalier": {
+   "fichier": "images/reelles/collegue-medecin-hospitalier.webp",
+   "provisoire": false,
+   "l": 482,
+   "h": 640
+  },
+  "collegue-infirmier-liberal": {
+   "fichier": "images/provisoire/collegue-infirmier-liberal.svg",
+   "provisoire": true,
+   "l": 410,
+   "h": 512
+  },
+  "mr-cafe-equipe": {
+   "fichier": "images/reelles/mr-cafe-equipe.webp",
+   "provisoire": false,
+   "l": 335,
+   "h": 640
+  },
+  "idel-decor-carte": {
+   "fichier": "images/reelles/idel-decor-carte.webp",
+   "provisoire": false,
+   "l": 941,
+   "h": 1672
+  },
+  "idel-decor-plateau": {
+   "fichier": "images/reelles/idel-decor-plateau.webp",
+   "provisoire": false,
+   "l": 941,
+   "h": 1672
+  },
+  "decor-salle-equipe-vide": {
+   "fichier": "images/reelles/decor-salle-equipe-vide.webp",
+   "provisoire": false,
+   "l": 1280,
+   "h": 720
+  },
+  "decor-casier": {
+   "fichier": "images/reelles/decor-casier.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1280
+  },
+  "salle-canape": {
+   "fichier": "images/provisoire/salle-canape.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 256
+  },
+  "salle-fenetre": {
+   "fichier": "images/provisoire/salle-fenetre.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 398
+  },
+  "salle-frigo": {
+   "fichier": "images/provisoire/salle-frigo.svg",
+   "provisoire": true,
+   "l": 284,
+   "h": 512
+  },
+  "salle-plantes": {
+   "fichier": "images/provisoire/salle-plantes.svg",
+   "provisoire": true,
+   "l": 341,
+   "h": 512
+  },
+  "salle-machine-cafe": {
+   "fichier": "images/provisoire/salle-machine-cafe.svg",
+   "provisoire": true,
+   "l": 410,
+   "h": 512
+  },
+  "salle-planning": {
+   "fichier": "images/provisoire/salle-planning.svg",
+   "provisoire": true,
+   "l": 469,
+   "h": 512
+  },
+  "salle-coin-sieste": {
+   "fichier": "images/provisoire/salle-coin-sieste.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 282
+  },
+  "salle-fauteuil-massant": {
+   "fichier": "images/provisoire/salle-fauteuil-massant.svg",
+   "provisoire": true,
+   "l": 410,
+   "h": 512
+  },
+  "salle-table": {
+   "fichier": "images/provisoire/salle-table.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 277
+  },
+  "salle-panier-gateaux": {
+   "fichier": "images/provisoire/salle-panier-gateaux.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 394
+  },
+  "salle-bouilloire": {
+   "fichier": "images/provisoire/salle-bouilloire.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 433
+  },
+  "salle-photo-equipe": {
+   "fichier": "images/provisoire/salle-photo-equipe.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 393
+  },
+  "salle-casiers": {
+   "fichier": "images/provisoire/salle-casiers.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 452
+  },
+  "idel-patient-germaine": {
+   "fichier": "images/provisoire/idel-patient-germaine.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 512
+  },
+  "idel-patient-josiane": {
+   "fichier": "images/provisoire/idel-patient-josiane.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 512
+  },
+  "idel-patient-lucie": {
+   "fichier": "images/provisoire/idel-patient-lucie.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 512
+  },
+  "idel-patient-henri-paulette": {
+   "fichier": "images/provisoire/idel-patient-henri-paulette.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 512
+  },
+  "idel-patient-bernard": {
+   "fichier": "images/provisoire/idel-patient-bernard.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 512
+  },
+  "idel-patient-germaine-autonomie": {
+   "fichier": "images/provisoire/idel-patient-germaine-autonomie.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 384
+  },
+  "idel-patient-josiane-autonomie": {
+   "fichier": "images/provisoire/idel-patient-josiane-autonomie.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 384
+  },
+  "idel-patient-lucie-autonomie": {
+   "fichier": "images/provisoire/idel-patient-lucie-autonomie.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 384
+  },
+  "idel-patient-henri-paulette-autonomie": {
+   "fichier": "images/provisoire/idel-patient-henri-paulette-autonomie.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 384
+  },
+  "idel-patient-bernard-autonomie": {
+   "fichier": "images/provisoire/idel-patient-bernard-autonomie.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 384
+  },
+  "carte-remerciement": {
+   "fichier": "images/provisoire/carte-remerciement.svg",
+   "provisoire": true,
+   "l": 512,
+   "h": 358
+  },
+  "ui-tasse": {
+   "fichier": "images/provisoire/ui-tasse.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-tasse-vide": {
+   "fichier": "images/provisoire/ui-tasse-vide.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-chaise": {
+   "fichier": "images/provisoire/ui-chaise.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-horloge": {
+   "fichier": "images/provisoire/ui-horloge.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-patients": {
+   "fichier": "images/provisoire/ui-patients.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-salle": {
+   "fichier": "images/provisoire/ui-salle.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-quiz": {
+   "fichier": "images/provisoire/ui-quiz.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-ressources": {
+   "fichier": "images/provisoire/ui-ressources.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-social": {
+   "fichier": "images/provisoire/ui-social.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-musique": {
+   "fichier": "images/provisoire/ui-musique.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-recompenses": {
+   "fichier": "images/provisoire/ui-recompenses.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "ui-sacoche": {
+   "fichier": "images/provisoire/ui-sacoche.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "sauvetage-mr-coince": {
+   "fichier": "images/reelles/sauvetage-mr-coince.webp",
+   "provisoire": false,
+   "l": 768,
+   "h": 744
+  },
+  "sauvetage-brique": {
+   "fichier": "images/reelles/sauvetage-brique.webp",
+   "provisoire": false,
+   "l": 768,
+   "h": 300
+  },
+  "sauvetage-carton": {
+   "fichier": "images/reelles/sauvetage-carton.webp",
+   "provisoire": false,
+   "l": 768,
+   "h": 350
+  },
+  "sauvetage-danger-perf": {
+   "fichier": "images/reelles/sauvetage-danger-perf.webp",
+   "provisoire": false,
+   "l": 386,
+   "h": 768
+  },
+  "sauvetage-danger-bassin": {
+   "fichier": "images/provisoire/sauvetage-danger-bassin.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "sauvetage-danger-paperasse": {
+   "fichier": "images/reelles/sauvetage-danger-paperasse.webp",
+   "provisoire": false,
+   "l": 737,
+   "h": 768
+  },
+  "sauvetage-danger-mousse": {
+   "fichier": "images/reelles/sauvetage-danger-mousse.webp",
+   "provisoire": false,
+   "l": 765,
+   "h": 768
+  },
+  "sauvetage-rate-perf": {
+   "fichier": "images/provisoire/sauvetage-rate-perf.svg",
+   "provisoire": true,
+   "l": 205,
+   "h": 256
+  },
+  "sauvetage-rate-bassin": {
+   "fichier": "images/provisoire/sauvetage-rate-bassin.svg",
+   "provisoire": true,
+   "l": 205,
+   "h": 256
+  },
+  "sauvetage-rate-paperasse": {
+   "fichier": "images/provisoire/sauvetage-rate-paperasse.svg",
+   "provisoire": true,
+   "l": 205,
+   "h": 256
+  },
+  "sauvetage-rate-mousse": {
+   "fichier": "images/provisoire/sauvetage-rate-mousse.svg",
+   "provisoire": true,
+   "l": 205,
+   "h": 256
+  },
+  "stylo-rouge-patient": {
+   "fichier": "images/provisoire/stylo-rouge-patient.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "soin-decor-germaine-abime": {
+   "fichier": "images/provisoire/soin-decor-germaine-abime.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-germaine-mieux": {
+   "fichier": "images/provisoire/soin-decor-germaine-mieux.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-germaine-repare": {
+   "fichier": "images/provisoire/soin-decor-germaine-repare.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-josiane-abime": {
+   "fichier": "images/provisoire/soin-decor-josiane-abime.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-josiane-mieux": {
+   "fichier": "images/provisoire/soin-decor-josiane-mieux.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-josiane-repare": {
+   "fichier": "images/provisoire/soin-decor-josiane-repare.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-lucie-abime": {
+   "fichier": "images/provisoire/soin-decor-lucie-abime.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-lucie-mieux": {
+   "fichier": "images/provisoire/soin-decor-lucie-mieux.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-lucie-repare": {
+   "fichier": "images/provisoire/soin-decor-lucie-repare.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-henri-paulette-abime": {
+   "fichier": "images/provisoire/soin-decor-henri-paulette-abime.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-henri-paulette-mieux": {
+   "fichier": "images/provisoire/soin-decor-henri-paulette-mieux.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-henri-paulette-repare": {
+   "fichier": "images/provisoire/soin-decor-henri-paulette-repare.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-bernard-abime": {
+   "fichier": "images/provisoire/soin-decor-bernard-abime.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-bernard-mieux": {
+   "fichier": "images/provisoire/soin-decor-bernard-mieux.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-decor-bernard-repare": {
+   "fichier": "images/provisoire/soin-decor-bernard-repare.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 720,
+   "masquer": true
+  },
+  "soin-patient-germaine-inquiet": {
+   "fichier": "images/provisoire/soin-patient-germaine-inquiet.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-germaine-rassure": {
+   "fichier": "images/provisoire/soin-patient-germaine-rassure.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-germaine-content": {
+   "fichier": "images/provisoire/soin-patient-germaine-content.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-josiane-inquiet": {
+   "fichier": "images/provisoire/soin-patient-josiane-inquiet.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-josiane-rassure": {
+   "fichier": "images/provisoire/soin-patient-josiane-rassure.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-josiane-content": {
+   "fichier": "images/provisoire/soin-patient-josiane-content.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-lucie-inquiet": {
+   "fichier": "images/provisoire/soin-patient-lucie-inquiet.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-lucie-rassure": {
+   "fichier": "images/provisoire/soin-patient-lucie-rassure.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-lucie-content": {
+   "fichier": "images/provisoire/soin-patient-lucie-content.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-henri-paulette-inquiet": {
+   "fichier": "images/provisoire/soin-patient-henri-paulette-inquiet.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-henri-paulette-rassure": {
+   "fichier": "images/provisoire/soin-patient-henri-paulette-rassure.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-henri-paulette-content": {
+   "fichier": "images/provisoire/soin-patient-henri-paulette-content.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-bernard-inquiet": {
+   "fichier": "images/provisoire/soin-patient-bernard-inquiet.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-bernard-rassure": {
+   "fichier": "images/provisoire/soin-patient-bernard-rassure.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-patient-bernard-content": {
+   "fichier": "images/provisoire/soin-patient-bernard-content.svg",
+   "provisoire": true,
+   "l": 439,
+   "h": 512,
+   "masquer": true
+  },
+  "soin-element-brancard": {
+   "fichier": "images/provisoire/soin-element-brancard.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "soin-element-papiers": {
+   "fichier": "images/provisoire/soin-element-papiers.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "soin-element-telephone": {
+   "fichier": "images/provisoire/soin-element-telephone.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "soin-element-cahier-liaison": {
+   "fichier": "images/provisoire/soin-element-cahier-liaison.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "soin-element-pilulier": {
+   "fichier": "images/provisoire/soin-element-pilulier.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "soin-element-horloge": {
+   "fichier": "images/provisoire/soin-element-horloge.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "soin-element-lettre-sortie": {
+   "fichier": "images/provisoire/soin-element-lettre-sortie.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256,
+   "masquer": true
+  },
+  "mr-avatar": {
+   "fichier": "images/provisoire/mr-avatar.jpg",
+   "provisoire": true
+  },
+  "mr-portrait": {
+   "fichier": "images/provisoire/mr-portrait.jpg",
+   "provisoire": true
+  },
+  "recit-domicile": {
+   "fichier": "images/provisoire/recit-domicile.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-chambre": {
+   "fichier": "images/provisoire/recit-chambre.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-couloir": {
+   "fichier": "images/provisoire/recit-couloir.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-voiture": {
+   "fichier": "images/provisoire/recit-voiture.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-officine": {
+   "fichier": "images/provisoire/recit-officine.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-pause": {
+   "fichier": "images/provisoire/recit-pause.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-reunion": {
+   "fichier": "images/provisoire/recit-reunion.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-telephone": {
+   "fichier": "images/provisoire/recit-telephone.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-cabinet": {
+   "fichier": "images/provisoire/recit-cabinet.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-urgences": {
+   "fichier": "images/provisoire/recit-urgences.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-ehpad": {
+   "fichier": "images/provisoire/recit-ehpad.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-parking": {
+   "fichier": "images/provisoire/recit-parking.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "recit-bloc": {
+   "fichier": "images/provisoire/recit-bloc.svg",
+   "provisoire": true,
+   "l": 864,
+   "h": 1080,
+   "masquer": true
+  },
+  "ch01-rose": {
+   "fichier": "images/provisoire/ch01-rose.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch01-kine": {
+   "fichier": "images/provisoire/ch01-kine.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch01-medecin": {
+   "fichier": "images/provisoire/ch01-medecin.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch01-pharma": {
+   "fichier": "images/provisoire/ch01-pharma.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch01-theo": {
+   "fichier": "images/provisoire/ch01-theo.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch02-germaine": {
+   "fichier": "images/provisoire/ch02-germaine.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch02-fille": {
+   "fichier": "images/provisoire/ch02-fille.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch02-ines": {
+   "fichier": "images/provisoire/ch02-ines.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch02-medecin": {
+   "fichier": "images/provisoire/ch02-medecin.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch02-kine": {
+   "fichier": "images/provisoire/ch02-kine.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch02-voisin": {
+   "fichier": "images/provisoire/ch02-voisin.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch03-joseph": {
+   "fichier": "images/provisoire/ch03-joseph.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch03-pharma": {
+   "fichier": "images/provisoire/ch03-pharma.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch03-medecin": {
+   "fichier": "images/provisoire/ch03-medecin.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch03-nadege": {
+   "fichier": "images/provisoire/ch03-nadege.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch03-fils": {
+   "fichier": "images/provisoire/ch03-fils.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-henri": {
+   "fichier": "images/provisoire/ch04-henri.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-paulette": {
+   "fichier": "images/provisoire/ch04-paulette.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-medecin": {
+   "fichier": "images/provisoire/ch04-medecin.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-kine": {
+   "fichier": "images/provisoire/ch04-kine.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-pharma": {
+   "fichier": "images/provisoire/ch04-pharma.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-coord": {
+   "fichier": "images/provisoire/ch04-coord.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-aide": {
+   "fichier": "images/provisoire/ch04-aide.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch04-martine": {
+   "fichier": "images/provisoire/ch04-martine.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-bernard": {
+   "fichier": "images/provisoire/ch05-bernard.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-ines": {
+   "fichier": "images/provisoire/ch05-ines.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-thomas": {
+   "fichier": "images/provisoire/ch05-thomas.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-medecin": {
+   "fichier": "images/provisoire/ch05-medecin.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-pharma": {
+   "fichier": "images/provisoire/ch05-pharma.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-coord": {
+   "fichier": "images/provisoire/ch05-coord.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "ch05-gilles": {
+   "fichier": "images/provisoire/ch05-gilles.svg",
+   "provisoire": true,
+   "l": 300,
+   "h": 420,
+   "masquer": true
+  },
+  "jeu-journee": {
+   "fichier": "images/reelles/jeu-journee.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "jeu-sauvetage": {
+   "fichier": "images/provisoire/jeu-sauvetage.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "jeu-devine": {
+   "fichier": "images/reelles/jeu-devine.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "jeu-mots-meles": {
+   "fichier": "images/reelles/jeu-mots-meles.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "jeu-mots-croises": {
+   "fichier": "images/reelles/jeu-mots-croises.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "jeu-adresse": {
+   "fichier": "images/provisoire/jeu-adresse.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "jeu-flechettes": {
+   "fichier": "images/provisoire/jeu-flechettes.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "jeu-scene": {
+   "fichier": "images/provisoire/jeu-scene.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "jeu-chariot": {
+   "fichier": "images/provisoire/jeu-chariot.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "jeu-capsule": {
+   "fichier": "images/provisoire/jeu-capsule.svg",
+   "provisoire": true,
+   "l": 256,
+   "h": 256
+  },
+  "chapitre-1": {
+   "fichier": "images/provisoire/chapitre-1.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-2": {
+   "fichier": "images/provisoire/chapitre-2.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-3": {
+   "fichier": "images/provisoire/chapitre-3.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-4": {
+   "fichier": "images/provisoire/chapitre-4.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-5": {
+   "fichier": "images/provisoire/chapitre-5.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-6": {
+   "fichier": "images/provisoire/chapitre-6.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-7": {
+   "fichier": "images/provisoire/chapitre-7.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-8": {
+   "fichier": "images/provisoire/chapitre-8.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-9": {
+   "fichier": "images/provisoire/chapitre-9.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-10": {
+   "fichier": "images/provisoire/chapitre-10.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-11": {
+   "fichier": "images/provisoire/chapitre-11.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-12": {
+   "fichier": "images/provisoire/chapitre-12.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-13": {
+   "fichier": "images/provisoire/chapitre-13.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-14": {
+   "fichier": "images/provisoire/chapitre-14.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-15": {
+   "fichier": "images/provisoire/chapitre-15.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-16": {
+   "fichier": "images/provisoire/chapitre-16.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-17": {
+   "fichier": "images/provisoire/chapitre-17.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-18": {
+   "fichier": "images/provisoire/chapitre-18.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-19": {
+   "fichier": "images/provisoire/chapitre-19.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "chapitre-20": {
+   "fichier": "images/provisoire/chapitre-20.svg",
+   "provisoire": true,
+   "l": 1080,
+   "h": 600,
+   "masquer": true
+  },
+  "ui-minute": {
+   "fichier": "images/provisoire/ui-minute.svg",
+   "provisoire": true,
+   "l": 64,
+   "h": 64
+  },
+  "ui-indice": {
+   "fichier": "images/provisoire/ui-indice.svg",
+   "provisoire": true,
+   "l": 64,
+   "h": 64
+  },
+  "v5-ampoule": {
+   "fichier": "images/reelles/v5-ampoule.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-cadeau-or": {
+   "fichier": "images/reelles/v5-cadeau-or.webp",
+   "provisoire": false,
+   "l": 250,
+   "h": 256
+  },
+  "v5-cadeau": {
+   "fichier": "images/reelles/v5-cadeau.webp",
+   "provisoire": false,
+   "l": 250,
+   "h": 256
+  },
+  "v5-cadenas": {
+   "fichier": "images/reelles/v5-cadenas.webp",
+   "provisoire": false,
+   "l": 253,
+   "h": 256
+  },
+  "v5-carte": {
+   "fichier": "images/reelles/v5-carte.webp",
+   "provisoire": false,
+   "l": 250,
+   "h": 256
+  },
+  "v5-classement": {
+   "fichier": "images/reelles/v5-classement.webp",
+   "provisoire": false,
+   "l": 252,
+   "h": 256
+  },
+  "v5-coeur-vide": {
+   "fichier": "images/reelles/v5-coeur-vide.webp",
+   "provisoire": false,
+   "l": 251,
+   "h": 256
+  },
+  "v5-coeur": {
+   "fichier": "images/reelles/v5-coeur.webp",
+   "provisoire": false,
+   "l": 250,
+   "h": 256
+  },
+  "v5-evenement": {
+   "fichier": "images/reelles/v5-evenement.webp",
+   "provisoire": false,
+   "l": 250,
+   "h": 256
+  },
+  "v5-flamme-eteinte": {
+   "fichier": "images/reelles/v5-flamme-eteinte.webp",
+   "provisoire": false,
+   "l": 250,
+   "h": 256
+  },
+  "v5-flamme": {
+   "fichier": "images/reelles/v5-flamme.webp",
+   "provisoire": false,
+   "l": 249,
+   "h": 256
+  },
+  "v5-oeil": {
+   "fichier": "images/reelles/v5-oeil.webp",
+   "provisoire": false,
+   "l": 252,
+   "h": 256
+  },
+  "v5-reglages": {
+   "fichier": "images/reelles/v5-reglages.webp",
+   "provisoire": false,
+   "l": 252,
+   "h": 256
+  },
+  "v5-ressources": {
+   "fichier": "images/reelles/v5-ressources.webp",
+   "provisoire": false,
+   "l": 253,
+   "h": 256
+  },
+  "v5-retour": {
+   "fichier": "images/reelles/v5-retour.webp",
+   "provisoire": false,
+   "l": 252,
+   "h": 256
+  },
+  "mem-dos": {
+   "fichier": "images/reelles/mem-dos.webp",
+   "provisoire": false,
+   "l": 427,
+   "h": 640
+  },
+  "mem-dos-oeil": {
+   "fichier": "images/reelles/mem-dos-oeil.webp",
+   "provisoire": false,
+   "l": 427,
+   "h": 640
+  },
+  "mem-face": {
+   "fichier": "images/reelles/mem-face.webp",
+   "provisoire": false,
+   "l": 427,
+   "h": 640
+  },
+  "mem-face-or": {
+   "fichier": "images/reelles/mem-face-or.webp",
+   "provisoire": false,
+   "l": 427,
+   "h": 640
+  },
+  "mem-garrot": {
+   "fichier": "images/reelles/mem-garrot.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "mem-tensiometre": {
+   "fichier": "images/reelles/mem-tensiometre.webp",
+   "provisoire": false,
+   "l": 500,
+   "h": 512
+  },
+  "mem-glucometre": {
+   "fichier": "images/reelles/mem-glucometre.webp",
+   "provisoire": false,
+   "l": 391,
+   "h": 512
+  },
+  "mem-thermometre": {
+   "fichier": "images/reelles/mem-thermometre.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 480
+  },
+  "mem-oxymetre": {
+   "fichier": "images/reelles/mem-oxymetre.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 503
+  },
+  "mem-collecteur": {
+   "fichier": "images/reelles/mem-collecteur.webp",
+   "provisoire": false,
+   "l": 350,
+   "h": 512
+  },
+  "mem-sha": {
+   "fichier": "images/reelles/mem-sha.webp",
+   "provisoire": false,
+   "l": 257,
+   "h": 512
+  },
+  "mem-pilulier": {
+   "fichier": "images/reelles/mem-pilulier.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 374
+  },
+  "mem-contention": {
+   "fichier": "images/reelles/mem-contention.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 492
+  },
+  "mem-compresses": {
+   "fichier": "images/reelles/mem-compresses.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 493
+  },
+  "mem-pied-perf": {
+   "fichier": "images/reelles/mem-pied-perf.webp",
+   "provisoire": false,
+   "l": 218,
+   "h": 512
+  },
+  "mem-balance": {
+   "fichier": "images/reelles/mem-balance.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 469
+  },
+  "mem-usage": {
+   "fichier": "images/reelles/mem-usage.webp",
+   "provisoire": false,
+   "l": 482,
+   "h": 512
+  },
+  "mem-definition": {
+   "fichier": "images/reelles/mem-definition.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "mem-besoin": {
+   "fichier": "images/reelles/mem-besoin.webp",
+   "provisoire": false,
+   "l": 451,
+   "h": 512
+  },
+  "mem-prise-sang": {
+   "fichier": "images/reelles/mem-prise-sang.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 502
+  },
+  "mem-injection": {
+   "fichier": "images/reelles/mem-injection.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 403
+  },
+  "mem-pansement": {
+   "fichier": "images/reelles/mem-pansement.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 408
+  },
+  "mem-lavage-mains": {
+   "fichier": "images/reelles/mem-lavage-mains.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 499
+  },
+  "mem-prise-tension": {
+   "fichier": "images/reelles/mem-prise-tension.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 500
+  },
+  "mem-glycemie": {
+   "fichier": "images/reelles/mem-glycemie.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 422
+  },
+  "mem-toilette": {
+   "fichier": "images/reelles/mem-toilette.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 448
+  },
+  "mem-transmissions": {
+   "fichier": "images/reelles/mem-transmissions.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 487
+  },
+  "mem-prep-pilulier": {
+   "fichier": "images/reelles/mem-prep-pilulier.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 492
+  },
+  "mem-education": {
+   "fichier": "images/reelles/mem-education.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 498
+  },
+  "mem-peur": {
+   "fichier": "images/reelles/mem-peur.webp",
+   "provisoire": false,
+   "l": 430,
+   "h": 512
+  },
+  "mem-colere": {
+   "fichier": "images/reelles/mem-colere.webp",
+   "provisoire": false,
+   "l": 411,
+   "h": 512
+  },
+  "mem-tristesse": {
+   "fichier": "images/reelles/mem-tristesse.webp",
+   "provisoire": false,
+   "l": 306,
+   "h": 512
+  },
+  "mem-joie": {
+   "fichier": "images/reelles/mem-joie.webp",
+   "provisoire": false,
+   "l": 483,
+   "h": 512
+  },
+  "mem-fatigue": {
+   "fichier": "images/reelles/mem-fatigue.webp",
+   "provisoire": false,
+   "l": 379,
+   "h": 512
+  },
+  "mem-honte": {
+   "fichier": "images/reelles/mem-honte.webp",
+   "provisoire": false,
+   "l": 479,
+   "h": 512
+  },
+  "mem-solitude": {
+   "fichier": "images/reelles/mem-solitude.webp",
+   "provisoire": false,
+   "l": 490,
+   "h": 512
+  },
+  "mem-frustration": {
+   "fichier": "images/reelles/mem-frustration.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 459
+  },
+  "mem-inquietude": {
+   "fichier": "images/reelles/mem-inquietude.webp",
+   "provisoire": false,
+   "l": 427,
+   "h": 512
+  },
+  "mem-decouragement": {
+   "fichier": "images/reelles/mem-decouragement.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 511
+  },
+  "jeu-memory": {
+   "fichier": "images/reelles/jeu-memory.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "inv-mamie-malade": {
+   "fichier": "images/reelles/inv-mamie-malade.webp",
+   "provisoire": false,
+   "l": 243,
+   "h": 600
+  },
+  "inv-mamie-bien": {
+   "fichier": "images/reelles/inv-mamie-bien.webp",
+   "provisoire": false,
+   "l": 268,
+   "h": 600
+  },
+  "inv-papy-malade": {
+   "fichier": "images/reelles/inv-papy-malade.webp",
+   "provisoire": false,
+   "l": 274,
+   "h": 600
+  },
+  "inv-papy-bien": {
+   "fichier": "images/reelles/inv-papy-bien.webp",
+   "provisoire": false,
+   "l": 312,
+   "h": 600
+  },
+  "inv-agriculteur-malade": {
+   "fichier": "images/reelles/inv-agriculteur-malade.webp",
+   "provisoire": false,
+   "l": 279,
+   "h": 600
+  },
+  "inv-agriculteur-bien": {
+   "fichier": "images/reelles/inv-agriculteur-bien.webp",
+   "provisoire": false,
+   "l": 303,
+   "h": 600
+  },
+  "inv-maman-malade": {
+   "fichier": "images/reelles/inv-maman-malade.webp",
+   "provisoire": false,
+   "l": 218,
+   "h": 600
+  },
+  "inv-maman-bien": {
+   "fichier": "images/reelles/inv-maman-bien.webp",
+   "provisoire": false,
+   "l": 245,
+   "h": 600
+  },
+  "inv-etudiant-malade": {
+   "fichier": "images/reelles/inv-etudiant-malade.webp",
+   "provisoire": false,
+   "l": 246,
+   "h": 600
+  },
+  "inv-etudiant-bien": {
+   "fichier": "images/reelles/inv-etudiant-bien.webp",
+   "provisoire": false,
+   "l": 269,
+   "h": 600
+  },
+  "inv-facteur-malade": {
+   "fichier": "images/reelles/inv-facteur-malade.webp",
+   "provisoire": false,
+   "l": 255,
+   "h": 600
+  },
+  "inv-facteur-bien": {
+   "fichier": "images/reelles/inv-facteur-bien.webp",
+   "provisoire": false,
+   "l": 262,
+   "h": 600
+  },
+  "inv-infirmiere": {
+   "fichier": "images/reelles/inv-infirmiere.webp",
+   "provisoire": false,
+   "l": 484,
+   "h": 640
+  },
+  "inv-dose": {
+   "fichier": "images/reelles/inv-dose.webp",
+   "provisoire": false,
+   "l": 119,
+   "h": 192
+  },
+  "inv-grippe": {
+   "fichier": "images/reelles/inv-grippe.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 680
+  },
+  "inv-salle-attente": {
+   "fichier": "images/reelles/inv-salle-attente.webp",
+   "provisoire": false,
+   "l": 239,
+   "h": 256
+  },
+  "inv-decor": {
+   "fichier": "images/reelles/inv-decor.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "jeu-invasion": {
+   "fichier": "images/reelles/jeu-invasion.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "mots-montre": {
+   "fichier": "images/reelles/mots-montre.webp",
+   "provisoire": false,
+   "l": 436,
+   "h": 512
+  },
+  "mots-jeton": {
+   "fichier": "images/reelles/mots-jeton.webp",
+   "provisoire": false,
+   "l": 247,
+   "h": 256
+  },
+  "mots-jeton-vide": {
+   "fichier": "images/reelles/mots-jeton-vide.webp",
+   "provisoire": false,
+   "l": 252,
+   "h": 256
+  },
+  "v5-boss-photocopieuse": {
+   "fichier": "images/reelles/v5-boss-photocopieuse.webp",
+   "provisoire": false,
+   "l": 481,
+   "h": 512
+  },
+  "v5-boss-grippe": {
+   "fichier": "images/reelles/v5-boss-grippe.webp",
+   "provisoire": false,
+   "l": 482,
+   "h": 512
+  },
+  "v5-boss-teletransmission": {
+   "fichier": "images/reelles/v5-boss-teletransmission.webp",
+   "provisoire": false,
+   "l": 481,
+   "h": 512
+  },
+  "v5-boss-neige": {
+   "fichier": "images/reelles/v5-boss-neige.webp",
+   "provisoire": false,
+   "l": 463,
+   "h": 512
+  },
+  "v5-boss-stylo": {
+   "fichier": "images/reelles/v5-boss-stylo.webp",
+   "provisoire": false,
+   "l": 460,
+   "h": 512
+  },
+  "v5-boss-indu": {
+   "fichier": "images/reelles/v5-boss-indu.webp",
+   "provisoire": false,
+   "l": 481,
+   "h": 512
+  },
+  "v5-pause": {
+   "fichier": "images/reelles/v5-pause.webp",
+   "provisoire": false,
+   "l": 252,
+   "h": 256
+  },
+  "mr-mission-terrain": {
+   "fichier": "images/reelles/mr-mission-terrain.webp",
+   "provisoire": false,
+   "l": 424,
+   "h": 640
+  },
+  "mr-mission-camp": {
+   "fichier": "images/reelles/mr-mission-camp.webp",
+   "provisoire": false,
+   "l": 333,
+   "h": 640
+  },
+  "mr-mission-hiver": {
+   "fichier": "images/reelles/mr-mission-hiver.webp",
+   "provisoire": false,
+   "l": 312,
+   "h": 640
+  },
+  "mr-mission-parade": {
+   "fichier": "images/reelles/mr-mission-parade.webp",
+   "provisoire": false,
+   "l": 328,
+   "h": 640
+  },
+  "mr-accueil": {
+   "fichier": "images/reelles/mr-accueil.webp",
+   "provisoire": false,
+   "l": 511,
+   "h": 640
+  },
+  "mr-savais-tu": {
+   "fichier": "images/reelles/mr-savais-tu.webp",
+   "provisoire": false,
+   "l": 402,
+   "h": 640
+  },
+  "mr-declic": {
+   "fichier": "images/reelles/mr-declic.webp",
+   "provisoire": false,
+   "l": 345,
+   "h": 640
+  },
+  "mr-consolation": {
+   "fichier": "images/reelles/mr-consolation.webp",
+   "provisoire": false,
+   "l": 422,
+   "h": 640
+  },
+  "mr-victoire": {
+   "fichier": "images/reelles/mr-victoire.webp",
+   "provisoire": false,
+   "l": 477,
+   "h": 640
+  },
+  "mr-reflexion": {
+   "fichier": "images/reelles/mr-reflexion.webp",
+   "provisoire": false,
+   "l": 322,
+   "h": 640
+  },
+  "col-aide-soignante": {
+   "fichier": "images/reelles/col-aide-soignante.webp",
+   "provisoire": false,
+   "l": 491,
+   "h": 640
+  },
+  "col-kine": {
+   "fichier": "images/reelles/col-kine.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 606
+  },
+  "col-medecin": {
+   "fichier": "images/reelles/col-medecin.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 636
+  },
+  "col-pharmacien": {
+   "fichier": "images/reelles/col-pharmacien.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 583
+  },
+  "inv-gastro": {
+   "fichier": "images/reelles/inv-gastro.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 735
+  },
+  "inv-canicule": {
+   "fichier": "images/reelles/inv-canicule.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 793
+  },
+  "inv-pollen": {
+   "fichier": "images/reelles/inv-pollen.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 793
+  },
+  "inv-trousse": {
+   "fichier": "images/reelles/inv-trousse.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 239
+  },
+  "inv-eternuement": {
+   "fichier": "images/reelles/inv-eternuement.webp",
+   "provisoire": false,
+   "l": 128,
+   "h": 92
+  },
+  "inv-gourde": {
+   "fichier": "images/reelles/inv-gourde.webp",
+   "provisoire": false,
+   "l": 136,
+   "h": 256
+  },
+  "accroche-a01": {
+   "fichier": "images/reelles/accroche-a01.webp",
+   "provisoire": false,
+   "l": 900,
+   "h": 1350
+  },
+  "accroche-a02": {
+   "fichier": "images/reelles/accroche-a02.webp",
+   "provisoire": false,
+   "l": 900,
+   "h": 1350
+  },
+  "accroche-a03": {
+   "fichier": "images/reelles/accroche-a03.webp",
+   "provisoire": false,
+   "l": 900,
+   "h": 1350
+  },
+  "accroche-a04": {
+   "fichier": "images/reelles/accroche-a04.webp",
+   "provisoire": false,
+   "l": 900,
+   "h": 1350
+  },
+  "accroche-a05": {
+   "fichier": "images/reelles/accroche-a05.webp",
+   "provisoire": false,
+   "l": 900,
+   "h": 1350
+  },
+  "accroche-a06": {
+   "fichier": "images/reelles/accroche-a06.webp",
+   "provisoire": false,
+   "l": 900,
+   "h": 1350
+  },
+  "logo-camps": {
+   "fichier": "images/reelles/logo-camps.webp",
+   "provisoire": false,
+   "l": 768,
+   "h": 768
+  },
+  "ouverture-flou-1": {
+   "fichier": "images/reelles/ouverture-flou-1.webp",
+   "provisoire": false,
+   "l": 360,
+   "h": 540
+  },
+  "ouverture-flou-2": {
+   "fichier": "images/reelles/ouverture-flou-2.webp",
+   "provisoire": false,
+   "l": 360,
+   "h": 540
+  },
+  "ouverture-flou-3": {
+   "fichier": "images/reelles/ouverture-flou-3.webp",
+   "provisoire": false,
+   "l": 360,
+   "h": 540
+  },
+  "v5-etoile": {
+   "fichier": "images/reelles/v5-etoile.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 243
+  },
+  "v5-etoile-vide": {
+   "fichier": "images/reelles/v5-etoile-vide.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 245
+  },
+  "v5-video": {
+   "fichier": "images/reelles/v5-video.webp",
+   "provisoire": false,
+   "l": 251,
+   "h": 256
+  },
+  "v5-main": {
+   "fichier": "images/reelles/v5-main.webp",
+   "provisoire": false,
+   "l": 337,
+   "h": 384
+  },
+  "inv-infirmier-liberal": {
+   "fichier": "images/reelles/inv-infirmier-liberal.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 760
+  },
+  "idel-decor-carte-nu": {
+   "fichier": "images/reelles/idel-decor-carte-nu.webp",
+   "provisoire": false,
+   "l": 941,
+   "h": 1672
+  },
+  "ouv-chambre-nuit": {
+   "fichier": "images/reelles/ouv-chambre-nuit.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-reveil-5h": {
+   "fichier": "images/reelles/ouv-reveil-5h.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-lit-vide": {
+   "fichier": "images/reelles/ouv-lit-vide.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-plafond": {
+   "fichier": "images/reelles/ouv-plafond.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "logo-camps-or": {
+   "fichier": "images/reelles/logo-camps-or.png",
+   "provisoire": false,
+   "l": 768,
+   "h": 768
+  },
+  "ouv-plafond-halo": {
+   "fichier": "images/reelles/ouv-plafond-halo.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "idel-piece-boite-aiguilles-v8": {
+   "fichier": "images/reelles/idel-piece-boite-aiguilles-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "idel-piece-couche-v8": {
+   "fichier": "images/reelles/idel-piece-couche-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "idel-piece-thermometre-v8": {
+   "fichier": "images/reelles/idel-piece-thermometre-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "idel-piece-seringue-v8": {
+   "fichier": "images/reelles/idel-piece-seringue-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "idel-piece-garrot-v8": {
+   "fichier": "images/reelles/idel-piece-garrot-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "idel-piece-gants-v8": {
+   "fichier": "images/reelles/idel-piece-gants-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "joker-cadre-rollers-v8": {
+   "fichier": "images/reelles/joker-cadre-rollers-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "joker-seringue-flechette-v8": {
+   "fichier": "images/reelles/joker-seringue-flechette-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "joker-defibrillateur-v8": {
+   "fichier": "images/reelles/joker-defibrillateur-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "joker-mr-camps-heros-v8": {
+   "fichier": "images/reelles/joker-mr-camps-heros-v8.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "inv-tir-vaccin": {
+   "fichier": "images/reelles/inv-tir-vaccin.webp",
+   "provisoire": false,
+   "l": 975,
+   "h": 1024
+  },
+  "inv-infirmiere-v8": {
+   "fichier": "images/reelles/inv-infirmiere-v8.webp",
+   "provisoire": false,
+   "l": 487,
+   "h": 768
+  },
+  "inv-tir-seringue": {
+   "fichier": "images/reelles/inv-tir-seringue.webp",
+   "provisoire": false,
+   "l": 360,
+   "h": 768
+  },
+  "inv-tir-aiguille": {
+   "fichier": "images/reelles/inv-tir-aiguille.webp",
+   "provisoire": false,
+   "l": 192,
+   "h": 763
+  },
+  "inv-resistant-malade": {
+   "fichier": "images/reelles/inv-resistant-malade.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-resistant-bien": {
+   "fichier": "images/reelles/inv-resistant-bien.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-presse-malade": {
+   "fichier": "images/reelles/inv-presse-malade.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-presse-bien": {
+   "fichier": "images/reelles/inv-presse-bien.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-contagieux-malade": {
+   "fichier": "images/reelles/inv-contagieux-malade.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-contagieux-bien": {
+   "fichier": "images/reelles/inv-contagieux-bien.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-famille-malade": {
+   "fichier": "images/reelles/inv-famille-malade.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-famille-bien": {
+   "fichier": "images/reelles/inv-famille-bien.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-costaud-malade": {
+   "fichier": "images/reelles/inv-costaud-malade.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-costaud-bien": {
+   "fichier": "images/reelles/inv-costaud-bien.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-exigeant-malade": {
+   "fichier": "images/reelles/inv-exigeant-malade.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-exigeant-bien": {
+   "fichier": "images/reelles/inv-exigeant-bien.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 341,
+   "h": 512
+  },
+  "inv-formulaire": {
+   "fichier": "images/reelles/inv-formulaire.webp",
+   "provisoire": true,
+   "masquer": true,
+   "l": 256,
+   "h": 256
+  },
+  "ouv-souvenir-dossiers": {
+   "fichier": "images/reelles/ouv-souvenir-dossiers.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-souvenir-salle-attente": {
+   "fichier": "images/reelles/ouv-souvenir-salle-attente.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-souvenir-lit-patient": {
+   "fichier": "images/reelles/ouv-souvenir-lit-patient.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-souvenir-enfant-fenetre": {
+   "fichier": "images/reelles/ouv-souvenir-enfant-fenetre.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "ouv-ombre-doigt": {
+   "fichier": "images/reelles/ouv-ombre-doigt.webp",
+   "provisoire": false,
+   "l": 947,
+   "h": 1471
+  },
+  "ouv-ombre-patient": {
+   "fichier": "images/reelles/ouv-ombre-patient.webp",
+   "provisoire": false,
+   "l": 964,
+   "h": 1206
+  },
+  "ouv-ombre-enfant": {
+   "fichier": "images/reelles/ouv-ombre-enfant.webp",
+   "provisoire": false,
+   "l": 787,
+   "h": 1265
+  },
+  "gestes-patient-papy": {
+   "fichier": "images/reelles/gestes-patient-papy.webp",
+   "provisoire": false,
+   "l": 620,
+   "h": 960
+  },
+  "gestes-patient-costaud": {
+   "fichier": "images/reelles/gestes-patient-costaud.webp",
+   "provisoire": false,
+   "l": 604,
+   "h": 960
+  },
+  "gestes-patient-danseuse": {
+   "fichier": "images/reelles/gestes-patient-danseuse.webp",
+   "provisoire": false,
+   "l": 601,
+   "h": 960
+  },
+  "gestes-patient-rugbyman": {
+   "fichier": "images/reelles/gestes-patient-rugbyman.webp",
+   "provisoire": false,
+   "l": 628,
+   "h": 960
+  },
+  "gestes-patient-mamie": {
+   "fichier": "images/reelles/gestes-patient-mamie.webp",
+   "provisoire": false,
+   "l": 604,
+   "h": 960
+  },
+  "gestes-patient-presse": {
+   "fichier": "images/reelles/gestes-patient-presse.webp",
+   "provisoire": false,
+   "l": 632,
+   "h": 960
+  },
+  "gestes-patient-peureux": {
+   "fichier": "images/reelles/gestes-patient-peureux.webp",
+   "provisoire": false,
+   "l": 456,
+   "h": 960
+  },
+  "gestes-patient-etudiante": {
+   "fichier": "images/reelles/gestes-patient-etudiante.webp",
+   "provisoire": false,
+   "l": 599,
+   "h": 960
+  },
+  "gestes-patient-facteur": {
+   "fichier": "images/reelles/gestes-patient-facteur.webp",
+   "provisoire": false,
+   "l": 597,
+   "h": 960
+  },
+  "gestes-bras": {
+   "fichier": "images/reelles/gestes-bras.webp",
+   "provisoire": false,
+   "l": 1080,
+   "h": 720
+  },
+  "gestes-thorax": {
+   "fichier": "images/reelles/gestes-thorax.webp",
+   "provisoire": false,
+   "l": 1080,
+   "h": 720
+  },
+  "gestes-thorax-sans-chambre": {
+   "fichier": "images/reelles/gestes-thorax-sans-chambre.webp",
+   "provisoire": false,
+   "l": 1080,
+   "h": 720
+  },
+  "gestes-ventre": {
+   "fichier": "images/reelles/gestes-ventre.webp",
+   "provisoire": false,
+   "l": 1080,
+   "h": 720
+  },
+  "gestes-outil-gants": {
+   "fichier": "images/reelles/gestes-outil-gants.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-antiseptique": {
+   "fichier": "images/reelles/gestes-outil-antiseptique.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-garrot": {
+   "fichier": "images/reelles/gestes-outil-garrot.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-doigts": {
+   "fichier": "images/reelles/gestes-outil-doigts.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-seringue-im": {
+   "fichier": "images/reelles/gestes-outil-seringue-im.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-aiguille-pds": {
+   "fichier": "images/reelles/gestes-outil-aiguille-pds.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-tubes": {
+   "fichier": "images/reelles/gestes-outil-tubes.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-catheter": {
+   "fichier": "images/reelles/gestes-outil-catheter.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-tubulure": {
+   "fichier": "images/reelles/gestes-outil-tubulure.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-huber": {
+   "fichier": "images/reelles/gestes-outil-huber.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-seringue-rincage": {
+   "fichier": "images/reelles/gestes-outil-seringue-rincage.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-seringue-sc": {
+   "fichier": "images/reelles/gestes-outil-seringue-sc.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-compresse": {
+   "fichier": "images/reelles/gestes-outil-compresse.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-boite": {
+   "fichier": "images/reelles/gestes-outil-boite.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-pansement": {
+   "fichier": "images/reelles/gestes-outil-pansement.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-tube-hemoc-aero": {
+   "fichier": "images/reelles/gestes-tube-hemoc-aero.webp",
+   "provisoire": false,
+   "l": 124,
+   "h": 384
+  },
+  "gestes-tube-hemoc-anaero": {
+   "fichier": "images/reelles/gestes-tube-hemoc-anaero.webp",
+   "provisoire": false,
+   "l": 125,
+   "h": 384
+  },
+  "gestes-tube-citrate": {
+   "fichier": "images/reelles/gestes-tube-citrate.webp",
+   "provisoire": false,
+   "l": 97,
+   "h": 384
+  },
+  "gestes-tube-sec": {
+   "fichier": "images/reelles/gestes-tube-sec.webp",
+   "provisoire": false,
+   "l": 89,
+   "h": 384
+  },
+  "gestes-tube-heparine": {
+   "fichier": "images/reelles/gestes-tube-heparine.webp",
+   "provisoire": false,
+   "l": 95,
+   "h": 384
+  },
+  "gestes-tube-edta": {
+   "fichier": "images/reelles/gestes-tube-edta.webp",
+   "provisoire": false,
+   "l": 97,
+   "h": 384
+  },
+  "gestes-tube-fluorure": {
+   "fichier": "images/reelles/gestes-tube-fluorure.webp",
+   "provisoire": false,
+   "l": 98,
+   "h": 384
+  },
+  "jeu-gestes": {
+   "fichier": "images/reelles/jeu-gestes.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-sha": {
+   "fichier": "images/reelles/gestes-outil-sha.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-gants-steriles": {
+   "fichier": "images/reelles/gestes-outil-gants-steriles.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-outil-masque": {
+   "fichier": "images/reelles/gestes-outil-masque.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "gestes-flechette": {
+   "fichier": "images/reelles/gestes-flechette.webp",
+   "provisoire": false,
+   "l": 97,
+   "h": 384
+  },
+  "gestes-anatomie-im": {
+   "fichier": "images/reelles/gestes-anatomie-im.webp",
+   "provisoire": false,
+   "l": 625,
+   "h": 960
+  },
+  "gestes-silhouette-sc": {
+   "fichier": "images/reelles/gestes-silhouette-sc.webp",
+   "provisoire": false,
+   "l": 405,
+   "h": 960
+  },
+  "massage-patient": {
+   "fichier": "images/reelles/massage-patient.webp",
+   "provisoire": false,
+   "l": 1052,
+   "h": 720
+  },
+  "massage-mains": {
+   "fichier": "images/reelles/massage-mains.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "massage-dae": {
+   "fichier": "images/reelles/massage-dae.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "jeu-massage": {
+   "fichier": "images/reelles/jeu-massage.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-boss-arret-cabinet": {
+   "fichier": "images/reelles/v5-boss-arret-cabinet.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-boss-arret-marche": {
+   "fichier": "images/reelles/v5-boss-arret-marche.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-boss-arret-tournee": {
+   "fichier": "images/reelles/v5-boss-arret-tournee.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-boss-arret-stade": {
+   "fichier": "images/reelles/v5-boss-arret-stade.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-boss-arret-parking": {
+   "fichier": "images/reelles/v5-boss-arret-parking.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "v5-boss-arret-noel": {
+   "fichier": "images/reelles/v5-boss-arret-noel.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "points-medaille": {
+   "fichier": "images/reelles/points-medaille.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "formation-station": {
+   "fichier": "images/reelles/formation-station.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "agrafes-cicatrice-genou": {
+   "fichier": "images/reelles/agrafes-cicatrice-genou.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "agrafes-cicatrice-hanche": {
+   "fichier": "images/reelles/agrafes-cicatrice-hanche.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "album-cartes": {
+   "fichier": "images/reelles/album-cartes.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "badge-argent": {
+   "fichier": "images/reelles/badge-argent.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "badge-bronze": {
+   "fichier": "images/reelles/badge-bronze.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "badge-or": {
+   "fichier": "images/reelles/badge-or.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "badge-sage-du-mois": {
+   "fichier": "images/reelles/badge-sage-du-mois.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "booster-points-x2": {
+   "fichier": "images/reelles/booster-points-x2.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "booster-vies-infinies": {
+   "fichier": "images/reelles/booster-vies-infinies.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "calendrier-7-jours": {
+   "fichier": "images/reelles/calendrier-7-jours.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "coffre-ferme": {
+   "fichier": "images/reelles/coffre-ferme.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "coffre-ouvert": {
+   "fichier": "images/reelles/coffre-ouvert.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "compresse-fils": {
+   "fichier": "images/reelles/compresse-fils.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "fils-cicatrice-appendicite": {
+   "fichier": "images/reelles/fils-cicatrice-appendicite.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "fils-cicatrice-genou": {
+   "fichier": "images/reelles/fils-cicatrice-genou.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "fils-cicatrice-ventre": {
+   "fichier": "images/reelles/fils-cicatrice-ventre.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "fils-dos-naevus": {
+   "fichier": "images/reelles/fils-dos-naevus.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "fils-plaie-arcade": {
+   "fichier": "images/reelles/fils-plaie-arcade.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "fils-plaie-main": {
+   "fichier": "images/reelles/fils-plaie-main.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "fils-thorax-pacemaker": {
+   "fichier": "images/reelles/fils-thorax-pacemaker.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "inv-decor-cabinet": {
+   "fichier": "images/reelles/inv-decor-cabinet.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "inv-decor-couloir": {
+   "fichier": "images/reelles/inv-decor-couloir.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "inv-decor-village": {
+   "fichier": "images/reelles/inv-decor-village.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "inv-malade-bureau": {
+   "fichier": "images/reelles/inv-malade-bureau.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "inv-malade-plaid": {
+   "fichier": "images/reelles/inv-malade-plaid.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "inv-malade-retraite": {
+   "fichier": "images/reelles/inv-malade-retraite.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "inv-sain-joggeur": {
+   "fichier": "images/reelles/inv-sain-joggeur.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "inv-sain-mamie": {
+   "fichier": "images/reelles/inv-sain-mamie.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "inv-sain-papa": {
+   "fichier": "images/reelles/inv-sain-papa.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "mains-gantees-lame": {
+   "fichier": "images/reelles/mains-gantees-lame.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "mains-gantees-pince": {
+   "fichier": "images/reelles/mains-gantees-pince.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "outil-ciseaux-fils": {
+   "fichier": "images/reelles/outil-ciseaux-fils.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "outil-lame-coupe-fil": {
+   "fichier": "images/reelles/outil-lame-coupe-fil.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "outil-ote-agrafes": {
+   "fichier": "images/reelles/outil-ote-agrafes.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "outil-pince-anatomique": {
+   "fichier": "images/reelles/outil-pince-anatomique.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "pac-diffuseur": {
+   "fichier": "images/reelles/pac-diffuseur.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "pac-patient-2": {
+   "fichier": "images/reelles/pac-patient-2.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "pac-patiente-1": {
+   "fichier": "images/reelles/pac-patiente-1.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "pac-patiente-3": {
+   "fichier": "images/reelles/pac-patiente-3.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "pac-pousse-seringue": {
+   "fichier": "images/reelles/pac-pousse-seringue.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "pac-thorax-chambre": {
+   "fichier": "images/reelles/pac-thorax-chambre.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "piece-camps": {
+   "fichier": "images/reelles/piece-camps.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "roue-decor-plateau": {
+   "fichier": "images/reelles/roue-decor-plateau.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1536
+  },
+  "roue-mr-bravo": {
+   "fichier": "images/reelles/roue-mr-bravo.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "roue-mr-presentateur": {
+   "fichier": "images/reelles/roue-mr-presentateur.webp",
+   "provisoire": false,
+   "l": 683,
+   "h": 1024
+  },
+  "ruban-titre": {
+   "fichier": "images/reelles/ruban-titre.webp",
+   "provisoire": false,
+   "l": 1086,
+   "h": 362
+  },
+  "sc-doigts-pli": {
+   "fichier": "images/reelles/sc-doigts-pli.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "sc-peau-bras": {
+   "fichier": "images/reelles/sc-peau-bras.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "sc-peau-cuisse": {
+   "fichier": "images/reelles/sc-peau-cuisse.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "sc-peau-ventre": {
+   "fichier": "images/reelles/sc-peau-ventre.webp",
+   "provisoire": false,
+   "l": 1536,
+   "h": 1024
+  },
+  "badge-territoire": {
+   "fichier": "images/reelles/badge-territoire.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "ciel-etoile": {
+   "fichier": "images/reelles/ciel-etoile.webp",
+   "provisoire": false,
+   "l": 1080,
+   "h": 1920
+  },
+  "grand-coffre-ferme": {
+   "fichier": "images/reelles/grand-coffre-ferme.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "grand-coffre-ouvert": {
+   "fichier": "images/reelles/grand-coffre-ouvert.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 512
+  },
+  "ile-montagne-gueri": {
+   "fichier": "images/reelles/ile-montagne-gueri.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 384
+  },
+  "ile-montagne-malade": {
+   "fichier": "images/reelles/ile-montagne-malade.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 384
+  },
+  "ile-tour-malade": {
+   "fichier": "images/reelles/ile-tour-malade.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 384
+  },
+  "ile-village-gueri": {
+   "fichier": "images/reelles/ile-village-gueri.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 384
+  },
+  "ile-village-malade": {
+   "fichier": "images/reelles/ile-village-malade.webp",
+   "provisoire": false,
+   "l": 512,
+   "h": 384
+  },
+  "outil-agenda": {
+   "fichier": "images/reelles/outil-agenda.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-ambulance": {
+   "fichier": "images/reelles/outil-ambulance.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-gyrophare": {
+   "fichier": "images/reelles/outil-gyrophare.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-masques": {
+   "fichier": "images/reelles/outil-masques.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "outil-secretariat": {
+   "fichier": "images/reelles/outil-secretariat.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "planete-atmosphere": {
+   "fichier": "images/reelles/planete-atmosphere.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "planete-ocean": {
+   "fichier": "images/reelles/planete-ocean.webp",
+   "provisoire": false,
+   "l": 1024,
+   "h": 1024
+  },
+  "samu-ambulance-dos-turbo": {
+   "fichier": "images/reelles/samu-ambulance-dos-turbo.webp",
+   "provisoire": false,
+   "l": 840,
+   "h": 720
+  },
+  "samu-ambulance-dos": {
+   "fichier": "images/reelles/samu-ambulance-dos.webp",
+   "provisoire": false,
+   "l": 840,
+   "h": 720
+  },
+  "samu-nid-de-poule": {
+   "fichier": "images/reelles/samu-nid-de-poule.webp",
+   "provisoire": false,
+   "l": 520,
+   "h": 160
+  },
+  "samu-tracteur-dos": {
+   "fichier": "images/reelles/samu-tracteur-dos.webp",
+   "provisoire": false,
+   "l": 640,
+   "h": 560
+  },
+  "samu-troupeau": {
+   "fichier": "images/reelles/samu-troupeau.webp",
+   "provisoire": false,
+   "l": 960,
+   "h": 480
+  },
+  "samu-vache-face": {
+   "fichier": "images/reelles/samu-vache-face.webp",
+   "provisoire": false,
+   "l": 480,
+   "h": 420
+  },
+  "samu-voiture-dos-1": {
+   "fichier": "images/reelles/samu-voiture-dos-1.webp",
+   "provisoire": false,
+   "l": 600,
+   "h": 460
+  },
+  "samu-voiture-dos-2": {
+   "fichier": "images/reelles/samu-voiture-dos-2.webp",
+   "provisoire": false,
+   "l": 600,
+   "h": 460
+  },
+  "samu-voiture-dos-3": {
+   "fichier": "images/reelles/samu-voiture-dos-3.webp",
+   "provisoire": false,
+   "l": 600,
+   "h": 460
+  },
+  "samu-voiture-dos-4": {
+   "fichier": "images/reelles/samu-voiture-dos-4.webp",
+   "provisoire": false,
+   "l": 600,
+   "h": 460
+  },
+  "soin-arbres": {
+   "fichier": "images/reelles/soin-arbres.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-bateau": {
+   "fichier": "images/reelles/soin-bateau.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-bus-sante": {
+   "fichier": "images/reelles/soin-bus-sante.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-cabinet": {
+   "fichier": "images/reelles/soin-cabinet.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-coordinatrice": {
+   "fichier": "images/reelles/soin-coordinatrice.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-infirmier": {
+   "fichier": "images/reelles/soin-infirmier.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-msp": {
+   "fichier": "images/reelles/soin-msp.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-pont": {
+   "fichier": "images/reelles/soin-pont.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-route": {
+   "fichier": "images/reelles/soin-route.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  },
+  "soin-teleconsultation": {
+   "fichier": "images/reelles/soin-teleconsultation.webp",
+   "provisoire": false,
+   "l": 256,
+   "h": 256
+  }
+ }
+}

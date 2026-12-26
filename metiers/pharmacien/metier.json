@@ -1,0 +1,31 @@
+{
+ "id": "pharmacien",
+ "nom": "Pharmacien",
+ "nomF": "Pharmacienne",
+ "journee": "journée en officine",
+ "horloge": "Fermeture dans",
+ "jouable": false,
+ "piecesPrevues": [
+  "l'ordonnance illisible",
+  "la carte Vitale oubliée",
+  "le mortier et le pilon",
+  "le tampon de l'officine",
+  "la boîte de paracétamol",
+  "le sirop pour la toux",
+  "le sac de vieux médicaments rapportés"
+ ],
+ "obstaclesPrevus": [
+  "la rupture de stock",
+  "« je veux le vrai, pas le générique »",
+  "le tiers payant refusé",
+  "le sac de vieux médicaments renversé",
+  "l'épidémie de grippe (boss)"
+ ],
+ "objetNom": "la commande jusqu'au client",
+ "pouvoir": {
+  "id": "conciliation",
+  "nom": "La conciliation",
+  "texte": "Il repère les doublons et les erreurs : la sorte de pièce la plus nombreuse disparaît."
+ },
+ "collegue": "collegue-pharmacien"
+}

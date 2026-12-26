@@ -1,0 +1,283 @@
+{
+ "aide": "Prompt 35 (version finale du son validée par Samuel le 14/12 à 21 h 59, maquette « sons ouverture/_maquette-intro-v2.wav ») : moments en secondes depuis le toucher « Touchez pour commencer ». « son » = la bande son de l'acte 1 (réveil, soupir, couloir, cœur et scope, voix du couloir, réa, emballement 72 → 145/min, alarmes, bip continu de l'arrêt, coupure) ; les autres moments = l'image (paupières, mise au point, essai de se lever, bulle « Encore une journée… », souvenirs et ombres calés sur les voix, leur retour pendant l'emballement, tunnel, extinction). « voix » = la phrase de Mr CAMPS ; « musiqueApresVoix » = la musique d'entrée démarre étouffée ce nombre de secondes après le début de la phrase, puis monte jusqu'au logo. Volumes : 1 = volume du fichier ; filtres en Hz. Les sons sont préparés par « bash outils/preparer-sons-intro.sh ».",
+ "complete": {
+  "son": {
+   "reveil": 1,
+   "reveilFin": null,
+   "soupir": 4.8,
+   "couloir": 6,
+   "couloirMontee": 6,
+   "coeur": 8,
+   "bpmDebut": 68,
+   "bpmCalme": 72,
+   "emballement": 22,
+   "finEmballement": 34,
+   "bpmMax": 145,
+   "irreguliers": [
+    34.15,
+    34.5,
+    35.3
+   ],
+   "voixCouloir": [
+    {
+     "t": 9.3,
+     "fichier": "dossier-incomplet",
+     "pan": -0.35
+    },
+    {
+     "t": 12.6,
+     "fichier": "remplacer-samedi",
+     "pan": 0.4
+    },
+    {
+     "t": 15.6,
+     "fichier": "une-heure-qu-on-attend",
+     "pan": -0.2
+    },
+    {
+     "t": 19.0,
+     "fichier": "vous-revenez-quand",
+     "pan": 0.3
+    },
+    {
+     "t": 21.4,
+     "fichier": "tu-rentres-quand",
+     "pan": -0.1
+    }
+   ],
+   "respirateur": [
+    20.4,
+    24.0,
+    27.2,
+    31.2,
+    34.8
+   ],
+   "scopeLoin": [
+    20,
+    38
+   ],
+   "pompes": [
+    20.57,
+    24.2,
+    27.5,
+    31.3
+   ],
+   "alarmes": 35.6,
+   "asystolie": 37,
+   "coupure": 40
+  },
+  "paupieresLourdes": [
+   1.8,
+   3.2
+  ],
+  "yeux": 4.4,
+  "dureeYeux": 1.6,
+  "clignements": [
+   11,
+   17.5
+  ],
+  "miseAuPoint": 5.2,
+  "regardPlafond": 6.4,
+  "leverRate": 6.4,
+  "dureeLever": 2,
+  "bulle": 8.6,
+  "dureeBulle": 3.2,
+  "apparitions": [
+   {
+    "t": 9.3,
+    "souvenir": "ouv-souvenir-dossiers"
+   },
+   {
+    "t": 12.6,
+    "ombre": "ouv-ombre-doigt"
+   },
+   {
+    "t": 15.6,
+    "souvenir": "ouv-souvenir-salle-attente"
+   },
+   {
+    "t": 19.0,
+    "souvenir": "ouv-souvenir-lit-patient",
+    "ombre": "ouv-ombre-patient"
+   },
+   {
+    "t": 21.4,
+    "souvenir": "ouv-souvenir-enfant-fenetre",
+    "ombre": "ouv-ombre-enfant"
+   }
+  ],
+  "retour": 23,
+  "serrer": 22,
+  "extinction": 37,
+  "voix": 41.2,
+  "musiqueApresVoix": 2,
+  "silenceAutrement": 1,
+  "logoIndicationApres": 3
+ },
+ "courte": {
+  "son": {
+   "reveil": 0.3,
+   "reveilFin": 2.3,
+   "soupir": 2.4,
+   "couloir": 2.6,
+   "couloirMontee": 2,
+   "coeur": 3.4,
+   "bpmDebut": 70,
+   "bpmCalme": 74,
+   "emballement": 6.6,
+   "finEmballement": 10.6,
+   "bpmMax": 145,
+   "irreguliers": [
+    10.85,
+    11.15,
+    11.8
+   ],
+   "voixCouloir": [
+    {
+     "t": 4.0,
+     "fichier": "dossier-incomplet",
+     "pan": -0.3
+    },
+    {
+     "t": 5.6,
+     "fichier": "tu-rentres-quand",
+     "pan": 0.2
+    }
+   ],
+   "respirateur": [
+    7.0,
+    9.4
+   ],
+   "scopeLoin": [
+    6.6,
+    13
+   ],
+   "pompes": [
+    7.6,
+    9.8
+   ],
+   "alarmes": 12,
+   "asystolie": 12.8,
+   "coupure": 14.6
+  },
+  "paupieresLourdes": [
+   0.9
+  ],
+  "yeux": 1.9,
+  "dureeYeux": 0.8,
+  "clignements": [],
+  "miseAuPoint": 2.6,
+  "regardPlafond": 3.4,
+  "leverRate": null,
+  "dureeLever": 0,
+  "bulle": 3.0,
+  "dureeBulle": 2,
+  "apparitions": [
+   {
+    "t": 4.0,
+    "souvenir": "ouv-souvenir-dossiers"
+   },
+   {
+    "t": 5.6,
+    "souvenir": "ouv-souvenir-enfant-fenetre",
+    "ombre": "ouv-ombre-enfant"
+   }
+  ],
+  "retour": 7,
+  "serrer": 6.6,
+  "extinction": 12.8,
+  "voix": 15.8,
+  "musiqueApresVoix": 2,
+  "silenceAutrement": 1,
+  "logoIndicationApres": 3
+ },
+ "volumes": {
+  "voix": 1.5,
+  "musiqueLogo": 0.6,
+  "filtreLogo": 700,
+  "filtreMusiqueDebut": 220,
+  "intro": {
+   "reveil": 0.35,
+   "soupir": 1.35,
+   "couloir": 0.5,
+   "coeur": 1,
+   "coeurFin": 1.3,
+   "scope": 0.25,
+   "scopeLoin": 0.08,
+   "voixCouloir": 0.9,
+   "respirateur": 0.25,
+   "pompe": 0.05,
+   "pompeFin": 0.16,
+   "alarme": 0.75,
+   "asystolie": 1.1
+  }
+ },
+ "voix": {
+  "fichier1": "sons/voix-ouverture-1.mp3",
+  "fichier2": "sons/voix-ouverture-2.mp3",
+  "coupe": 5.55,
+  "fin2": 1.25,
+  "mots": [
+   {
+    "t": 0.0,
+    "mot": "Tu",
+    "ligne": 1
+   },
+   {
+    "t": 0.22,
+    "mot": "ne",
+    "ligne": 1
+   },
+   {
+    "t": 0.4,
+    "mot": "changeras",
+    "ligne": 1
+   },
+   {
+    "t": 0.95,
+    "mot": "pas",
+    "ligne": 1
+   },
+   {
+    "t": 1.15,
+    "mot": "le",
+    "ligne": 1
+   },
+   {
+    "t": 1.3,
+    "mot": "système.",
+    "ligne": 1
+   },
+   {
+    "t": 3.66,
+    "mot": "Mais",
+    "ligne": 2
+   },
+   {
+    "t": 3.95,
+    "mot": "tu",
+    "ligne": 2
+   },
+   {
+    "t": 4.15,
+    "mot": "peux",
+    "ligne": 2
+   },
+   {
+    "t": 4.45,
+    "mot": "le",
+    "ligne": 2
+   },
+   {
+    "t": 4.6,
+    "mot": "vivre…",
+    "ligne": 2
+   },
+   {
+    "t": 5.63,
+    "mot": "autrement.",
+    "ligne": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+  "id": 3,
+  "titre": "Les deux boîtes de M. Mallet",
+  "type": "interpro",
+  "statut": "v1 à valider",
+  "resume": "Joseph Mallet, 81 ans, rentre de cardiologie un vendredi soir ; le lundi, il a la tête qui tourne et sa tension est basse : sur sa table, deux boîtes aux noms différents, le même médicament, pris en double tout le week-end. Fausse piste : on croit que la pharmacie du bourg s'est trompée, l'appel du soir part trop vite et la pharmacienne se sent accusée. Au comptoir, on se reparle ; la carte Vitale et le dossier pharmaceutique montrent que la boîte de marque vient d'une pharmacie de garde, où le fils de Joseph s'est arrêté vendredi soir avec l'ordonnance de sortie, restée ensuite dans son coffre. La pharmacienne fait le bilan des médicaments, le médecin valide une liste unique, l'infirmière du service ajoute « pharmacie habituelle » à sa check-list de sortie, le fils pose désormais le sac sur la table : personne ne s'était trompé, chacun avait un morceau de l'ordonnance.",
+  "enigmes": {
+    "cas": "D'où vient la deuxième boîte du pilulier de Joseph ?",
+    "soignant": "Pourquoi ai-je accusé la pharmacienne avant de lui poser une seule question ?"
+  },
+  "personnages": {
+    "joseph": { "nom": "Joseph Mallet", "role": "81 ans, patient, sort de cardiologie", "image": "ch03-joseph" },
+    "pharma": { "nom": "Sandrine Vergne", "role": "pharmacienne du bourg", "image": "ch03-pharma" },
+    "medecin": { "nom": "Dr Karim Benali", "role": "médecin traitant", "image": "ch03-medecin" },
+    "nadege": { "nom": "Nadège", "role": "infirmière du service de cardiologie", "image": "ch03-nadege" },
+    "fils": { "nom": "Fabien Mallet", "role": "fils de Joseph", "image": "ch03-fils" }
+  },
+  "mots": ["PILULIER", "GENERIQUE", "BOITE", "DOSE", "LISTE", "TENSION", "OFFICINE", "SORTIE", "VERTIGE", "FILS", "GARDE", "TICKET", "MOLECULE", "VENDREDI", "SAC", "NOTICE", "APPEL", "VITALE"],
+  "ouverture": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "neutre", "texte": "Lundi, 7 h 50. Joseph Mallet est rentré de cardiologie vendredi soir. Ce matin, c'est toi qui prépares son pilulier." },
+    { "decor": "domicile", "qui": "joseph", "humeur": "inquiet", "texte": "Ça tourne quand je me lève. Le docteur de l'hôpital a dit que ça irait mieux avec le nouveau traitement." },
+    { "decor": "domicile", "qui": "mr", "humeur": "neutre", "texte": "Le lundi d'après une sortie du vendredi, je l'ai vécu cent fois. Chacun a fait son travail, et pourtant ça coince quelque part." },
+    { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "Sur la table, deux boîtes. Deux noms, deux couleurs. Joseph a pris les deux tout le week-end. Qui s'est trompé ?", "marque": "enigme" }
+  ],
+  "niveaux": [
+    {
+      "jeu": "journee",
+      "titre": "La tension du lundi",
+      "fonction": "évaluer",
+      "indice": "Les deux boîtes contiennent le même médicament : Joseph en prend une double dose depuis vendredi.",
+      "avant": [
+        { "decor": "domicile", "qui": "mr", "humeur": "content", "texte": "Tension, pouls, et cette boîte à chaussures pleine de médicaments. On commence par lui, les boîtes après." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "Tension basse, surtout debout. Et sur les deux boîtes, écrit en petit, le même nom de molécule.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "devine",
+      "titre": "Deux noms, une molécule",
+      "fonction": "alerter",
+      "indice": "L'une porte le nom de marque, l'autre le nom du générique : c'est le même médicament.",
+      "devine": { "mot": "GENERIQUE", "indices": ["Il a le même principe actif que le médicament d'origine.", "Il arrive quand le brevet du premier est tombé.", "Le pharmacien le propose à la place du nom de marque."] },
+      "avant": [
+        { "decor": "telephone", "qui": "medecin", "humeur": "inquiet", "texte": "Trois jours de double dose, c'est ce qui le fait tourner. Retirez une des deux boîtes, je passe le voir ce midi.", "marque": "indice" }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "fache", "texte": "Le générique vient de la pharmacie du bourg. Elle a renouvelé l'ancien traitement sans voir qu'il sortait de cardiologie ?", "marque": "fausse-piste" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "L'appel de 19 h",
+      "fonction": "coordonner",
+      "indice": "La pharmacie du bourg n'a jamais reçu l'ordonnance de sortie : elle a renouvelé le traitement habituel, comme chaque mois.",
+      "avant": [
+        { "decor": "telephone", "qui": "joueur", "humeur": "fache", "texte": "Vous lui avez délivré son traitement habituel alors qu'il sort de cardiologie ? Il a pris une double dose tout le week-end !", "marque": "fausse-piste" },
+        { "decor": "telephone", "qui": "pharma", "humeur": "fache", "texte": "Je n'ai jamais vu d'ordonnance de l'hôpital. J'ai délivré ce que son médecin a prescrit. Comme chaque mois depuis six ans." },
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Un vendredi soir, j'ai raccroché au nez d'un pharmacien. Le lundi, j'ai dû aller chercher mes compresses chez lui. Long, le trajet." }
+      ],
+      "apres": [
+        { "decor": "voiture", "qui": "joueur", "humeur": "triste", "texte": "Elle a raccroché sèchement. Moi aussi, j'avais été sec. Et la question reste entière : d'où vient l'autre boîte ?" }
+      ]
+    },
+    {
+      "jeu": "scene",
+      "titre": "Au comptoir",
+      "fonction": "écouter",
+      "indice": "La boîte de marque ne vient pas de l'officine du bourg : Sandrine ne l'a jamais délivrée.",
+      "scene": {
+        "titre": "Le lendemain, 12 h 20",
+        "decor": "officine",
+        "patient": "pharma",
+        "phrase": "L'officine du bourg, juste avant la fermeture de midi. Sandrine te voit entrer et repose lentement son stylo.",
+        "patientDit": "Hier soir, vous m'avez parlé comme si j'avais empoisonné M. Mallet. Ça fait vingt ans que je le connais.",
+        "choix": [
+          { "texte": "M'excuser vite et repartir : la tournée de midi attend", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Sandrine hoche la tête. Le comptoir reste entre vous deux.", "replique": "D'accord. Bonne journée quand même.", "piste": "L'excuse est dite. La question de l'autre boîte, personne ne l'a posée." },
+          { "texte": "Lui dire les faits, ce que j'ai ressenti, et ce que je lui propose", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "« Lundi, deux boîtes, tension basse. J'ai eu peur pour lui, et je vous ai parlé trop vite. On regarde ensemble ? » Sandrine contourne le comptoir.", "replique": "Moi aussi, j'ai eu peur. Je me suis demandé toute la nuit ce que j'avais raté.", "piste": "Sous sa colère, la même peur que la tienne. Vous étiez du même côté du comptoir." },
+          { "texte": "Lui proposer d'appeler le médecin ensemble, sur haut-parleur", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Trois voix au téléphone. Le Dr Benali dicte le traitement valable, Sandrine le tape, tu le recopies.", "replique": "Vous voyez : à trois, ça prend quatre minutes.", "piste": "La tension tombe quand le problème devient commun." }
+        ],
+        "questionMiroir": "Et toi, quand tu as peur pour un patient, à qui ta peur parle-t-elle, et sur quel ton ?",
+        "capsule": "desc",
+        "apres": "Sandrine n'a jamais vu l'ordonnance de sortie. Et la boîte de marque ne vient pas de chez elle : elle n'a pas cette marque en stock."
+      },
+      "apres": [
+        { "decor": "officine", "qui": "pharma", "humeur": "neutre", "texte": "Cette boîte-là, ce n'est pas nous. Vous avez sa carte Vitale ? Avec son accord, le dossier pharmaceutique nous dira d'où elle vient.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "adresse",
+      "titre": "La carte Vitale",
+      "fonction": "coordonner",
+      "epreuve": "vitale",
+      "indice": "Vendredi soir, le fils de Joseph a fait délivrer l'ordonnance de sortie dans une pharmacie de garde. Personne d'autre ne le savait.",
+      "avant": [
+        { "decor": "telephone", "qui": "nadege", "humeur": "neutre", "texte": "L'ordonnance et la lettre de liaison, je les ai remises vendredi à 19 h, en main propre. À son fils, il me semble.", "marque": "indice" },
+        { "decor": "domicile", "qui": "joseph", "humeur": "neutre", "texte": "Ma carte ? Prenez-la. Je vous la confie, comme d'habitude." }
+      ],
+      "apres": [
+        { "decor": "officine", "qui": "pharma", "humeur": "inquiet", "texte": "Dossier pharmaceutique : vendredi, 21 h 10, pharmacie de garde de la ville. Le nouveau traitement, sous son nom de marque.", "marque": "rebondissement" },
+        { "decor": "telephone", "qui": "fils", "humeur": "triste", "texte": "Le sac de l'hôpital ? Il est dans mon coffre. Je me suis arrêté à la pharmacie de garde en le ramenant. Je pensais bien faire.", "marque": "rebondissement" }
+      ]
+    },
+    {
+      "jeu": "mots-croises",
+      "titre": "La liste unique",
+      "fonction": "éduquer",
+      "indice": "Joseph a désormais une seule liste de ses traitements, que tout le monde peut lire.",
+      "grille": [
+        { "mot": "PILULIER", "def": "Sept jours, quatre cases par jour : chaque comprimé a sa chambre." },
+        { "mot": "BOITE", "def": "Joseph en avait deux pour un seul médicament." },
+        { "mot": "DOSE", "def": "Doublée tout un week-end, elle fait tourner la tête." },
+        { "mot": "LISTE", "def": "Une seule, aimantée sur le frigo, et tout le monde respire." },
+        { "mot": "TENSION", "def": "Elle baisse chez Joseph, elle monte au téléphone." },
+        { "mot": "NOTICE", "def": "Plus longue qu'un roman, pliée plus serré qu'une carte routière." },
+        { "mot": "SORTIE", "def": "Le vendredi à 19 h, c'est l'heure préférée du système pour l'organiser." }
+      ],
+      "avant": [
+        { "decor": "voiture", "qui": "mr", "humeur": "rassure", "texte": "Le fils, la pharmacienne, l'hôpital : chacun avait raison avec son morceau. Moi, longtemps, je n'ai vu que le morceau qui manquait." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "content", "texte": "Une seule liste, écrite gros, aimantée sur le frigo. Joseph la lit à voix haute avec moi, lunettes sur le nez." }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Le point du jeudi",
+      "fonction": "passer le relais",
+      "indice": "La pharmacienne, l'infirmière du service, le médecin, le fils et toi : la liste tient parce que chacun en tient un bout.",
+      "avant": [
+        { "decor": "officine", "qui": "pharma", "humeur": "content", "texte": "Je fais un bilan de ses médicaments avec lui, boîte par boîte. Et j'appelle ma consœur de garde : on se connaît depuis l'école.", "marque": "resolution" },
+        { "decor": "telephone", "qui": "nadege", "humeur": "rassure", "texte": "Dans le service, on ajoute une ligne à la sortie : « Quelle est votre pharmacie habituelle ? » Et on l'appelle avant le départ.", "marque": "resolution" },
+        { "decor": "cabinet", "qui": "medecin", "humeur": "content", "texte": "Je valide la liste et je la mets dans son dossier. Le prochain qui doute n'aura qu'à l'ouvrir, même un vendredi soir.", "marque": "resolution" }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "fils", "humeur": "content", "texte": "Et moi, le sac de l'hôpital, je ne le laisse plus dans le coffre. Je le pose sur la table, à côté du pilulier.", "marque": "resolution" }
+      ]
+    }
+  ],
+  "denouement": [
+    { "decor": "domicile", "qui": "narrateur", "humeur": "content", "texte": "Dix jours plus tard. Joseph se lève sans s'accrocher au buffet. Sa tension est remontée, il a repris sa promenade jusqu'au pont." },
+    { "decor": "officine", "qui": "pharma", "humeur": "content", "texte": "Et appelez-moi quand vous doutez. Même un vendredi à 19 h. Surtout un vendredi à 19 h." },
+    { "decor": "officine", "qui": "narrateur", "humeur": "content", "texte": "Sur le comptoir, une carte de Joseph, l'écriture qui penche : « À ma pharmacienne et à mon infirmière. Merci d'avoir fait la paix pour moi. »" },
+    { "decor": "voiture", "qui": "mr", "humeur": "content", "texte": "Ce soir-là, au téléphone, vous aviez peur toutes les deux pour le même homme. J'ai mis des années à entendre la peur sous le ton." }
+  ],
+  "messages": [
+    "Derrière un ton sec, il y a souvent la même peur que la tienne.",
+    "Personne ne s'était trompé : chacun avait un morceau de l'ordonnance.",
+    "Deux boîtes, une molécule, une tension basse : dit comme ça, c'est un fait. Dit autrement, c'était une accusation."
+  ],
+  "capsule": { "notion": "cnv", "question": "equipe-05", "pourquoi": "« Vous lui avez donné deux fois le même médicament » était un jugement ; « deux boîtes, la même molécule, tension basse » était une observation, et c'est elle qui a rouvert la porte de l'officine." }
+}

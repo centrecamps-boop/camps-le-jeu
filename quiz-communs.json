@@ -1,0 +1,1656 @@
+{
+ "lot": 1,
+ "statut": "v1 à valider",
+ "themes": [
+  {
+   "id": "perso",
+   "nom": "Développement personnel",
+   "court": "Moi",
+   "couleur": "#6b7a2e",
+   "aide": "avec le bien-être du soignant"
+  },
+  {
+   "id": "equipe",
+   "nom": "Communication et équipe",
+   "court": "Équipe",
+   "couleur": "#2f7fc6",
+   "aide": "écouter, dire, travailler ensemble"
+  },
+  {
+   "id": "metier",
+   "nom": "Mon métier",
+   "court": "Métier",
+   "couleur": "#cc2020",
+   "aide": "avec l'histoire de mon métier"
+  },
+  {
+   "id": "sante",
+   "nom": "Le monde de la santé",
+   "court": "Santé",
+   "couleur": "#8e5bb5",
+   "aide": "système de santé et histoire du soin"
+  },
+  {
+   "id": "culture",
+   "nom": "Culture générale",
+   "court": "Culture",
+   "couleur": "#e0a526",
+   "aide": "avec l'insolite et l'humour"
+  }
+ ],
+ "notions": [
+  {
+   "id": "depend",
+   "titre": "Ce qui dépend de moi",
+   "source": "CAP-01",
+   "lien": "https://claude.ai/artifact/HnV1CatowQZQbzCh6aoDZ9",
+   "lignes": [
+    "Épictète rangeait le monde en deux paniers : ce qui dépend de nous, et le reste.",
+    "La facture rejetée, le logiciel, la décision de la caisse : premier panier.",
+    "Ta réponse, ton ton, la prochaine action : second panier.",
+    "L'énergie dépensée contre le premier panier ne revient jamais."
+   ],
+   "idee": "Je mets mon énergie là où elle a prise.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "patience",
+   "titre": "La patience, ça s'entraîne",
+   "source": "CAP-01 · CAP-19",
+   "lien": "https://claude.ai/artifact/HnV1CatowQZQbzCh6aoDZ9",
+   "lignes": [
+    "Derrière le tracteur, deux modes possibles : réactif (je klaxonne dans ma tête) ou adaptatif (je respire, je fais avec).",
+    "Le mode réactif veut faire taire l'inconfort ; le mode adaptatif l'accueille, puis choisit.",
+    "Trois respirations lentes suffisent souvent à changer de mode.",
+    "Le tracteur arrivera au même endroit. Toi, dans un autre état."
+   ],
+   "idee": "Je ne choisis pas la route, je choisis comment je la vis.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "emotions",
+   "titre": "Mes émotions sont des informations",
+   "source": "CAP-09",
+   "lien": "https://claude.ai/artifact/3v9iCkCzkkVmdwh8ZXcoGw",
+   "lignes": [
+    "Peur, colère, tristesse, joie : chaque émotion dit qu'une chose importante se joue.",
+    "La colère garde tes frontières : une limite ou une valeur vient d'être heurtée.",
+    "SOPA : Stop, Observer, Penser, Agir. Quatre temps pour passer de la réaction à la réponse.",
+    "Gagner trois secondes, c'est déjà reprendre la main."
+   ],
+   "idee": "Une émotion n'est pas un ordre : c'est un message.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "stress",
+   "titre": "Le stress et ses trois phases",
+   "source": "CAP-11",
+   "lien": "https://claude.ai/artifact/5afKn5HbjMhdM8GQJzvgbC",
+   "lignes": [
+    "Hans Selye a décrit trois phases : alarme, résistance, épuisement.",
+    "La résistance est la phase piège : de l'extérieur tout va bien, de l'intérieur les réserves baissent.",
+    "Le stress ponctuel aide à faire face ; c'est quand il ne redescend jamais qu'il use.",
+    "Repérer tôt ses signaux, c'est se donner le temps d'agir."
+   ],
+   "idee": "Le stress n'est pas l'ennemi : c'est l'absence de récupération qui l'est.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "coherence",
+   "titre": "Le souffle qui recharge",
+   "source": "CAP-11",
+   "lien": "https://claude.ai/artifact/5afKn5HbjMhdM8GQJzvgbC",
+   "lignes": [
+    "La cohérence cardiaque « 365 » : 3 fois par jour, 6 respirations par minute, pendant 5 minutes.",
+    "5 secondes pour inspirer, 5 secondes pour expirer.",
+    "C'est faisable dans la voiture garée, entre deux patients.",
+    "Le corps se calme, et la tête suit."
+   ],
+   "idee": "Quand tout s'accélère, je ralentis mon souffle.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "epuisement",
+   "titre": "Repérer l'épuisement",
+   "source": "CAP-11",
+   "lien": "https://claude.ai/artifact/5afKn5HbjMhdM8GQJzvgbC",
+   "lignes": [
+    "Christina Maslach décrit l'épuisement professionnel en trois dimensions.",
+    "L'épuisement émotionnel (« je n'ai plus rien à donner »), la distance cynique, la perte d'accomplissement.",
+    "Ce sont des signaux, pas des défauts : ils touchent souvent les plus engagés.",
+    "En parler tôt, à un collègue ou à son médecin, change tout."
+   ],
+   "idee": "Prendre soin de moi fait partie du soin.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "80",
+   "titre": "80 %, c'est suffisant",
+   "source": "CAP-21",
+   "lien": "https://claude.ai/artifact/2xjktr8uH1yuzpedYLZz89",
+   "lignes": [
+    "Le « Sois parfait » promet la paix… à une condition impossible : 100 % partout.",
+    "L'excellence, c'est le meilleur résultat possible avec les moyens du moment.",
+    "Définir « fini » avant de commencer évite de courir après une ligne d'arrivée qui recule.",
+    "Viser l'utile plutôt que le parfait libère du temps pour l'essentiel."
+   ],
+   "idee": "80 %, c'est suffisant. Et souvent, c'est excellent.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "erreur",
+   "titre": "Le droit à l'erreur",
+   "source": "CAP-20",
+   "lien": "https://claude.ai/artifact/9VjjVzpnuTvyRAJvg7yDuW",
+   "lignes": [
+    "La culpabilité dit « j'ai fait une erreur » : elle permet de réparer.",
+    "La honte dit « je suis nul » : elle pousse à se cacher.",
+    "Kristin Neff propose l'autocompassion : te parler comme à un collègue que tu apprécies.",
+    "Trois questions utiles : que s'est-il passé, qu'est-ce qui l'a rendu possible, que change-t-on ?"
+   ],
+   "idee": "Une erreur parle de mon geste, pas de ma valeur.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "rumination",
+   "titre": "Réfléchir ou ruminer",
+   "source": "CAP-22",
+   "lien": "https://claude.ai/artifact/A9K3jj5mJoJK8DXJFJULT9",
+   "lignes": [
+    "Réfléchir avance vers une solution ; ruminer tourne en rond.",
+    "Susan Nolen-Hoeksema a montré que la rumination entretient la tristesse et l'anxiété.",
+    "La bonne question est concrète : « Que puis-je faire, précisément ? »",
+    "Noter un plan précis aide le cerveau à lâcher une tâche inachevée."
+   ],
+   "idee": "Une pensée qui tourne en rond s'arrête quand je l'écris.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "sas",
+   "titre": "Le sas entre la tournée et la maison",
+   "source": "CAP-22",
+   "lien": "https://claude.ai/artifact/A9K3jj5mJoJK8DXJFJULT9",
+   "lignes": [
+    "Sabine Sonnentag étudie la récupération : décrocher mentalement du travail est un des leviers les plus puissants.",
+    "Un sas, c'est un petit rituel de fin : la liste du lendemain, la musique dans la voiture, la porte qu'on referme.",
+    "Écrire sa liste du lendemain aide même à s'endormir plus vite.",
+    "La tournée de demain n'a pas besoin de toi ce soir."
+   ],
+   "idee": "Je ferme la sacoche, je ferme la journée.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drivers",
+   "titre": "Mes programmes intérieurs",
+   "source": "CAP-06",
+   "lien": "https://claude.ai/artifact/34bc7J6Kubr6LdicBaR3NT",
+   "lignes": [
+    "Taibi Kahler a décrit cinq « drivers » : Sois parfait, Fais plaisir, Sois fort, Dépêche-toi, Fais des efforts.",
+    "Ils nous font tenir… et nous épuisent quand ils commandent tout.",
+    "Chacun a sa permission : « j'ai le droit d'avoir besoin » apaise le Sois fort.",
+    "Même un super-héros a le droit de demander de l'aide."
+   ],
+   "idee": "Je ne suis pas obligé de tout porter seul.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "changement",
+   "titre": "Traverser le changement",
+   "source": "CAP-04",
+   "lien": "https://claude.ai/artifact/UD5EUfC8wDM86Rdob3MCbe",
+   "lignes": [
+    "William Bridges distingue le changement (dehors) et la transition (dedans).",
+    "La transition a trois temps : une fin, une zone neutre, un nouveau départ.",
+    "Le pont entre les deux rives se traverse à son rythme, pas à celui du planning.",
+    "Frederic Hudson compare la vie aux saisons : chaque phase a son utilité."
+   ],
+   "idee": "Le changement est rapide ; la transition prend le temps qu'il faut.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "presence",
+   "titre": "La minute de présence",
+   "source": "CAP-19",
+   "lien": "https://claude.ai/artifact/WzT8zGPBEQyShRKooJdJdn",
+   "lignes": [
+    "Jon Kabat-Zinn définit la pleine conscience : porter son attention volontairement, au moment présent, sans jugement.",
+    "Le pilote automatique fait les gestes à notre place ; le risque, c'est de ne plus être vraiment là.",
+    "Une minute suffit : lâcher ce qu'on tient, écouter les sons, revenir au souffle.",
+    "Sur le pas de la porte du patient, c'est le meilleur moment."
+   ],
+   "idee": "Avant de sonner, je reviens ici.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "bonheur",
+   "titre": "Le bonheur s'apprend",
+   "source": "CAP-14",
+   "lien": "https://claude.ai/artifact/TTsFpRJ57McyLv9GuSgu8U",
+   "lignes": [
+    "Martin Seligman a fait de la psychologie positive un champ de recherche : étudier aussi ce qui va bien.",
+    "L'exercice des trois bonnes choses : le soir, noter trois moments qui ont compté, et pourquoi.",
+    "Mihály Csíkszentmihályi a décrit le flow : absorbé, le temps file.",
+    "Le regard s'entraîne, comme un muscle."
+   ],
+   "idee": "Je cherche ce qui va bien, pas seulement ce qui coince.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "optimisme",
+   "titre": "Toujours, jamais, partout",
+   "source": "CAP-25",
+   "lien": "https://claude.ai/artifact/MCfewjm1bDCtFqhMmpSeik",
+   "lignes": [
+    "Martin Seligman a repéré les 3 P du pessimisme : permanent, partout, personnel.",
+    "« Ça ne marchera jamais », « tout va mal », « c'est ma faute » : trois phrases qui ferment.",
+    "L'optimisme lucide ne nie rien : il cherche ce qui reste possible.",
+    "Un nuage n'est pas tout le ciel."
+   ],
+   "idee": "Je regarde aussi ce qui tient.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "cap",
+   "titre": "Mon cap",
+   "source": "CAP-13",
+   "lien": "https://claude.ai/artifact/2YuC1Aj6J4ZDHGPtumuGoN",
+   "lignes": [
+    "Simon Sinek propose de partir du pourquoi, puis du comment, puis du quoi.",
+    "Quand le pourquoi s'efface, les tâches restent, mais pèsent plus lourd.",
+    "Gary Keller pose une question : quelle est la seule chose qui rendrait le reste plus facile ?",
+    "Une priorité claire vaut mieux que dix urgences."
+   ],
+   "idee": "Je sais pourquoi je fais ce métier.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "juge",
+   "titre": "Le juge d'après-coup",
+   "source": "CAP-24",
+   "lien": "https://claude.ai/artifact/6f6Mu5Qg28Px1oyQ5ELdtJ",
+   "lignes": [
+    "Baruch Fischhoff a montré le biais rétrospectif : connaître la fin rend le passé plus prévisible qu'il ne l'était.",
+    "Le juge d'après-coup te reproche ce que tu ne pouvais pas savoir.",
+    "La phrase qui le remet à la bonne date : « À ce moment-là, avec ce que je savais… »",
+    "Puis trois questions : que réparer, à qui en parler, qu'en apprendre ?"
+   ],
+   "idee": "Je juge mes choix avec ce que je savais ce jour-là.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "ecoute",
+   "titre": "Écouter vraiment",
+   "source": "CAP-15",
+   "lien": "https://claude.ai/artifact/JbV6J2L58byQ3WY7ENx7ve",
+   "lignes": [
+    "Le premier geste d'une écoute de qualité : se taire et être disponible.",
+    "Les faux amis de l'écoute : le conseil immédiat, « moi aussi », le « c'est rien ».",
+    "Reformuler, c'est redire avec ses mots ce qu'on a compris, pour vérifier.",
+    "Carl Rogers parle de congruence : être vrai, sans masque."
+   ],
+   "idee": "Écouter, c'est laisser toute la place à l'autre, quelques secondes de plus.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "cnv",
+   "titre": "Dire sans blesser",
+   "source": "CAP-16",
+   "lien": "https://claude.ai/artifact/RhuGqcPDSmpapkr82Dk4Qa",
+   "lignes": [
+    "Marshall Rosenberg a proposé la communication non violente : Observation, Sentiment, Besoin, Demande.",
+    "Une observation, c'est ce qu'une caméra aurait filmé, sans jugement.",
+    "Le sentiment se dit au « je » : le « tu » accuse, le « on » dilue.",
+    "La demande est concrète et négociable."
+   ],
+   "idee": "Je parle de ce que je vis, pas de ce que l'autre est.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "desc",
+   "titre": "DESC : quatre marches pour dire ce qui ne va pas",
+   "source": "CAP-16",
+   "lien": "https://claude.ai/artifact/RhuGqcPDSmpapkr82Dk4Qa",
+   "lignes": [
+    "Décrire les faits, Exprimer ce que je ressens, Spécifier ma proposition, dire les Conséquences positives.",
+    "Une seule proposition, concrète et réaliste.",
+    "« Fais des efforts » ne se vérifie pas ; « préviens-moi la veille » oui.",
+    "On prépare ces quatre marches avant d'appeler."
+   ],
+   "idee": "Une demande claire vaut mieux que dix reproches.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "place",
+   "titre": "Prendre ma place",
+   "source": "CAP-17",
+   "lien": "https://claude.ai/artifact/LgPSQriqVkvDe6YyHnnxVL",
+   "lignes": [
+    "Face à un désaccord : fuite, attaque, manipulation… ou assertivité.",
+    "L'assertivité, c'est tenir sa position sans écraser ni s'effacer.",
+    "Le triangle de Stephen Karpman : Sauveur, Victime, Persécuteur. Personne n'y gagne.",
+    "Faire à la place de l'autre sans demande, c'est déjà la place du Sauveur."
+   ],
+   "idee": "Je dis ce que je pense, et je respecte celui qui pense autrement.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "equipe",
+   "titre": "La sécurité dans l'équipe",
+   "source": "CAP-18",
+   "lien": "https://claude.ai/artifact/SzFgnrzYiYDbBB43i8oBi1",
+   "lignes": [
+    "Amy Edmondson appelle sécurité psychologique la conviction qu'on peut parler sans être humilié.",
+    "Dans les équipes hospitalières qu'elle a étudiées, les plus soudées déclaraient plus d'erreurs : elles osaient en parler.",
+    "La phrase qui crée la sécurité : « Merci de l'avoir dit. Regardons ensemble. »",
+    "Une réunion pluripro réussie commence par là."
+   ],
+   "idee": "Une équipe où l'on ose parler est une équipe qui protège.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "rituels",
+   "titre": "Les petits rituels d'équipe",
+   "source": "CAP-18",
+   "lien": "https://claude.ai/artifact/SzFgnrzYiYDbBB43i8oBi1",
+   "lignes": [
+    "L'intelligence collective, c'est l'intelligence de chacun plus la qualité de la relation.",
+    "La météo d'arrivée : un tour où chacun dit en un mot comment il arrive.",
+    "Valeurs partagées, confiance, réciprocité : trois piliers de la cohésion.",
+    "Un café pris ensemble est un rituel, pas une pause volée."
+   ],
+   "idee": "Un rituel de deux minutes relie mieux qu'un long discours.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "aider",
+   "titre": "Aider sans porter",
+   "source": "CAP-23",
+   "lien": "https://claude.ai/artifact/VLdYX7nSMRsdLajhbLpzqa",
+   "lignes": [
+    "Charles Figley a décrit la fatigue de compassion chez ceux qui côtoient la souffrance.",
+    "L'empathie partage ce que vit l'autre ; la compassion y ajoute l'élan d'aider sans prendre sa douleur.",
+    "On aide mieux en marchant à côté qu'en portant le sac à la place.",
+    "Proposer, expliquer, laisser choisir : c'est ce qui nourrit l'autonomie du patient."
+   ],
+   "idee": "Je marche à côté, je ne porte pas à la place.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "question",
+   "titre": "La question qui ouvre",
+   "source": "CAP-28",
+   "lien": "https://claude.ai/artifact/4JL8PEBF7vKfixbS67BjtT",
+   "lignes": [
+    "Une question fermée vérifie une information ; une question ouverte fait parler.",
+    "Edgar Schein parle de questionnement humble : un vrai intérêt pour ce que l'autre sait.",
+    "Avant de répondre, comprendre ; avant de corriger, demander.",
+    "Une bonne question est une clé : elle ouvre sans forcer."
+   ],
+   "idee": "Je vise juste en demandant d'abord.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "reconnaissance",
+   "titre": "Les signes de reconnaissance",
+   "source": "CAP-32",
+   "lien": "https://claude.ai/artifact/VX5bcJ2zgeTgx6NUCak6Vv",
+   "lignes": [
+    "Un merci précis nourrit plus qu'un compliment vague.",
+    "Reconnaître, c'est dire à l'autre ce qu'on a vu de son travail.",
+    "La confiance se construit par petites preuves répétées.",
+    "Dans une équipe, la reconnaissance circule dans tous les sens, pas seulement du haut vers le bas."
+   ],
+   "idee": "Je dis merci, et je dis pour quoi.",
+   "statut": "v1 à valider"
+  }
+ ],
+ "questions": [
+  {
+   "theme": "perso",
+   "notion": "depend",
+   "q": "Pour Épictète, qu'est-ce qui dépend vraiment de nous ?",
+   "r": [
+    "Nos jugements, nos choix et nos actes",
+    "Les décisions de la caisse d'assurance maladie",
+    "L'humeur des autres",
+    "La météo du jour"
+   ],
+   "explication": "Épictète range le monde en deux paniers : ce qui dépend de nous, et le reste. Nos jugements, nos choix et nos actes sont à nous ; les décisions des autres, non.",
+   "statut": "v1 à valider",
+   "id": "perso-01"
+  },
+  {
+   "theme": "perso",
+   "notion": "depend",
+   "q": "Une facture t'est rejetée sans motif clair. Qu'est-ce qui dépend de toi ?",
+   "r": [
+    "La façon dont tu y réponds et ce que tu fais ensuite",
+    "Le motif du rejet",
+    "Le délai de traitement de la caisse",
+    "Le logiciel de la caisse"
+   ],
+   "explication": "Le rejet appartient au premier panier : il ne dépend pas de toi. Ta réponse, ton ton et ta prochaine démarche appartiennent au second.",
+   "statut": "v1 à valider",
+   "id": "perso-02"
+  },
+  {
+   "theme": "perso",
+   "notion": "patience",
+   "q": "Coincé derrière un tracteur, le « mode adaptatif », c'est…",
+   "r": [
+    "Accueillir l'inconfort, puis choisir quoi faire",
+    "Klaxonner pour se soulager",
+    "Ruminer le retard jusqu'au patient suivant",
+    "Faire comme si de rien n'était en serrant les dents"
+   ],
+   "explication": "Le mode réactif cherche à faire taire l'inconfort, en luttant ou en fuyant. Le mode adaptatif l'accueille, puis choisit une réponse.",
+   "statut": "v1 à valider",
+   "id": "perso-03"
+  },
+  {
+   "theme": "perso",
+   "notion": "emotions",
+   "q": "Que signifient les initiales SOPA ?",
+   "r": [
+    "Stop, Observer, Penser, Agir",
+    "Souffler, Oublier, Partir, Accepter",
+    "Savoir, Organiser, Planifier, Avancer",
+    "Sourire, Oser, Parler, Apprendre"
+   ],
+   "explication": "SOPA donne quatre temps pour passer de la réaction à la réponse. S'arrêter quelques secondes, c'est reprendre le choix.",
+   "statut": "v1 à valider",
+   "id": "perso-04"
+  },
+  {
+   "theme": "perso",
+   "notion": "emotions",
+   "q": "La colère signale le plus souvent…",
+   "r": [
+    "Qu'une limite a été franchie ou qu'une valeur a été heurtée",
+    "Qu'on manque de sommeil, et rien d'autre",
+    "Qu'on est quelqu'un de difficile",
+    "Qu'il faut répondre tout de suite"
+   ],
+   "explication": "La colère garde nos frontières : elle dit qu'une chose importante n'a pas été respectée. L'écouter permet de poser une limite au lieu d'exploser.",
+   "statut": "v1 à valider",
+   "id": "perso-05"
+  },
+  {
+   "theme": "perso",
+   "notion": "stress",
+   "q": "Les trois phases du stress décrites par Hans Selye sont…",
+   "r": [
+    "Alarme, résistance, épuisement",
+    "Peur, colère, tristesse",
+    "Fatigue, sommeil, réveil",
+    "Début, milieu, fin"
+   ],
+   "explication": "Le corps se mobilise (alarme), s'adapte (résistance), puis s'épuise si la pression ne baisse jamais. La résistance est la phase piège, car tout semble aller bien.",
+   "statut": "v1 à valider",
+   "id": "perso-06"
+  },
+  {
+   "theme": "perso",
+   "notion": "coherence",
+   "q": "La cohérence cardiaque « 365 », c'est…",
+   "r": [
+    "3 fois par jour, 6 respirations par minute, pendant 5 minutes",
+    "365 respirations par jour",
+    "3 minutes, 6 fois par jour, 5 jours sur 7",
+    "Respirer 3 secondes, bloquer 6, souffler 5"
+   ],
+   "explication": "Trois fois par jour, six respirations par minute (5 secondes pour inspirer, 5 pour expirer), cinq minutes. C'est faisable dans la voiture garée, entre deux patients.",
+   "statut": "v1 à valider",
+   "id": "perso-07"
+  },
+  {
+   "theme": "perso",
+   "notion": "epuisement",
+   "q": "Christina Maslach décrit l'épuisement professionnel en combien de dimensions ?",
+   "r": [
+    "Trois",
+    "Une seule",
+    "Cinq",
+    "Sept"
+   ],
+   "explication": "Épuisement émotionnel, distance cynique et perte d'accomplissement : trois dimensions à repérer. Ce sont des signaux, pas des défauts.",
+   "statut": "v1 à valider",
+   "id": "perso-08"
+  },
+  {
+   "theme": "perso",
+   "notion": "80",
+   "q": "Dans la méthode CAMPS, l'antidote du « Sois parfait », c'est…",
+   "r": [
+    "Sois réaliste",
+    "Sois rapide",
+    "Sois fort",
+    "Sois discret"
+   ],
+   "explication": "Le « Sois parfait » exige le 100 % partout, ce qui est impossible. « Sois réaliste » vise l'utile : le meilleur résultat avec les moyens du moment.",
+   "statut": "v1 à valider",
+   "id": "perso-09"
+  },
+  {
+   "theme": "perso",
+   "notion": "80",
+   "q": "Le principe des 80/20 vient d'une observation de…",
+   "r": [
+    "Vilfredo Pareto",
+    "Sigmund Freud",
+    "Louis Pasteur",
+    "Napoléon Bonaparte"
+   ],
+   "explication": "L'économiste Vilfredo Pareto avait observé la répartition des terres en Italie. Le principe dit qu'une petite partie des causes produit l'essentiel des effets.",
+   "statut": "v1 à valider",
+   "id": "perso-10"
+  },
+  {
+   "theme": "perso",
+   "notion": "erreur",
+   "q": "Pour Kristin Neff, l'autocompassion, c'est…",
+   "r": [
+    "Se traiter avec la même bienveillance qu'un ami en difficulté",
+    "S'apitoyer sur son sort",
+    "Ne jamais se remettre en question",
+    "Chercher un coupable pour se soulager"
+   ],
+   "explication": "L'autocompassion est un appui pour se relever, pas une excuse. Elle repose sur la bienveillance envers soi, l'humanité partagée et la pleine conscience.",
+   "statut": "v1 à valider",
+   "id": "perso-11"
+  },
+  {
+   "theme": "perso",
+   "notion": "erreur",
+   "q": "La différence entre culpabilité et honte ?",
+   "r": [
+    "La culpabilité vise un acte, la honte vise toute la personne",
+    "Aucune, ce sont deux mots pour la même chose",
+    "La honte est utile, la culpabilité jamais",
+    "La culpabilité est réservée aux enfants"
+   ],
+   "explication": "La culpabilité dit « j'ai fait une erreur » et permet de réparer. La honte dit « je suis nul » et pousse à se cacher.",
+   "statut": "v1 à valider",
+   "id": "perso-12"
+  },
+  {
+   "theme": "perso",
+   "notion": "rumination",
+   "q": "La principale différence entre réfléchir et ruminer ?",
+   "r": [
+    "Réfléchir avance vers une solution, ruminer tourne en rond",
+    "Ruminer est plus profond",
+    "Réfléchir se fait le soir, ruminer le matin",
+    "Il n'y en a pas"
+   ],
+   "explication": "Réfléchir avance, ruminer répète. Susan Nolen-Hoeksema a montré que la rumination entretient la tristesse et l'anxiété.",
+   "statut": "v1 à valider",
+   "id": "perso-13"
+  },
+  {
+   "theme": "perso",
+   "notion": "sas",
+   "q": "Selon l'équipe de Michael Scullin (2018), quel geste aide à s'endormir plus vite ?",
+   "r": [
+    "Écrire sa liste de choses à faire le lendemain",
+    "Relire ses messages au lit",
+    "Regarder un écran jusqu'au dernier moment",
+    "Repasser toute sa journée dans sa tête"
+   ],
+   "explication": "La liste écrite n'a plus besoin de tourner dans la tête. C'est un petit sas entre la journée et la nuit.",
+   "statut": "v1 à valider",
+   "id": "perso-14"
+  },
+  {
+   "theme": "perso",
+   "notion": "drivers",
+   "q": "Qui a décrit les cinq « drivers » (Sois parfait, Fais plaisir, Sois fort, Dépêche-toi, Fais des efforts) ?",
+   "r": [
+    "Taibi Kahler",
+    "Carl Jung",
+    "Jean Piaget",
+    "Abraham Maslow"
+   ],
+   "explication": "Le psychologue Taibi Kahler les a décrits dans les années 1970. Ce sont des conduites apprises tôt, qui nous font tenir… et nous épuisent quand elles commandent tout.",
+   "statut": "v1 à valider",
+   "id": "perso-15"
+  },
+  {
+   "theme": "perso",
+   "notion": "drivers",
+   "q": "Quelle permission apaise le driver « Sois fort » ?",
+   "r": [
+    "J'ai le droit d'avoir besoin",
+    "J'ai le droit d'aller plus vite",
+    "J'ai le droit d'être parfait",
+    "J'ai le droit de tout faire seul"
+   ],
+   "explication": "Le « Sois fort » interdit de montrer ses besoins et de demander de l'aide. La permission d'avoir besoin le détend.",
+   "statut": "v1 à valider",
+   "id": "perso-16"
+  },
+  {
+   "theme": "perso",
+   "notion": "changement",
+   "q": "Pour William Bridges, la transition, c'est…",
+   "r": [
+    "Ce qui se passe en nous pour intégrer un changement",
+    "Un changement de poste",
+    "Un déménagement",
+    "Une formation obligatoire"
+   ],
+   "explication": "Le changement est extérieur et peut être rapide. La transition est intérieure : une fin, une zone neutre, puis un nouveau départ.",
+   "statut": "v1 à valider",
+   "id": "perso-17"
+  },
+  {
+   "theme": "perso",
+   "notion": "presence",
+   "q": "Selon Jon Kabat-Zinn, la pleine conscience consiste à porter son attention…",
+   "r": [
+    "Volontairement, au moment présent, sans jugement",
+    "Sur ses erreurs passées, pour progresser",
+    "Sur demain, pour tout anticiper",
+    "Sur plusieurs choses à la fois"
+   ],
+   "explication": "Trois mots clés : volontairement, présent, sans jugement. Une minute sur le pas de la porte suffit pour revenir ici.",
+   "statut": "v1 à valider",
+   "id": "perso-18"
+  },
+  {
+   "theme": "perso",
+   "notion": "bonheur",
+   "q": "L'exercice des « trois bonnes choses » consiste à…",
+   "r": [
+    "Noter le soir trois choses qui se sont bien passées, et pourquoi",
+    "Faire trois choses agréables avant le travail",
+    "Dire trois compliments par jour",
+    "Ranger trois objets chaque soir"
+   ],
+   "explication": "Noter, puis chercher le pourquoi : c'est ce qui entraîne le regard à voir ce qui va bien. Martin Seligman en a fait un exercice de référence.",
+   "statut": "v1 à valider",
+   "id": "perso-19"
+  },
+  {
+   "theme": "perso",
+   "notion": "juge",
+   "q": "Le biais rétrospectif, c'est…",
+   "r": [
+    "Surestimer, après coup, ce qu'on aurait pu prévoir",
+    "Oublier ce qui s'est passé",
+    "Se souvenir uniquement des bons moments",
+    "Regarder les choses de dos"
+   ],
+   "explication": "Connaître la fin rend le passé plus prévisible qu'il ne l'était. Baruch Fischhoff l'a mis en évidence en 1975.",
+   "statut": "v1 à valider",
+   "id": "perso-20"
+  },
+  {
+   "theme": "equipe",
+   "notion": "ecoute",
+   "q": "Le premier geste d'une écoute de qualité, c'est…",
+   "r": [
+    "Se taire et être pleinement disponible",
+    "Donner tout de suite un conseil",
+    "Raconter une situation semblable",
+    "Préparer sa réponse pendant que l'autre parle"
+   ],
+   "explication": "Écouter, c'est d'abord laisser toute la place à l'autre. Le reste vient après.",
+   "statut": "v1 à valider",
+   "id": "equipe-01"
+  },
+  {
+   "theme": "equipe",
+   "notion": "ecoute",
+   "q": "« Moi aussi, l'an dernier, j'avais une dame qui… » est un exemple de…",
+   "r": [
+    "Ramener à soi",
+    "Reformulation",
+    "Écoute active",
+    "Question ouverte"
+   ],
+   "explication": "La conversation bascule sur ton histoire et l'autre perd sa place. L'intention est bonne, mais c'est un faux ami de l'écoute.",
+   "statut": "v1 à valider",
+   "id": "equipe-02"
+  },
+  {
+   "theme": "equipe",
+   "notion": "ecoute",
+   "q": "Reformuler, c'est…",
+   "r": [
+    "Redire avec ses mots ce qu'on a compris, pour vérifier",
+    "Répéter mot pour mot",
+    "Corriger ce que l'autre a dit",
+    "Résumer pour clore la discussion"
+   ],
+   "explication": "La reformulation vérifie la compréhension sans juger ni interpréter. L'autre se sent compris et précise sa pensée.",
+   "statut": "v1 à valider",
+   "id": "equipe-03"
+  },
+  {
+   "theme": "equipe",
+   "notion": "cnv",
+   "q": "Les quatre étapes de la communication non violente sont…",
+   "r": [
+    "Observation, sentiment, besoin, demande",
+    "Écoute, conseil, décision, contrôle",
+    "Accueil, critique, sanction, pardon",
+    "Question, réponse, relance, conclusion"
+   ],
+   "explication": "Marshall Rosenberg propose de partir d'un fait, de dire ce qu'on ressent et ce dont on a besoin, puis de faire une demande concrète. On parle de soi au lieu d'accuser.",
+   "statut": "v1 à valider",
+   "id": "equipe-04"
+  },
+  {
+   "theme": "equipe",
+   "notion": "cnv",
+   "q": "Laquelle de ces phrases est une observation, au sens de la CNV ?",
+   "r": [
+    "« Le cahier de liaison n'a pas été rempli samedi ni dimanche. »",
+    "« Tu ne remplis jamais le cahier. »",
+    "« Personne ne fait attention. »",
+    "« Ce week-end, c'était n'importe quoi. »"
+   ],
+   "explication": "Une observation décrit ce qu'une caméra aurait filmé, sans jugement ni généralisation. Les mots « jamais » et « personne » transforment un fait en reproche.",
+   "statut": "v1 à valider",
+   "id": "equipe-05"
+  },
+  {
+   "theme": "equipe",
+   "notion": "desc",
+   "q": "DESC signifie…",
+   "r": [
+    "Décrire, Exprimer, Spécifier, Conséquences",
+    "Dire, Écouter, Sourire, Conclure",
+    "Discuter, Expliquer, Sanctionner, Contrôler",
+    "Demander, Exiger, Signer, Classer"
+   ],
+   "explication": "Quatre marches : les faits, ton vécu, ta proposition, ce que chacun y gagne. On les prépare avant d'appeler.",
+   "statut": "v1 à valider",
+   "id": "equipe-06"
+  },
+  {
+   "theme": "equipe",
+   "notion": "place",
+   "q": "Les quatre postures face à un désaccord sont…",
+   "r": [
+    "Fuite, attaque, manipulation, assertivité",
+    "Oui, non, peut-être, plus tard",
+    "Patron, employé, client, fournisseur",
+    "Calme, colère, tristesse, joie"
+   ],
+   "explication": "Trois réflexes de protection et une quatrième voie : l'assertivité. Elle tient sa position sans écraser ni s'effacer.",
+   "statut": "v1 à valider",
+   "id": "equipe-07"
+  },
+  {
+   "theme": "equipe",
+   "notion": "place",
+   "q": "Les trois rôles du triangle de Karpman sont…",
+   "r": [
+    "Sauveur, Victime, Persécuteur",
+    "Parent, Adulte, Enfant",
+    "Chef, adjoint, stagiaire",
+    "Patient, soignant, famille"
+   ],
+   "explication": "Stephen Karpman a décrit trois places qui s'enchaînent et s'échangent, sans que personne n'y gagne. En repérer une, c'est déjà pouvoir en sortir.",
+   "statut": "v1 à valider",
+   "id": "equipe-08"
+  },
+  {
+   "theme": "equipe",
+   "notion": "place",
+   "q": "« Laisse, je vais le faire, ce sera plus rapide », sans qu'on t'ait rien demandé, c'est la place de…",
+   "r": [
+    "Sauveur",
+    "Victime",
+    "Persécuteur",
+    "Arbitre"
+   ],
+   "explication": "Faire à la place de l'autre sans demande, c'est la place du Sauveur, même avec les meilleures intentions. L'autre n'apprend pas qu'il peut le faire.",
+   "statut": "v1 à valider",
+   "id": "equipe-09"
+  },
+  {
+   "theme": "equipe",
+   "notion": "equipe",
+   "q": "Pour Amy Edmondson, la sécurité psychologique, c'est…",
+   "r": [
+    "Pouvoir prendre un risque relationnel sans être humilié",
+    "Avoir un contrat à durée indéterminée",
+    "Ne jamais être contredit",
+    "Travailler seul pour éviter les conflits"
+   ],
+   "explication": "Poser une question, signaler une erreur, dire « je ne sais pas », sans craindre d'être rabaissé. C'est la base d'une équipe qui apprend.",
+   "statut": "v1 à valider",
+   "id": "equipe-10"
+  },
+  {
+   "theme": "equipe",
+   "notion": "equipe",
+   "q": "Dans les équipes hospitalières étudiées par Amy Edmondson, les équipes les plus soudées…",
+   "r": [
+    "Déclaraient plus d'erreurs, parce qu'elles osaient en parler",
+    "Ne faisaient jamais d'erreurs",
+    "Cachaient mieux leurs erreurs",
+    "Avaient moins de réunions"
+   ],
+   "explication": "Elles n'en faisaient pas plus : elles les disaient, et pouvaient donc les corriger. Oser parler protège les patients.",
+   "statut": "v1 à valider",
+   "id": "equipe-11"
+  },
+  {
+   "theme": "equipe",
+   "notion": "equipe",
+   "q": "Un collègue signale une erreur. Quelle réponse crée de la sécurité ?",
+   "r": [
+    "« Merci de l'avoir dit. Regardons ensemble. »",
+    "« Encore toi ? »",
+    "« Il ne fallait pas en parler. »",
+    "« Qui est responsable ? »"
+   ],
+   "explication": "Remercier d'abord montre que parler est utile et sans danger. L'analyse vient ensuite, sans chercher de coupable.",
+   "statut": "v1 à valider",
+   "id": "equipe-12"
+  },
+  {
+   "theme": "equipe",
+   "notion": "rituels",
+   "q": "La « météo d'arrivée », en début de réunion, c'est…",
+   "r": [
+    "Un tour où chacun dit en un mot comment il arrive",
+    "Le bulletin météo pour la tournée",
+    "Un point sur les retards",
+    "La liste des absents"
+   ],
+   "explication": "Un rituel court qui prend la température de l'équipe avant de travailler. Deux minutes qui relient.",
+   "statut": "v1 à valider",
+   "id": "equipe-13"
+  },
+  {
+   "theme": "equipe",
+   "notion": "rituels",
+   "q": "L'intelligence collective, c'est…",
+   "r": [
+    "L'intelligence de chacun, plus la qualité de la relation entre tous",
+    "La somme des diplômes de l'équipe",
+    "L'avis du plus ancien",
+    "Un logiciel de travail partagé"
+   ],
+   "explication": "La relation fait la différence entre un simple travail collectif et une vraie intelligence collective. D'où l'importance des petits rituels.",
+   "statut": "v1 à valider",
+   "id": "equipe-14"
+  },
+  {
+   "theme": "equipe",
+   "notion": "aider",
+   "q": "Qui a décrit la « fatigue de compassion » en 1995 ?",
+   "r": [
+    "Charles Figley",
+    "Carl Rogers",
+    "Hans Selye",
+    "Florence Nightingale"
+   ],
+   "explication": "Le psychologue Charles Figley l'a décrite chez ceux qui côtoient la souffrance des autres. Elle touche souvent les plus engagés.",
+   "statut": "v1 à valider",
+   "id": "equipe-15"
+  },
+  {
+   "theme": "equipe",
+   "notion": "aider",
+   "q": "Faire à la place d'un patient qui pourrait le faire lui-même…",
+   "r": [
+    "Fait gagner du temps aujourd'hui et en coûte demain",
+    "Le rend plus autonome",
+    "Est toujours la meilleure solution",
+    "N'a aucun effet"
+   ],
+   "explication": "Ce qui n'est pas exercé ne se renforce pas. Proposer, expliquer et laisser choisir nourrit l'autonomie.",
+   "statut": "v1 à valider",
+   "id": "equipe-16"
+  },
+  {
+   "theme": "equipe",
+   "notion": "question",
+   "q": "Une question fermée sert surtout à…",
+   "r": [
+    "Vérifier une information",
+    "Faire parler longuement",
+    "Explorer un ressenti",
+    "Clore une dispute"
+   ],
+   "explication": "Elle appelle « oui » ou « non ». Pour comprendre ce que vit l'autre, la question ouverte est plus utile.",
+   "statut": "v1 à valider",
+   "id": "equipe-17"
+  },
+  {
+   "theme": "equipe",
+   "notion": "question",
+   "q": "Un collègue te demande « T'as deux minutes ? ». Quelle question clarifie ce qu'il attend ?",
+   "r": [
+    "« Tu veux que je t'écoute, ou que je t'aide à trouver une solution ? »",
+    "« C'est grave ? »",
+    "« Tu ne peux pas voir ça avec quelqu'un d'autre ? »",
+    "« Pourquoi tu me demandes ça à moi ? »"
+   ],
+   "explication": "Certains veulent être écoutés, d'autres veulent une solution. Le demander évite de répondre à côté.",
+   "statut": "v1 à valider",
+   "id": "equipe-18"
+  },
+  {
+   "theme": "equipe",
+   "notion": "reconnaissance",
+   "q": "Quel merci nourrit le plus un collègue ?",
+   "r": [
+    "Un merci précis, qui dit ce qu'on a vu de son travail",
+    "Un merci collectif en fin d'année",
+    "Un merci par écrit, sans détail",
+    "Pas de merci : le travail bien fait suffit"
+   ],
+   "explication": "Un merci précis montre qu'on a vraiment vu ce que l'autre a fait. C'est un signe de reconnaissance qui construit la confiance.",
+   "statut": "v1 à valider",
+   "id": "equipe-19"
+  },
+  {
+   "theme": "equipe",
+   "notion": "equipe",
+   "q": "La réunion de concertation pluriprofessionnelle sert d'abord à…",
+   "r": [
+    "Croiser les regards de plusieurs métiers autour d'un patient",
+    "Désigner un responsable quand ça se passe mal",
+    "Remplacer les transmissions écrites",
+    "Réduire le nombre de soignants"
+   ],
+   "explication": "Chaque métier voit une partie du patient ; ensemble, on voit la personne entière. C'est le cœur de l'exercice coordonné.",
+   "statut": "v1 à valider",
+   "id": "equipe-20"
+  },
+  {
+   "theme": "sante",
+   "notion": "equipe",
+   "q": "En France, quel numéro appelle le SAMU ?",
+   "r": [
+    "Le 15",
+    "Le 17",
+    "Le 18",
+    "Le 3615"
+   ],
+   "explication": "Le 15 joint le SAMU ; le 17, la police ; le 18, les pompiers. Le 112 est le numéro d'urgence européen.",
+   "statut": "v1 à valider",
+   "id": "sante-01"
+  },
+  {
+   "theme": "sante",
+   "notion": "equipe",
+   "q": "Le 112 est…",
+   "r": [
+    "Le numéro d'urgence européen",
+    "Le numéro de la caisse d'assurance maladie",
+    "Un numéro réservé aux médecins",
+    "Le numéro des renseignements"
+   ],
+   "explication": "On peut l'appeler depuis n'importe quel pays de l'Union européenne. Il est gratuit, depuis un fixe ou un portable.",
+   "statut": "v1 à valider",
+   "id": "sante-02"
+  },
+  {
+   "theme": "sante",
+   "notion": "depend",
+   "q": "La Sécurité sociale française a été créée en…",
+   "r": [
+    "1945",
+    "1789",
+    "1905",
+    "1981"
+   ],
+   "explication": "Les ordonnances d'octobre 1945 fondent la Sécurité sociale. Le principe : chacun cotise selon ses moyens et reçoit selon ses besoins.",
+   "statut": "v1 à valider",
+   "id": "sante-03"
+  },
+  {
+   "theme": "sante",
+   "notion": "depend",
+   "q": "La carte Vitale a été lancée en…",
+   "r": [
+    "1998",
+    "1958",
+    "1975",
+    "2015"
+   ],
+   "explication": "Elle a commencé à être distribuée en 1998. Elle a peu à peu remplacé la feuille de soins papier.",
+   "statut": "v1 à valider",
+   "id": "sante-04"
+  },
+  {
+   "theme": "sante",
+   "notion": "equipe",
+   "q": "Que signifie le sigle CPTS ?",
+   "r": [
+    "Communauté professionnelle territoriale de santé",
+    "Centre public de traitement des soins",
+    "Caisse primaire des travailleurs salariés",
+    "Comité permanent des tarifs de santé"
+   ],
+   "explication": "Créées par la loi de 2016, les CPTS rassemblent les professionnels d'un territoire autour de projets communs. L'idée : s'organiser ensemble pour la santé de la population.",
+   "statut": "v1 à valider",
+   "id": "sante-05"
+  },
+  {
+   "theme": "sante",
+   "notion": "equipe",
+   "q": "Une maison de santé pluriprofessionnelle (MSP) réunit…",
+   "r": [
+    "Des médecins et des professionnels paramédicaux autour d'un projet de santé commun",
+    "Uniquement des médecins généralistes",
+    "Des patients hospitalisés",
+    "Des agents de la caisse d'assurance maladie"
+   ],
+   "explication": "Médecins, infirmiers, kinés, pharmaciens et d'autres y travaillent ensemble autour d'un projet de santé. La coordination y est au cœur du fonctionnement.",
+   "statut": "v1 à valider",
+   "id": "sante-06"
+  },
+  {
+   "theme": "sante",
+   "notion": "depend",
+   "q": "Les agences régionales de santé (ARS) existent depuis…",
+   "r": [
+    "2010",
+    "1945",
+    "1968",
+    "2022"
+   ],
+   "explication": "Créées par la loi de 2009, elles fonctionnent depuis 2010. Elles pilotent la santé publique et l'offre de soins dans chaque région.",
+   "statut": "v1 à valider",
+   "id": "sante-07"
+  },
+  {
+   "theme": "sante",
+   "notion": "depend",
+   "q": "La Haute Autorité de santé (HAS) a été créée en…",
+   "r": [
+    "2004",
+    "1904",
+    "1958",
+    "2019"
+   ],
+   "explication": "Elle évalue les médicaments et les pratiques, et publie des recommandations. C'est une autorité publique indépendante.",
+   "statut": "v1 à valider",
+   "id": "sante-08"
+  },
+  {
+   "theme": "sante",
+   "notion": "cap",
+   "q": "L'Organisation mondiale de la santé (OMS) a son siège à…",
+   "r": [
+    "Genève",
+    "Paris",
+    "New York",
+    "Bruxelles"
+   ],
+   "explication": "L'OMS a été créée en 1948 et son siège est à Genève, en Suisse. Elle coordonne la santé publique à l'échelle mondiale.",
+   "statut": "v1 à valider",
+   "id": "sante-09"
+  },
+  {
+   "theme": "sante",
+   "notion": "presence",
+   "q": "Qui a montré, vers 1847, que le lavage des mains des médecins réduisait la fièvre des accouchées ?",
+   "r": [
+    "Ignace Semmelweis",
+    "Louis Pasteur",
+    "René Laennec",
+    "Claude Bernard"
+   ],
+   "explication": "À Vienne, Ignace Semmelweis a fait chuter la mortalité en imposant le lavage des mains. Il a été peu écouté de son vivant.",
+   "statut": "v1 à valider",
+   "id": "sante-10"
+  },
+  {
+   "theme": "sante",
+   "notion": "question",
+   "q": "Qui a inventé le stéthoscope, en 1816 ?",
+   "r": [
+    "René Laennec",
+    "Ambroise Paré",
+    "Marie Curie",
+    "Edward Jenner"
+   ],
+   "explication": "Gêné d'appliquer l'oreille contre la poitrine d'une patiente, René Laennec a roulé un cahier en tube. Il venait d'inventer le stéthoscope.",
+   "statut": "v1 à valider",
+   "id": "sante-11"
+  },
+  {
+   "theme": "sante",
+   "notion": "cap",
+   "q": "Louis Pasteur a mis au point en 1885 un vaccin contre…",
+   "r": [
+    "La rage",
+    "La grippe",
+    "La rougeole",
+    "La varicelle"
+   ],
+   "explication": "Le jeune Joseph Meister, mordu par un chien enragé, est le premier humain vacciné contre la rage. Il a survécu.",
+   "statut": "v1 à valider",
+   "id": "sante-12"
+  },
+  {
+   "theme": "sante",
+   "notion": "cap",
+   "q": "Edward Jenner a mis au point en 1796 le premier vaccin, contre…",
+   "r": [
+    "La variole",
+    "La tuberculose",
+    "Le choléra",
+    "La peste"
+   ],
+   "explication": "Il a utilisé la vaccine, une maladie de la vache : le mot « vaccin » vient de là. La variole a été déclarée éradiquée en 1980.",
+   "statut": "v1 à valider",
+   "id": "sante-13"
+  },
+  {
+   "theme": "sante",
+   "notion": "bonheur",
+   "q": "Qui a découvert la pénicilline en 1928 ?",
+   "r": [
+    "Alexander Fleming",
+    "Louis Pasteur",
+    "Robert Koch",
+    "Marie Curie"
+   ],
+   "explication": "Alexander Fleming a remarqué qu'une moisissure empêchait des bactéries de pousser dans une boîte oubliée. Une découverte née d'un désordre de paillasse.",
+   "statut": "v1 à valider",
+   "id": "sante-14"
+  },
+  {
+   "theme": "sante",
+   "notion": "equipe",
+   "q": "Henry Dunant est à l'origine de…",
+   "r": [
+    "La Croix-Rouge",
+    "La Sécurité sociale",
+    "L'Ordre des médecins",
+    "Médecins sans frontières"
+   ],
+   "explication": "Bouleversé par les blessés de la bataille de Solférino, Henry Dunant a lancé l'idée qui a donné naissance à la Croix-Rouge en 1863. Il a reçu le premier prix Nobel de la paix en 1901.",
+   "statut": "v1 à valider",
+   "id": "sante-15"
+  },
+  {
+   "theme": "sante",
+   "notion": "cap",
+   "q": "Marie Curie a reçu combien de prix Nobel ?",
+   "r": [
+    "Deux",
+    "Un",
+    "Trois",
+    "Aucun"
+   ],
+   "explication": "Elle a reçu le prix Nobel de physique en 1903 et celui de chimie en 1911. Pendant la Grande Guerre, elle a équipé des voitures de radiologie, les « petites Curie ».",
+   "statut": "v1 à valider",
+   "id": "sante-16"
+  },
+  {
+   "theme": "sante",
+   "notion": "rituels",
+   "q": "Les Hospices de Beaune ont été fondés en…",
+   "r": [
+    "1443",
+    "1789",
+    "1905",
+    "1960"
+   ],
+   "explication": "Le chancelier Nicolas Rolin les a fondés en 1443 pour accueillir les pauvres et les malades. Leur toit de tuiles vernissées est célèbre.",
+   "statut": "v1 à valider",
+   "id": "sante-17"
+  },
+  {
+   "theme": "sante",
+   "notion": "aider",
+   "q": "L'Hôtel-Dieu de Paris est considéré comme…",
+   "r": [
+    "Le plus ancien hôpital de Paris",
+    "Un hôtel de luxe pour médecins",
+    "Le siège de l'Ordre des infirmiers",
+    "Une école de médecine militaire"
+   ],
+   "explication": "Il est situé sur l'île de la Cité, à côté de Notre-Dame, et accueille des malades depuis le Moyen Âge. Son nom dit sa mission : la maison de Dieu, ouverte à tous.",
+   "statut": "v1 à valider",
+   "id": "sante-18"
+  },
+  {
+   "theme": "sante",
+   "notion": "depend",
+   "q": "Que signifie le sigle ONDAM ?",
+   "r": [
+    "Objectif national des dépenses d'assurance maladie",
+    "Office national des aides médicales",
+    "Ordre national des aides-soignants et médecins",
+    "Organisme national de dépistage des maladies"
+   ],
+   "explication": "Chaque année, le Parlement vote l'ONDAM, le plafond des dépenses de santé remboursées. C'est un des grands curseurs du système.",
+   "statut": "v1 à valider",
+   "id": "sante-19"
+  },
+  {
+   "theme": "sante",
+   "notion": "patience",
+   "q": "Le serment que prêtent les médecins porte le nom de…",
+   "r": [
+    "Hippocrate",
+    "Galien",
+    "Esculape",
+    "Socrate"
+   ],
+   "explication": "Hippocrate, médecin grec de l'Antiquité, est considéré comme le père de la médecine. Le serment rappelle notamment de ne pas nuire.",
+   "statut": "v1 à valider",
+   "id": "sante-20"
+  },
+  {
+   "theme": "culture",
+   "notion": "presence",
+   "q": "Combien d'os compte le squelette d'un adulte ?",
+   "r": [
+    "206",
+    "120",
+    "312",
+    "52"
+   ],
+   "explication": "Un adulte en compte 206 ; un nouveau-né en a davantage, car certains os se soudent en grandissant. Le plus long est le fémur.",
+   "statut": "v1 à valider",
+   "id": "culture-01"
+  },
+  {
+   "theme": "culture",
+   "notion": "presence",
+   "q": "Quel est l'os le plus long du corps humain ?",
+   "r": [
+    "Le fémur",
+    "Le tibia",
+    "L'humérus",
+    "La colonne vertébrale"
+   ],
+   "explication": "Le fémur, l'os de la cuisse, est aussi l'un des plus solides. Il porte une grande partie du poids du corps.",
+   "statut": "v1 à valider",
+   "id": "culture-02"
+  },
+  {
+   "theme": "culture",
+   "notion": "coherence",
+   "q": "Environ combien de fois un cœur humain bat-il en une journée ?",
+   "r": [
+    "Environ 100 000 fois",
+    "Environ 1 000 fois",
+    "Environ 10 millions de fois",
+    "Environ 500 fois"
+   ],
+   "explication": "À 70 battements par minute, cela fait à peu près 100 000 battements par jour. Sans jamais demander de pause.",
+   "statut": "v1 à valider",
+   "id": "culture-03"
+  },
+  {
+   "theme": "culture",
+   "notion": "equipe",
+   "q": "Combien de cœurs a une pieuvre ?",
+   "r": [
+    "Trois",
+    "Un",
+    "Deux",
+    "Huit"
+   ],
+   "explication": "Deux cœurs envoient le sang vers les branchies, un troisième vers le reste du corps. Une vraie équipe pluricardiaque.",
+   "statut": "v1 à valider",
+   "id": "culture-04"
+  },
+  {
+   "theme": "culture",
+   "notion": "rituels",
+   "q": "La girafe a combien de vertèbres dans le cou ?",
+   "r": [
+    "Sept, comme nous",
+    "Vingt-cinq",
+    "Cinquante",
+    "Une seule, très longue"
+   ],
+   "explication": "Presque tous les mammifères ont sept vertèbres cervicales, girafe comprise. Les siennes sont simplement très longues.",
+   "statut": "v1 à valider",
+   "id": "culture-05"
+  },
+  {
+   "theme": "culture",
+   "notion": "bonheur",
+   "q": "D'après une légende, le café aurait été découvert par un berger en…",
+   "r": [
+    "Éthiopie",
+    "Italie",
+    "Brésil",
+    "Norvège"
+   ],
+   "explication": "La légende raconte qu'un berger, Kaldi, aurait vu ses chèvres très agitées après avoir mangé des baies de caféier. L'histoire ne dit pas s'il a fini sa tournée à l'heure.",
+   "statut": "v1 à valider",
+   "id": "culture-06"
+  },
+  {
+   "theme": "culture",
+   "notion": "cap",
+   "q": "Quel est le point culminant du Massif central ?",
+   "r": [
+    "Le puy de Sancy",
+    "Le Plomb du Cantal",
+    "Le mont Ventoux",
+    "Le mont Aigoual"
+   ],
+   "explication": "Le puy de Sancy culmine à 1 886 mètres. Le Plomb du Cantal, à 1 855 mètres, arrive juste derrière.",
+   "statut": "v1 à valider",
+   "id": "culture-07"
+  },
+  {
+   "theme": "culture",
+   "notion": "rituels",
+   "q": "La salers, race de vache du Cantal, se reconnaît à…",
+   "r": [
+    "Sa robe acajou et ses cornes en forme de lyre",
+    "Sa robe noire et blanche",
+    "Son absence de cornes",
+    "Sa toute petite taille"
+   ],
+   "explication": "La salers porte une robe rouge acajou et de grandes cornes en lyre. Elle est réputée rustique… et pas pressée sur la route.",
+   "statut": "v1 à valider",
+   "id": "culture-08"
+  },
+  {
+   "theme": "culture",
+   "notion": "depend",
+   "q": "Quel fromage a reçu la première appellation d'origine, en 1925 ?",
+   "r": [
+    "Le roquefort",
+    "Le camembert",
+    "Le cantal",
+    "Le comté"
+   ],
+   "explication": "Le roquefort est protégé par une loi de 1925, une première pour un fromage. Il est affiné dans les caves de Roquefort-sur-Soulzon.",
+   "statut": "v1 à valider",
+   "id": "culture-09"
+  },
+  {
+   "theme": "culture",
+   "notion": "cap",
+   "q": "Quel est le plus long fleuve de France ?",
+   "r": [
+    "La Loire",
+    "La Seine",
+    "Le Rhône",
+    "La Garonne"
+   ],
+   "explication": "La Loire parcourt environ 1 000 kilomètres, de l'Ardèche à l'Atlantique. Elle naît au pied du mont Gerbier-de-Jonc.",
+   "statut": "v1 à valider",
+   "id": "culture-10"
+  },
+  {
+   "theme": "culture",
+   "notion": "patience",
+   "q": "Combien de temps met la lumière du Soleil pour arriver jusqu'à la Terre ?",
+   "r": [
+    "Environ 8 minutes",
+    "Environ 8 secondes",
+    "Environ 8 heures",
+    "Environ 8 jours"
+   ],
+   "explication": "La lumière parcourt environ 150 millions de kilomètres en un peu plus de 8 minutes. Le soleil que tu vois est donc déjà un souvenir.",
+   "statut": "v1 à valider",
+   "id": "culture-11"
+  },
+  {
+   "theme": "culture",
+   "notion": "changement",
+   "q": "En été, la tour Eiffel…",
+   "r": [
+    "Grandit de quelques centimètres avec la chaleur",
+    "Rétrécit d'un mètre",
+    "Penche vers la Seine",
+    "Change de couleur"
+   ],
+   "explication": "Le métal se dilate à la chaleur : le sommet peut gagner une quinzaine de centimètres. Elle redescend à l'automne.",
+   "statut": "v1 à valider",
+   "id": "culture-12"
+  },
+  {
+   "theme": "culture",
+   "notion": "erreur",
+   "q": "Qui a inventé le pansement adhésif prêt à l'emploi, vers 1920 ?",
+   "r": [
+    "Earle Dickson, pour sa femme qui se coupait souvent en cuisinant",
+    "Florence Nightingale",
+    "Louis Pasteur",
+    "Un capitaine de marine"
+   ],
+   "explication": "Earle Dickson, employé d'un fabricant de produits médicaux, collait de la gaze sur du ruban adhésif pour que sa femme se soigne seule. L'idée a fait le tour du monde.",
+   "statut": "v1 à valider",
+   "id": "culture-13"
+  },
+  {
+   "theme": "culture",
+   "notion": "drivers",
+   "q": "Dans les aventures de Tintin, quel personnage n'arrive pas à se débarrasser d'un sparadrap ?",
+   "r": [
+    "Le capitaine Haddock",
+    "Le professeur Tournesol",
+    "Milou",
+    "Les Dupondt"
+   ],
+   "explication": "Dans « L'Affaire Tournesol », le sparadrap passe de main en main sans jamais vouloir partir. Un classique de l'insolite médical.",
+   "statut": "v1 à valider",
+   "id": "culture-14"
+  },
+  {
+   "theme": "culture",
+   "notion": "erreur",
+   "q": "Qui a créé Gaston Lagaffe ?",
+   "r": [
+    "André Franquin",
+    "Hergé",
+    "Goscinny",
+    "Morris"
+   ],
+   "explication": "André Franquin a dessiné Gaston, champion de la gaffe et de la sieste au bureau. Il rappelle qu'une erreur peut aussi faire rire.",
+   "statut": "v1 à valider",
+   "id": "culture-15"
+  },
+  {
+   "theme": "culture",
+   "notion": "equipe",
+   "q": "Comment les abeilles indiquent-elles aux autres où se trouvent les fleurs ?",
+   "r": [
+    "En dansant",
+    "En chantant",
+    "En laissant des cailloux",
+    "En changeant de couleur"
+   ],
+   "explication": "Karl von Frisch a décodé cette danse, ce qui lui a valu un prix Nobel en 1973. Une transmission claire, sans logiciel.",
+   "statut": "v1 à valider",
+   "id": "culture-16"
+  },
+  {
+   "theme": "culture",
+   "notion": "cap",
+   "q": "En quelle année l'être humain a-t-il marché sur la Lune pour la première fois ?",
+   "r": [
+    "1969",
+    "1957",
+    "1975",
+    "1981"
+   ],
+   "explication": "Neil Armstrong pose le pied sur la Lune le 21 juillet 1969 (heure française). Un petit pas, après un très long trajet.",
+   "statut": "v1 à valider",
+   "id": "culture-17"
+  },
+  {
+   "theme": "culture",
+   "notion": "bonheur",
+   "q": "Qui a peint La Joconde ?",
+   "r": [
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "Claude Monet",
+    "Pablo Picasso"
+   ],
+   "explication": "Léonard de Vinci l'a peinte au début du XVIe siècle. Elle est exposée au musée du Louvre, à Paris.",
+   "statut": "v1 à valider",
+   "id": "culture-18"
+  },
+  {
+   "theme": "culture",
+   "notion": "80",
+   "q": "Le premier Tour de France cycliste a eu lieu en…",
+   "r": [
+    "1903",
+    "1850",
+    "1936",
+    "1960"
+   ],
+   "explication": "Le premier Tour a été couru en 1903, en six étapes très longues. Les coureurs, eux aussi, connaissaient les fins de tournée tardives.",
+   "statut": "v1 à valider",
+   "id": "culture-19"
+  },
+  {
+   "theme": "culture",
+   "notion": "depend",
+   "q": "En France, les thermomètres médicaux au mercure ne sont plus vendus depuis…",
+   "r": [
+    "1999",
+    "1950",
+    "1975",
+    "2023"
+   ],
+   "explication": "Le mercure est toxique : leur vente est interdite depuis 1999. Ils ont été remplacés par les thermomètres électroniques.",
+   "statut": "v1 à valider",
+   "id": "culture-20"
+  }
+ ],
+ "droles": [
+  {
+   "id": "drole-01",
+   "titre": "Le GPS philosophe",
+   "texte": "« Faites demi-tour dès que possible. » Le GPS le dit pour la quatrième fois. Mr CAMPS répond : « Moi aussi, j'aimerais bien, mais la patiente m'attend au bout du chemin. »",
+   "chute": "Le GPS ne connaît pas le chemin du calvaire. Toi, si.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-02",
+   "titre": "La télétransmission zen",
+   "texte": "Le lecteur de carte affiche un sablier. Mr CAMPS pose les mains sur le volant, ferme les yeux, et fait trois respirations. Le sablier tourne toujours. Mais lui, il est calme.",
+   "chute": "Le logiciel tourne. Toi, tu respires.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-03",
+   "titre": "Le tracteur du jeudi",
+   "texte": "Derrière le tracteur, Mr CAMPS fait la liste de ce qu'il a appris aujourd'hui : la vitesse d'un tracteur (25 km/h), le nom de l'agriculteur (Marcel), et la recette du gâteau de la patiente suivante.",
+   "chute": "Un bouchon de campagne, c'est une pause qui ne dit pas son nom.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-04",
+   "titre": "La facture qui revient",
+   "texte": "La facture rejetée revient pour la troisième fois. Mr CAMPS l'accroche au frigo du cabinet : « Elle fait partie de la famille, maintenant. »",
+   "chute": "Ce qui ne dépend pas de toi peut au moins te faire sourire.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-05",
+   "titre": "Le chien de garde",
+   "texte": "Le chien du patient aboie à chaque passage depuis deux ans. Aujourd'hui, il apporte sa balle. Mr CAMPS : « Voilà ce que j'appelle une relation de confiance. »",
+   "chute": "La confiance se construit par petites visites répétées.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-06",
+   "titre": "La sacoche de Mary Poppins",
+   "texte": "Mr CAMPS sort de sa sacoche : des gants, un garrot, un pansement, une compresse, un stylo, un deuxième stylo, un troisième stylo… « Les stylos, c'est comme les clés : on n'en a jamais assez. »",
+   "chute": "Une sacoche bien rangée, c'est une tournée plus légère.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-07",
+   "titre": "Le planning optimiste",
+   "texte": "Sur le planning : « 7 h 15 – 7 h 20 : pansement, café, nouvelles des petits-enfants. » Mr CAMPS rit : « Cinq minutes, c'est le temps du pansement. Le reste, c'est le soin. »",
+   "chute": "Le soin ne tient pas toujours dans la case du planning.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-08",
+   "titre": "Le répondeur de la caisse",
+   "texte": "« Votre appel est important pour nous. » Mr CAMPS met le haut-parleur et fait sa cohérence cardiaque sur la musique d'attente. « Cinq minutes de respiration offertes. Merci la caisse. »",
+   "chute": "Même l'attente peut devenir une pause.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-09",
+   "titre": "La réunion surprise",
+   "texte": "En arrivant à la maison de santé, Mr CAMPS trouve la kiné, le pharmacien et la médecin autour d'un gâteau. « C'est une réunion pluripro ? » « Non, c'est mon anniversaire. Mais on peut parler de Madame R. après. »",
+   "chute": "Une équipe soudée mélange le travail et le gâteau.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-10",
+   "titre": "La clé sous le paillasson",
+   "texte": "La clé n'est pas sous le paillasson. Ni sous le pot de fleurs. Ni sous la pierre. Elle est sur la porte. Mr CAMPS : « Toujours commencer par le plus simple. »",
+   "chute": "La solution la plus simple est souvent la bonne.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-11",
+   "titre": "Le parking introuvable",
+   "texte": "Trois tours de place du village pour trouver une place. Au quatrième, Mr CAMPS se gare devant la boulangerie. La boulangère : « Je vous garde un pain ? »",
+   "chute": "Les détours de la tournée ont parfois du bon.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-12",
+   "titre": "Le pilulier mystère",
+   "texte": "Le pilulier du lundi est vide. Celui du mardi aussi. Celui du mercredi est plein de bonbons. Le patient : « C'est pour les jours où vous passez. »",
+   "chute": "Les patients aussi savent prendre soin de leur infirmier.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-13",
+   "titre": "La batterie du téléphone",
+   "texte": "Plus que 3 % de batterie, et dix patients à voir. Mr CAMPS : « Moi aussi, à 3 %, je fonctionne. Mais je ne recommande pas. »",
+   "chute": "Recharger le téléphone, c'est bien. Te recharger toi, c'est mieux.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-14",
+   "titre": "Le formulaire en trois exemplaires",
+   "texte": "Le formulaire doit être rempli en trois exemplaires. Mr CAMPS en remplit un, le photocopie, et pense très fort : « Un jour, les formulaires se rempliront tout seuls. En attendant, je chante. »",
+   "chute": "On rit des papiers, pas de ceux qui les remplissent.",
+   "statut": "v1 à valider"
+  },
+  {
+   "id": "drole-15",
+   "titre": "Le café de 18 h",
+   "texte": "Dernier patient, dernier café offert. Mr CAMPS regarde la tasse : c'est le septième de la journée. « Celui-là, je vais le savourer en pensant à demain matin. Où je n'en boirai que six. »",
+   "chute": "80 %, c'est suffisant. Même pour le café.",
+   "statut": "v1 à valider"
+  }
+ ],
+ "bravo": [
+  "Bonne réponse ! Et en plus, tu sais pourquoi.",
+  "Exact. Tu peux le ranger dans ta sacoche.",
+  "Bien vu ! L'équipe serait fière.",
+  "C'est ça. Une de plus pour ta tournée.",
+  "Juste ! Comme une transmission claire.",
+  "Parfait… enfin, excellent. On ne vise pas le parfait.",
+  "Bonne réponse. Respire, savoure.",
+  "Oui ! Celle-là, tu la ressortiras au café."
+ ],
+ "rate": [
+  "Pas cette fois. 80 %, c'est suffisant.",
+  "Raté, mais tu viens d'apprendre quelque chose. C'est le principe.",
+  "Presque ! L'erreur, c'est la moitié de l'apprentissage.",
+  "Pas grave. Même la carte Vitale se trompe parfois de lecteur.",
+  "Ce n'est pas ça, et c'est très bien de le découvrir ici.",
+  "Bonne tentative. La prochaine sera la bonne.",
+  "Non… mais tu as osé répondre. C'est déjà de l'assertivité.",
+  "Raté. Mr CAMPS aussi l'avait ratée la première fois."
+ ]
+}

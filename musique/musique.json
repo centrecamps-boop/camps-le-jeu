@@ -1,0 +1,152 @@
+{
+ "aide": "Écrit par `npm run musique` (prompt 58, 22/12/2026) : la sélection Suno « Sélect App » (29 morceaux), en boucle, volume perçu ramené à -16 LUFS. Chaque moment tourne sur tous ses morceaux, tous univers confondus ; un moment sans morceau reste silencieux. Le thème d’accueil (« theme 1 ») se dépose dans musique/audio camps/.",
+ "univers": {
+  "dance": {
+   "menu": {
+    "boucle": true,
+    "A": "musique/dance/menu-A.mp3"
+   },
+   "carte": {
+    "boucle": true,
+    "A": "musique/dance/carte-A.mp3",
+    "B": "musique/dance/carte-B.mp3"
+   },
+   "journee": {
+    "boucle": true,
+    "A": "musique/dance/journee-A.mp3",
+    "B": "musique/dance/journee-B.mp3"
+   },
+   "quiz": {
+    "boucle": true,
+    "A": "musique/dance/quiz-A.mp3",
+    "B": "musique/dance/quiz-B.mp3"
+   },
+   "reunion": {
+    "boucle": true,
+    "A": "musique/dance/reunion-A.mp3",
+    "B": "musique/dance/reunion-B.mp3"
+   },
+   "victoire": {
+    "boucle": true,
+    "A": "musique/dance/victoire-A.mp3",
+    "B": "musique/dance/victoire-B.mp3"
+   },
+   "defaite": {
+    "boucle": true,
+    "A": "musique/dance/defaite-A.mp3",
+    "B": "musique/dance/defaite-B.mp3"
+   },
+   "pause": {
+    "boucle": true,
+    "A": "musique/dance/pause-A.mp3",
+    "B": "musique/dance/pause-B.mp3"
+   }
+  },
+  "rap": {
+   "menu": {
+    "boucle": true,
+    "A": "musique/rap/menu-A.mp3",
+    "B": "musique/rap/menu-B.mp3"
+   },
+   "reunion": {
+    "boucle": true,
+    "A": "musique/rap/reunion-A.mp3"
+   },
+   "defaite": {
+    "boucle": true,
+    "A": "musique/rap/defaite-A.mp3"
+   }
+  },
+  "rock": {
+   "reunion": {
+    "boucle": true,
+    "A": "musique/rock/reunion-A.mp3",
+    "B": "musique/rock/reunion-B.mp3"
+   },
+   "victoire": {
+    "boucle": true,
+    "A": "musique/rock/victoire-A.mp3",
+    "B": "musique/rock/victoire-B.mp3"
+   },
+   "defaite": {
+    "boucle": true,
+    "A": "musique/rock/defaite-A.mp3",
+    "B": "musique/rock/defaite-B.mp3"
+   }
+  },
+  "reggae": {
+   "victoire": {
+    "boucle": true,
+    "A": "musique/reggae/victoire-A.mp3",
+    "B": "musique/reggae/victoire-B.mp3"
+   },
+   "defaite": {
+    "boucle": true,
+    "A": "musique/reggae/defaite-A.mp3",
+    "B": "musique/reggae/defaite-B.mp3"
+   }
+  }
+ },
+ "volumes": {
+  "musique/dance/menu-A.mp3": -16.4,
+  "musique/rap/menu-A.mp3": -16.4,
+  "musique/rap/menu-B.mp3": -16.4,
+  "musique/dance/carte-A.mp3": -16.4,
+  "musique/dance/carte-B.mp3": -16.4,
+  "musique/dance/journee-A.mp3": -16.4,
+  "musique/dance/journee-B.mp3": -16.4,
+  "musique/dance/quiz-A.mp3": -16.4,
+  "musique/dance/quiz-B.mp3": -16.4,
+  "musique/dance/reunion-A.mp3": -16.4,
+  "musique/dance/reunion-B.mp3": -16.4,
+  "musique/rap/reunion-A.mp3": -16.4,
+  "musique/rock/reunion-A.mp3": -16.4,
+  "musique/rock/reunion-B.mp3": -16.4,
+  "musique/reggae/victoire-A.mp3": -16.4,
+  "musique/reggae/victoire-B.mp3": -16.4,
+  "musique/dance/victoire-A.mp3": -16.4,
+  "musique/dance/victoire-B.mp3": -16.4,
+  "musique/rock/victoire-A.mp3": -16.4,
+  "musique/rock/victoire-B.mp3": -16.4,
+  "musique/reggae/defaite-A.mp3": -16.4,
+  "musique/reggae/defaite-B.mp3": -16.4,
+  "musique/dance/defaite-A.mp3": -16.4,
+  "musique/dance/defaite-B.mp3": -16.4,
+  "musique/rap/defaite-A.mp3": -16.4,
+  "musique/rock/defaite-A.mp3": -16.4,
+  "musique/rock/defaite-B.mp3": -16.4,
+  "musique/dance/pause-A.mp3": -16.4,
+  "musique/dance/pause-B.mp3": -16.4
+ },
+ "origines": {
+  "musique/dance/menu-A.mp3": "selection-app/19 Menu dance.mp3",
+  "musique/rap/menu-A.mp3": "selection-app/22 Menu rap-rnb A.mp3",
+  "musique/rap/menu-B.mp3": "selection-app/23 Menu rap-rnb B.mp3",
+  "musique/dance/carte-A.mp3": "selection-app/17 Carte dance A.mp3",
+  "musique/dance/carte-B.mp3": "selection-app/18 Carte dance B.mp3",
+  "musique/dance/journee-A.mp3": "selection-app/15 Journee dance A.mp3",
+  "musique/dance/journee-B.mp3": "selection-app/16 Journee dance B.mp3",
+  "musique/dance/quiz-A.mp3": "selection-app/13 Quiz dance A.mp3",
+  "musique/dance/quiz-B.mp3": "selection-app/14 Quiz dance B.mp3",
+  "musique/dance/reunion-A.mp3": "selection-app/11 Reunion dance A.mp3",
+  "musique/dance/reunion-B.mp3": "selection-app/12 Reunion dance B.mp3",
+  "musique/rap/reunion-A.mp3": "selection-app/21 Reunion rap-rnb.mp3",
+  "musique/rock/reunion-A.mp3": "selection-app/28 Reunion rock A.mp3",
+  "musique/rock/reunion-B.mp3": "selection-app/29 Reunion rock B.mp3",
+  "musique/reggae/victoire-A.mp3": "selection-app/03 Victoire reggae A.mp3",
+  "musique/reggae/victoire-B.mp3": "selection-app/04 Victoire reggae B.mp3",
+  "musique/dance/victoire-A.mp3": "selection-app/09 Victoire dance A.mp3",
+  "musique/dance/victoire-B.mp3": "selection-app/10 Victoire dance B.mp3",
+  "musique/rock/victoire-A.mp3": "selection-app/26 Victoire rock A.mp3",
+  "musique/rock/victoire-B.mp3": "selection-app/27 Victoire rock B.mp3",
+  "musique/reggae/defaite-A.mp3": "selection-app/01 Defaite reggae A.mp3",
+  "musique/reggae/defaite-B.mp3": "selection-app/02 Defaite reggae B.mp3",
+  "musique/dance/defaite-A.mp3": "selection-app/07 Defaite dance A.mp3",
+  "musique/dance/defaite-B.mp3": "selection-app/08 Defaite dance B.mp3",
+  "musique/rap/defaite-A.mp3": "selection-app/20 Defaite rap-rnb.mp3",
+  "musique/rock/defaite-A.mp3": "selection-app/24 Defaite rock A.mp3",
+  "musique/rock/defaite-B.mp3": "selection-app/25 Defaite rock B.mp3",
+  "musique/dance/pause-A.mp3": "selection-app/05 Pose ton sac pause dance A.mp3",
+  "musique/dance/pause-B.mp3": "selection-app/06 Pose ton sac pause dance B.mp3"
+ }
+}

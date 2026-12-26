@@ -1,0 +1,87 @@
+{
+ "aide": "Prompt 60 § J : un style par jeu (choix de Samuel, 25/12/2026). « jeux » : les styles voulus par moment du jeu (accueil, carte = la carte et la Roue CAMPS ; journee ; boss ; arcade = l'invasion ; reflexion = les gestes ; fils = fils et agrafes). Pour ajouter un morceau : déposer le MP3 dans public/musique/styles/<style>/ puis lancer « npm run musique-par-jeu » (il remplit « nouveaux »). Tant qu'un style n'a pas de morceau, le moment joue « en_attendant » (les 29 morceaux du prompt 58, répartis au mieux). Jamais deux fois le même morceau de suite (rotation mémorisée).",
+ "jeux": {
+  "accueil": [
+   "reggae"
+  ],
+  "carte": [
+   "reggae"
+  ],
+  "journee": [
+   "zouk",
+   "coupe-decale"
+  ],
+  "boss": [
+   "punk"
+  ],
+  "arcade": [
+   "rock"
+  ],
+  "reflexion": [
+   "dance"
+  ],
+  "fils": [
+   "salsa"
+  ]
+ },
+ "styles_a_venir": [
+  "flamenco",
+  "rumba-gitane",
+  "fado"
+ ],
+ "nouveaux": {
+  "reggae": [],
+  "zouk": [],
+  "coupe-decale": [],
+  "punk": [],
+  "rock": [],
+  "dance": [],
+  "salsa": [],
+  "flamenco": [],
+  "rumba-gitane": [],
+  "fado": []
+ },
+ "en_attendant": {
+  "accueil": [
+   "musique/reggae/victoire-A.mp3",
+   "musique/rap/menu-A.mp3",
+   "musique/reggae/victoire-B.mp3",
+   "musique/dance/menu-A.mp3",
+   "musique/rap/menu-B.mp3"
+  ],
+  "carte": [
+   "musique/reggae/victoire-B.mp3",
+   "musique/dance/carte-A.mp3",
+   "musique/reggae/victoire-A.mp3",
+   "musique/dance/carte-B.mp3"
+  ],
+  "journee": [
+   "musique/dance/journee-A.mp3",
+   "musique/dance/journee-B.mp3",
+   "musique/dance/quiz-A.mp3"
+  ],
+  "boss": [
+   "musique/rock/reunion-A.mp3",
+   "musique/rap/reunion-A.mp3",
+   "musique/rock/reunion-B.mp3"
+  ],
+  "arcade": [
+   "musique/rock/reunion-B.mp3",
+   "musique/rock/victoire-A.mp3",
+   "musique/rock/reunion-A.mp3",
+   "musique/rock/victoire-B.mp3"
+  ],
+  "reflexion": [
+   "musique/dance/reunion-A.mp3",
+   "musique/dance/quiz-B.mp3",
+   "musique/dance/reunion-B.mp3",
+   "musique/dance/carte-A.mp3"
+  ],
+  "fils": [
+   "musique/dance/pause-A.mp3",
+   "musique/dance/carte-B.mp3",
+   "musique/dance/pause-B.mp3",
+   "musique/dance/quiz-A.mp3"
+  ]
+ }
+}
