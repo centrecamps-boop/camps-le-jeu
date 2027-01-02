@@ -1,0 +1,118 @@
+{
+ "id": "infirmier-liberal",
+ "nom": "Infirmier libéral",
+ "nomF": "Infirmière libérale",
+ "journee": "tournée",
+ "horloge": "Fin de tournée dans",
+ "jouable": true,
+ "pouvoir": {
+  "id": "alerte",
+  "nom": "L'alerte précoce",
+  "texte": "Il voit le patient tous les jours et sent venir les ennuis : les obstacles ne grandissent plus pendant 5 coups."
+ },
+ "pieces": [
+  {
+   "id": "aiguilles",
+   "nom": "la boîte à aiguilles jaune",
+   "court": "Boîtes à aiguilles",
+   "image": "idel-piece-boite-aiguilles",
+   "couleur": "#f2c230"
+  },
+  {
+   "id": "couche",
+   "nom": "la couche souillée",
+   "court": "Couches",
+   "image": "idel-piece-couche",
+   "couleur": "#8fb7d9"
+  },
+  {
+   "id": "thermometre",
+   "nom": "le thermomètre rectal",
+   "court": "Thermomètres",
+   "image": "idel-piece-thermometre",
+   "couleur": "#e0533f"
+  },
+  {
+   "id": "seringue",
+   "nom": "la seringue et l'aiguille",
+   "court": "Seringues",
+   "image": "idel-piece-seringue",
+   "couleur": "#5bc0a6"
+  },
+  {
+   "id": "garrot",
+   "nom": "le garrot",
+   "court": "Garrots",
+   "image": "idel-piece-garrot",
+   "couleur": "#9b6ad1"
+  },
+  {
+   "id": "gants",
+   "nom": "la boîte de gants",
+   "court": "Boîtes de gants",
+   "image": "idel-piece-gants",
+   "couleur": "#f08cb0"
+  }
+ ],
+ "obstacles": [
+  {
+   "id": "facture",
+   "meca": "bloc",
+   "car": "F",
+   "pv": 3,
+   "nom": "la facture rejetée",
+   "court": "Factures rejetées",
+   "image": "idel-obstacle-facture-rejetee"
+  },
+  {
+   "id": "teletransmission",
+   "meca": "bloc",
+   "car": "T",
+   "pv": 6,
+   "l": 2,
+   "h": 2,
+   "nom": "la télétransmission qui plante",
+   "court": "Télétransmission",
+   "image": "idel-obstacle-teletransmission"
+  },
+  {
+   "id": "veine",
+   "meca": "veine",
+   "car": "V",
+   "nom": "la veine qui roule",
+   "court": "Veines qui roulent",
+   "image": "idel-obstacle-veine"
+  },
+  {
+   "id": "tracteur",
+   "meca": "tracteur",
+   "tous": 6,
+   "duree": 3,
+   "nom": "le tracteur devant toi",
+   "court": "Tracteur",
+   "image": "idel-obstacle-tracteur"
+  },
+  {
+   "id": "indu",
+   "meca": "voleur",
+   "car": "U",
+   "pv": 8,
+   "l": 2,
+   "h": 2,
+   "tous": 3,
+   "vol": 2,
+   "nom": "l'indu de la Sécu",
+   "court": "L'indu de la Sécu",
+   "image": "idel-boss-indu"
+  }
+ ],
+ "objet": {
+  "nom": "le tube de sang",
+  "court": "Tubes au labo",
+  "image": "idel-objectif-tube",
+  "destination": "le labo"
+ },
+ "collegue": "collegue-infirmier-liberal",
+ "decorCarte": "idel-decor-carte",
+ "decorPlateau": "idel-decor-plateau"
+}

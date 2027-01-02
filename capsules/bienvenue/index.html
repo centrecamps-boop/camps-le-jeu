@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bienvenue dans CAMPS</title>
+<link rel="stylesheet" href="../polices/poppins.css">
+<link rel="stylesheet" href="../polices-capsules/polices.css">
+<style>
+:root{--nuit:#14203a;--creme:#f6efe1;--ocre:#c98a2b;--or:#efc46a;--gris:#5d6068}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--nuit);color:var(--nuit);font-family:Poppins,"Nunito Sans",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+#app{position:relative;height:100vh;height:100dvh;max-width:560px;margin:auto;background:var(--creme);overflow:hidden;display:flex;flex-direction:column}
+header{position:absolute;z-index:3;left:0;right:0;top:0;display:flex;justify-content:flex-end;gap:8px;padding:calc(10px + env(safe-area-inset-top)) 12px 0}
+header button{height:44px;min-width:44px;padding:0 16px;border:0;border-radius:22px;background:rgba(20,32,58,.72);color:#fff;font:600 15px Poppins,sans-serif}
+header svg{width:22px;height:22px;display:block;margin:auto;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#son{padding:0}
+.im{flex:1 1 0;min-height:0;position:relative;overflow:hidden}
+.im img{width:100%;height:100%;object-fit:cover;object-position:50% var(--y,40%);display:block;animation:vient 1.1s ease-out both}
+.im::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(rgba(246,239,225,0),var(--creme))}
+@keyframes vient{from{opacity:0;transform:scale(1.05)}}
+.bas{padding:4px 22px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:14px}
+.fil{display:flex;list-style:none;padding:0;position:relative}
+.fil li{flex:1;text-align:center;font-size:14px;font-weight:600;color:var(--gris);position:relative;padding-top:24px;line-height:1.2}
+.fil li::before{content:"";position:absolute;left:50%;top:3px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--creme);border:2px solid #c9bd9f;z-index:1;transition:.4s}
+.fil li+li::after{content:"";position:absolute;right:50%;top:9px;width:100%;height:3px;background:#dccfb0}
+.fil li.fait::before{background:var(--ocre);border-color:var(--ocre)}.fil li.fait+li::after{background:var(--ocre)}
+.fil li.ici{color:var(--nuit)}.fil li.ici::before{background:var(--nuit);border-color:var(--nuit);box-shadow:0 0 0 5px rgba(201,138,43,.35)}
+h1{font-family:Literata,Georgia,serif;font-weight:600;font-size:clamp(28px,8vw,36px);line-height:1.14;letter-spacing:-.01em;text-wrap:balance}
+.l{font-size:clamp(17px,4.7vw,20px);line-height:1.4;padding-left:14px;border-left:3px solid var(--ocre)}
+.l b{font-weight:700}.ls{display:grid;gap:12px}
+[data-t]{opacity:0;transform:translateY(8px);transition:opacity .6s,transform .6s}[data-t].la{opacity:1;transform:none}
+.go{height:58px;border:0;border-radius:14px;background:var(--nuit);color:#fff;font:600 18px Poppins,sans-serif;position:relative;overflow:hidden;isolation:isolate}
+.go:disabled{background:#dccfb0;color:#5f5842}.go:disabled::before{content:"";position:absolute;inset:0;z-index:-1;background:#c8b27c;transform-origin:left;animation:remplit var(--d) linear both}
+@keyframes remplit{from{transform:scaleX(0)}}
+button:focus-visible{outline:3px solid var(--ocre);outline-offset:3px}
+.boucle{display:grid;grid-template-columns:1fr 20px 1fr 20px 1fr;align-items:stretch;gap:4px}
+.boucle span{background:#fffaf0;border:1.5px solid #dccfb0;border-radius:14px;padding:12px 4px;text-align:center;font-weight:600;font-size:16px;line-height:1.25;display:grid;place-items:center}
+.boucle i{align-self:center;height:3px;background:var(--ocre);position:relative}.boucle i::after{content:"";position:absolute;right:0;top:-4px;border:5.500px solid transparent;border-left-color:var(--ocre);border-right:0}
+@media(max-height:620px){.bas{gap:10px;padding-bottom:12px}h1{font-size:26px}.l{font-size:16.500px;line-height:1.32}.go{height:52px}.ls{gap:8px}.boucle span{padding:8px 2px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;transition:none!important}}
+</style>
+<style>@media(max-width:350px){.fil{margin:0 -20px}.fil li{font-size:13.5px;letter-spacing:-.03em}}</style>
+<script src="../pont-voix.js"></script>
+</head>
+<body>
+<div id="app"><header><button id="son" aria-label="Couper la voix"></button><button id="passer">Passer</button></header><main id="scene" style="display:contents"></main></div>
+<script>
+/* La présentation de CAMPS : 7 écrans qui s'enchaînent, racontés par Mr CAMPS.
+   Un écran = une image, un titre, deux phrases au plus. Les textes et l'ordre se règlent ici. */
+const ETAPES=['Jeux','Roue','Campus','Magasin','Réseau'];
+const E=[
+{id:'accueil',img:'bv-accueil',y:45,alt:'Mr CAMPS accueille des soignants à l’entrée d’un village',h:'Bienvenue dans CAMPS',l:[[1,'Jouer, découvrir, <b>se former</b>, à votre rythme.']]},
+{id:'jeux',n:0,img:'bv-jeux',y:12,alt:'Une soignante joue sur une tablette, Mr CAMPS l’observe',h:'Tout commence par un jeu',l:[[1,'Des situations de votre métier, en quelques minutes.'],[2,'Vos points font tourner <b>la Roue</b>.']]},
+{id:'roue',n:1,img:'bv-roue',y:40,alt:'Une soignante lance une grande roue, Mr CAMPS à ses côtés',h:'Une citation à trouver',l:[[1,'Elle ouvre <b>une capsule de formation</b>.'],[2,'Et vous gagnez des écus.']]},
+{id:'campus',n:2,img:'bv-campus',y:45,alt:'Des soignants se forment dans une grande bibliothèque lumineuse',h:'Le Campus',l:[[1,'<b>Toutes vos capsules</b>, quelques minutes chacune.'],[2,'Elles restent ouvertes.']]},
+{id:'magasin',n:3,img:'bv-magasin',y:40,alt:'Mr CAMPS tend une gourde à un soignant dans une boutique',h:'Vos écus, vos réductions',l:[[1,'<b>100 écus = 1 € de moins</b> au magasin.'],[2,'Ouverture bientôt.']]},
+{id:'communaute',n:4,img:'bv-communaute',y:45,alt:'Des soignants de tous métiers discutent autour d’une table, une chaise est libre',h:'Vous n’êtes pas seul',l:[[1,'Tous les métiers du soin, pour <b>avancer ensemble</b>.']]},
+{id:'fin',n:5,img:'bv-roue',y:40,alt:'La Roue vous attend',h:'Tout est lié',boucle:1,l:[[1,'Votre premier tour de Roue est <b>offert</b>.']]}
+];
+/* Les voix : la liste est remplie par outils/copier-capsules.mjs ; VO = le début de chaque phrase et la durée, en secondes. */
+const VOIX=["accueil","jeux","roue","campus","magasin","communaute","fin"];
+const VO={"accueil": {"t": [0.08, 4.57, 8.91], "d": 12.18}, "jeux": {"t": [0.08, 2.06, 8.86], "d": 13.46}, "roue": {"t": [0.08, 5.25, 8.92], "d": 13.07}, "campus": {"t": [0.08, 5.34, 10.34], "d": 13.28}, "magasin": {"t": [0.08, 3.39, 9.03], "d": 12.82}, "communaute": {"t": [0.08, 4.38], "d": 7.7}, "fin": {"t": [0.08, 4.36], "d": 7.88}};
+const JEU=new URLSearchParams(location.search).has('jeu'),$=q=>document.querySelector(q),lecteur=new Audio();
+let i=0,muet=false,quand=[],parti=false;
+const HP='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z" fill="#fff"/>',icone=()=>{$('#son').innerHTML=HP+(muet?'<path d="M16 9.500l5 5M21 9.500l-5 5"/></svg>':'<path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg>');$('#son').setAttribute('aria-label',muet?'Remettre la voix':'Couper la voix')};
+const taire=()=>{quand.forEach(clearTimeout);quand=[];lecteur.onplaying=lecteur.onerror=null;lecteur.pause()};
+function raconte(e){
+ taire();const v=VO[e.id]||{t:[0,.8,1.600],d:3},b=$('.go');let deja=false;
+ b.disabled=true;b.style.setProperty('--d',v.d+'s');
+ const minutes=()=>{if(deja)return;deja=true;v.t.forEach((t,k)=>quand.push(setTimeout(()=>document.querySelectorAll(`[data-t="${k}"]`).forEach(x=>x.classList.add('la')),t*1000)));quand.push(setTimeout(()=>{document.querySelectorAll('[data-t]').forEach(x=>x.classList.add('la'));b.disabled=false},v.d*1000+100))};
+ if(!VOIX.includes(e.id))return minutes();
+ lecteur.src='audio/'+e.id+'.mp3';lecteur.muted=muet;lecteur.onplaying=minutes;lecteur.onerror=minutes;
+ const p=lecteur.play();if(p)p.catch(x=>x&&x.name!=='AbortError'&&minutes());quand.push(setTimeout(minutes,muet?800:8000));
+}
+function dessine(){
+ const e=E[i];
+ $('#scene').innerHTML=`<div class="im"><img src="images/${e.img}.jpg" alt="${e.alt}" style="--y:${e.y}%"></div><section class="bas" aria-live="polite">${e.n===undefined?'':`<ol class="fil">${ETAPES.map((x,k)=>`<li class="${k<e.n?'fait':k===e.n?'ici':''}">${x}</li>`).join('')}</ol>`}<h1>${e.h}</h1>${e.boucle?'<div class="boucle" role="img" aria-label="Jouer, trouver la citation, se former"><span>Jouer</span><i></i><span>Trouver</span><i></i><span>Se former</span></div>':''}<div class="ls">${e.l.map(([t,x])=>`<p class="l" data-t="${t}">${x}</p>`).join('')}</div><button class="go">${i===0?'Commencer':i===E.length-1?'Lancer la Roue':'Continuer'}</button></section>`;
+ $('#passer').style.display=i===E.length-1?'none':'';
+ const b=$('.go');
+ if(i===0&&!parti){document.querySelectorAll('[data-t]').forEach(x=>x.classList.add('la'));b.onclick=()=>{parti=true;b.textContent='Continuer';b.onclick=suite;raconte(e)};return}
+ b.onclick=i===E.length-1?()=>sortir(true):suite;raconte(e);
+}
+function suite(){taire();i++;dessine()}
+function sortir(fini){taire();const m={camps:'accueil-fini',fini,tourOffert:fini?1:0,vers:fini?'roue':'jeu',prenom:''};
+ if(JEU)return(window.parent!==window?window.parent:window).postMessage(m,location.origin==='null'?'*':location.origin);
+ if(!fini){i=E.length-1;return dessine()}
+ const b=$('.go');b.textContent='Revoir';b.onclick=()=>{i=0;parti=false;dessine()}}
+$('#passer').onclick=()=>sortir(false);
+$('#son').onclick=()=>{muet=!muet;lecteur.muted=muet;icone()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)lecteur.pause()});
+E.forEach(e=>{new Image().src='images/'+e.img+'.jpg'});
+icone();dessine();
+</script>
+</body>
+</html>

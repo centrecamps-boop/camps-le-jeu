@@ -1,0 +1,123 @@
+{
+  "images": {
+    "b86-boss-baron-grippe": [
+      562,
+      900
+    ],
+    "b86-boss-bug": [
+      570,
+      900
+    ],
+    "b86-boss-charge-mentale": [
+      592,
+      900
+    ],
+    "b86-boss-courrier": [
+      599,
+      900
+    ],
+    "b86-boss-photocopieuse": [
+      588,
+      900
+    ],
+    "b86-boss-reine-verglas": [
+      596,
+      900
+    ],
+    "pds-telephone-labo": [
+      619,
+      700
+    ],
+    "pds-tube-bleu": [
+      181,
+      700
+    ],
+    "pds-tube-gris": [
+      182,
+      700
+    ],
+    "pds-tube-rouge": [
+      180,
+      700
+    ],
+    "pds-tube-vert": [
+      180,
+      700
+    ],
+    "pds-tube-violet": [
+      181,
+      700
+    ],
+    "pds-tubes-5": [
+      700,
+      459
+    ],
+    "samu-appel-cuisine": [
+      1024,
+      1536
+    ],
+    "samu-appel-fievre": [
+      1024,
+      1536
+    ],
+    "samu-appel-grange": [
+      1024,
+      1536
+    ],
+    "samu-appel-naissance": [
+      1024,
+      1536
+    ],
+    "samu-appel-poitrine": [
+      1024,
+      1536
+    ],
+    "samu-appel-puy-mary": [
+      1024,
+      1536
+    ],
+    "samu-appel-skieur": [
+      1024,
+      1536
+    ],
+    "samu-appel-telephone": [
+      1024,
+      1536
+    ],
+    "samu-fin-cuisine": [
+      1024,
+      1536
+    ],
+    "samu-fin-fievre": [
+      1024,
+      1536
+    ],
+    "samu-fin-grange": [
+      1024,
+      1536
+    ],
+    "samu-fin-naissance": [
+      1024,
+      1536
+    ],
+    "samu-fin-poitrine": [
+      1024,
+      1536
+    ],
+    "samu-fin-puy-mary": [
+      1024,
+      1536
+    ],
+    "samu-fin-skieur": [
+      1024,
+      1536
+    ],
+    "samu-fin-telephone": [
+      1024,
+      1536
+    ]
+  },
+  "sons": {
+    "samu-sonnerie": 2.0
+  }
+}

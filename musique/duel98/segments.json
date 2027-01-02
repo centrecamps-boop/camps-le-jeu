@@ -1,0 +1,32 @@
+{
+ "duel-face": {
+  "debut_dans_le_morceau_s": 0.0,
+  "fin_s": 7.988,
+  "duree_s": 7.988,
+  "boucle": false
+ },
+ "duel-phase1": {
+  "debut_dans_le_morceau_s": 20.225,
+  "fin_s": 43.886,
+  "duree_s": 23.661,
+  "boucle": true
+ },
+ "duel-phase2": {
+  "debut_dans_le_morceau_s": 49.807,
+  "fin_s": 66.711,
+  "duree_s": 16.904,
+  "boucle": true
+ },
+ "duel-phase3": {
+  "debut_dans_le_morceau_s": 82.756,
+  "fin_s": 106.417,
+  "duree_s": 23.661,
+  "boucle": true
+ },
+ "duel-coup-final": {
+  "debut_dans_le_morceau_s": 126.804,
+  "fin_s": 136.38,
+  "duree_s": 9.576,
+  "boucle": false
+ }
+}

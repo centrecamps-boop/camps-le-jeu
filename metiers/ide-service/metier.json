@@ -1,0 +1,29 @@
+{
+ "id": "ide-service",
+ "nom": "Infirmier de service",
+ "nomF": "Infirmière de service",
+ "journee": "journée à l'hôpital",
+ "horloge": "Fin de poste dans",
+ "jouable": false,
+ "piecesPrevues": [
+  "les ciseaux de poche",
+  "la montre à épingle",
+  "le rouleau de sparadrap",
+  "la seringue",
+  "le thermomètre rectal",
+  "le tensiomètre"
+ ],
+ "obstaclesPrevus": [
+  "la sonnette de la chambre 12",
+  "le pousse-seringue qui bipe",
+  "la visite à 11 h 50",
+  "les entrées du vendredi 18 h (boss)"
+ ],
+ "objetNom": "les tubes jusqu'au labo",
+ "pouvoir": {
+  "id": "surveillance",
+  "nom": "La surveillance",
+  "texte": "Les obstacles sont gelés pendant 3 coups : rien ne bouge, rien ne vole de temps."
+ },
+ "collegue": "collegue-ide-service"
+}

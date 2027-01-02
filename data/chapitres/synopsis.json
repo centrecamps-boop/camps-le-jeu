@@ -1,0 +1,289 @@
+{
+  "chapitres": [
+    {
+      "id": 6,
+      "titre": "Toujours au même endroit",
+      "type": "patient",
+      "statut": "v1 à valider",
+      "niveaux": 7,
+      "lieux": ["domicile", "officine", "cabinet", "voiture"],
+      "synopsis": "Josiane se pique seule depuis deux mois, son carnet à fleurs est tenu au jour près, et pourtant ses glycémies font le yoyo : 0,62 g/L un midi, 2,80 g/L le lendemain. Le médecin pense qu'elle « craque » sur les gâteaux de la boulangerie du supermarché, et toi aussi, un peu. La diététicienne épluche le carnet avec elle : rien à redire, Josiane mange mieux que toute l'équipe. À la pharmacie, Hélène remarque qu'elle n'est pas venue chercher d'aiguilles depuis trois mois. En palpant son ventre, tu sens deux boules molles à gauche du nombril : elle pique toujours au même endroit, avec la même aiguille, parce qu'elle fait son injection du midi en vitesse dans les toilettes du magasin, le tablier relevé d'une main, et qu'elle ne veut pas qu'on voie la boîte jaune dans son casier. Hélène lui trouve un mini-collecteur qui tient dans une trousse, tu dessines la carte des zones à alterner dans le carnet à fleurs, le médecin baisse un peu les doses le temps que la peau saine prenne le relais, et sa cheffe de rayon lui prête le bureau du fond à 12 h 15. Trois semaines plus tard, les chiffres se calment.",
+      "equipe": "Le médecin juge vite (« elle triche, c'est humain »), et tu acquiesces sans y penser. La diététicienne doute la première : un carnet aussi propre, ça ne ment pas. Hélène comprend avec une simple boîte d'aiguilles qui ne sort plus, et c'est toi qui poses enfin la main là où il fallait.",
+      "enigmes": {
+        "cas": "Pourquoi les glycémies de Josiane s'affolent-elles alors qu'elle suit tout à la lettre ?",
+        "soignant": "Pourquoi a-t-on pensé « elle triche » avant de penser « elle se cache » ?"
+      },
+      "messages": [
+        "Elle ne trichait pas. Elle se cachait.",
+        "Le carnet était juste ; c'est nous qui le lisions de travers."
+      ],
+      "notion": "juge"
+    },
+    {
+      "id": 7,
+      "titre": "21 h 12, télétransmission en cours",
+      "type": "service",
+      "statut": "v1 à valider",
+      "niveaux": 7,
+      "lieux": ["voiture", "cabinet", "domicile", "téléphone"],
+      "synopsis": "Depuis trois semaines, un tiers de tes factures reviennent rejetées, et tu finis chaque soir à 21 h devant l'ordinateur du cabinet, la barre de progression bloquée à 97 %. Un soir, ton téléphone sonne : c'est Mme Lescure, qui voulait juste dire merci pour sa jambe. Tu laisses sonner. Tu accuses le logiciel, tu passes quarante minutes avec une hotline qui te fait redémarrer trois fois. Rien. C'est Nathalie, la nouvelle secrétaire médicale de la maison de santé, qui regarde un rejet par-dessus ton épaule : le scanner neuf du cabinet coupe le bas des ordonnances, et avec lui la signature du médecin. Un réglage, deux clics. La coordinatrice propose alors autre chose : un créneau fixe le mardi à 14 h pour l'administratif, à deux, et l'ordinateur qui s'éteint à 19 h 30. Le mardi suivant, tu rappelles Mme Lescure.",
+      "equipe": "Tu portes tout seul et tu ne le dis à personne, parce que « tout le monde a ses factures ». Nathalie, arrivée depuis un mois, n'ose pas proposer son aide à quelqu'un d'aussi pressé. La coordinatrice comprend en voyant la lumière du cabinet allumée à 21 h trois soirs de suite, et c'est elle qui ouvre la porte.",
+      "enigmes": {
+        "cas": "Pourquoi un tiers des factures reviennent-elles rejetées ?",
+        "soignant": "Pourquoi as-tu laissé sonner le seul appel qui t'aurait fait du bien ?"
+      },
+      "messages": [
+        "La machine a eu tes soirées pendant trois semaines. Un scanner mal réglé, et personne à qui le dire.",
+        "Le merci de Mme Lescure attendait sur le répondeur."
+      ],
+      "notion": "sas"
+    },
+    {
+      "id": 8,
+      "titre": "Inès ne pose pas de questions",
+      "type": "relation",
+      "statut": "v1 à valider",
+      "niveaux": 8,
+      "lieux": ["voiture", "domicile", "salle de pause", "téléphone"],
+      "synopsis": "Inès, étudiante infirmière de deuxième année, fait sa tournée avec toi depuis dix jours. Elle est à l'heure, elle range bien la mallette, et elle ne pose jamais une seule question. Tu la crois peu motivée, et tu le dis à la formatrice de l'institut au téléphone, qui note « manque d'implication » au bilan de mi-stage. Chez Bernard, pourtant, elle a passé dix minutes à lui demander, à lui, comment il voit que ses jambes gonflent ; il te le raconte, ravi. Dans la voiture, tu trouves sous son siège un carnet couvert de questions écrites au crayon, chacune avec la réponse cherchée le soir. Inès finit par lâcher que, lors de son premier stage, une infirmière lui a dit devant un patient : « Tu n'as pas lu ton cours ? ». Depuis, elle cherche seule. Tu lui racontes ta première erreur de stage, la vraie ; le médecin l'invite à la réunion du jeudi pour présenter le cas de Bernard, et elle y pose ses trois premières questions à voix haute.",
+      "equipe": "Tu juges, la formatrice note, et personne ne voit rien de travers. C'est Bernard, le patient, qui voit le premier qu'Inès est curieuse. Le médecin comprend vite qu'une salle où l'on a le droit de ne pas savoir vaut mieux qu'un bilan de mi-stage, et la formatrice rature elle-même sa remarque.",
+      "enigmes": {
+        "cas": "Pourquoi Inès ne pose-t-elle jamais de questions ?",
+        "soignant": "Quand as-tu dit pour la dernière fois « je ne sais pas » devant un collègue ?"
+      },
+      "messages": [
+        "Le silence d'Inès venait d'une phrase dite deux ans plus tôt, par quelqu'un d'autre.",
+        "Raconter sa propre erreur, ça ouvre parfois plus qu'un cours entier."
+      ],
+      "notion": "erreur"
+    },
+    {
+      "id": 9,
+      "titre": "Le quinzième message",
+      "type": "interpro",
+      "statut": "v1 à valider",
+      "niveaux": 8,
+      "lieux": ["domicile", "officine", "téléphone", "voiture"],
+      "synopsis": "Bernard prend un kilo par jour depuis lundi. Ses chevilles marquent le doigt, il s'essouffle en montant au pré, et il jure qu'il suit tout. Le médecin et toi partez à la chasse au sel : le saucisson du dimanche, le bouillon cube, la soupe en brique. Bernard se vexe, la piste ne mène nulle part. Sur ton répondeur, quinze messages, dont trois de Mathieu, le pharmacien, « celui qui appelle pour un rien », que tu gardes pour plus tard. En rangeant la veste de travail de Bernard, tu trouves une boîte vide d'ibuprofène : son genou le fait souffrir, et il en prend depuis dix jours pour aller voir ses vaches. « C'est en vente libre, ce n'est pas un médicament », dit-il. Le troisième message de Mathieu disait exactement ça : il le lui avait déconseillé au comptoir, parce que ces anti-inflammatoires font retenir l'eau et le sel quand le cœur fatigue. Le médecin adapte le traitement, la kiné prend le genou en main avec de la glace et des exercices, Mathieu range l'ibuprofène derrière le comptoir quand Bernard passe, et Bernard remonte au pré.",
+      "equipe": "Le médecin et toi soupçonnez Bernard de tricher, Bernard se vexe. Mathieu avait compris depuis dix jours, mais il est rangé dans la case « appelle trop », et il commençait à douter de lui-même. La kiné agit sur ce qui avait tout déclenché : la douleur du genou.",
+      "enigmes": {
+        "cas": "Pourquoi Bernard reprend-il du poids alors qu'il ne mange plus de sel ?",
+        "soignant": "Pourquoi le bon message est-il resté trois jours sur le répondeur ?"
+      },
+      "messages": [
+        "La réponse était dans le téléphone depuis mardi.",
+        "Celui qui dérange tient parfois la pièce qui manque."
+      ],
+      "notion": "equipe"
+    },
+    {
+      "id": 10,
+      "titre": "Les devoirs de Maëlle",
+      "type": "relation",
+      "statut": "v1 à valider",
+      "niveaux": 8,
+      "lieux": ["domicile", "téléphone", "cabinet", "voiture"],
+      "synopsis": "Lucie cicatrise bien. Chaque soir, tu fais l'injection pour les veines, tu regardes le pansement, tout est en ordre. Mais l'infirmière du collège appelle : Maëlle, onze ans, s'endort en classe. Tout le monde pense aux écrans, au téléphone sous la couette. Lucie confisque le téléphone, ça ne change rien. Un soir, en refermant ta mallette, tu vois Maëlle porter le panier de linge mouillé dans l'escalier, Noé, quatre ans, sur la hanche. Elle se lève à 6 h pour les biberons et le petit-déjeuner, fait les courses après l'école, et elle cache tout à sa mère, qui n'a pas le droit de porter lourd. Sur le palier, elle te tire la manche : « Maman, elle va mourir de son ventre ? ». L'assistante sociale obtient une aide à domicile pour quelques semaines, l'infirmière du collège voit Maëlle chaque lundi, le kiné entraîne Lucie à remonter l'escalier, et toi, tu montres la cicatrice à Maëlle avec des mots de son âge.",
+      "equipe": "L'infirmière scolaire s'inquiète la première et pense, comme tout le monde, aux écrans. Lucie ne voit rien, parce que Maëlle a tout fait pour qu'elle ne voie rien. L'assistante sociale agit vite, et c'est en levant les yeux du pansement que tu comprends.",
+      "enigmes": {
+        "cas": "Pourquoi Maëlle s'endort-elle en classe ?",
+        "soignant": "Qui regardait les enfants, pendant qu'on regardait la cicatrice ?"
+      },
+      "messages": [
+        "La plaie était belle. La maison, elle, tenait sur les épaules d'une enfant de onze ans.",
+        "Une question d'enfant sur un palier peut peser plus lourd qu'un bilan."
+      ],
+      "notion": "aider"
+    },
+    {
+      "id": 11,
+      "titre": "Neige sur la tournée",
+      "type": "service",
+      "statut": "v1 à valider",
+      "niveaux": 9,
+      "lieux": ["voiture", "téléphone", "domicile", "cabinet"],
+      "synopsis": "Six heures du matin, trente centimètres de neige, la route du plateau fermée, et vingt-trois patients sur ta liste. Tu veux tous les voir, comme d'habitude, seul. La coordinatrice t'oblige à trier au cabinet : d'abord ceux qui ne peuvent pas attendre, l'insuline, les anticoagulants, Henri et ses horaires de traitement ; les pansements simples peuvent glisser au lendemain. À 11 h, Firmin Lacombe, 83 ans, seul au fond du hameau, ne répond plus au téléphone. Tu imagines la chute, tu montes à pied dans la neige jusqu'aux genoux, le médecin prévient les secours. Le voisin agriculteur ouvre le chemin avec son tracteur, Sandrine, l'aide à domicile qui habite le hameau, arrive la première : la ligne est tombée sous le poids de la neige, Firmin va très bien et fait chauffer une soupe pour tout le monde. Le médecin a pris deux visites avec son 4x4, la pharmacienne a livré l'insuline de Mme Vidal. À 15 h, Mr CAMPS te fait manger quelque chose, assis.",
+      "equipe": "Toi, tu veux tout porter, la neige comprise. La coordinatrice décide et tient le téléphone toute la journée, le médecin prend sa part sans qu'on le lui demande. Sandrine et le voisin agriculteur, qu'on n'avait jamais comptés dans l'équipe, sont ceux qui arrivent les premiers.",
+      "enigmes": {
+        "cas": "Pourquoi Firmin ne répond-il plus ?",
+        "soignant": "La neige ne dépendait pas de toi. Qu'est-ce qui dépendait de toi, ce jour-là ?"
+      },
+      "messages": [
+        "Ce jour-là, on n'a pas vu tout le monde, et personne n'a manqué de rien.",
+        "L'équipe, ce jour-là, comptait un tracteur et une voisine."
+      ],
+      "notion": "depend"
+    },
+    {
+      "id": 12,
+      "titre": "Le fax du vendredi",
+      "type": "interpro",
+      "statut": "v1 à valider",
+      "niveaux": 9,
+      "lieux": ["téléphone", "hôpital", "domicile", "officine"],
+      "synopsis": "Raymond Aymard rentre de l'hôpital un vendredi à 18 h avec un nouvel anticoagulant, de ceux qui se surveillent par une prise de sang, l'INR. Personne ne sait quand faire le premier contrôle. À 19 h, tu appelles le service : l'infirmière, Aurélie, répond sèchement « c'est dans la lettre ». Tu raccroches en pestant contre « l'hôpital qui lâche les gens le vendredi ». Le pharmacien vérifie la boîte et la dose avec Raymond, et le médecin traitant fixe le contrôle au lundi matin. Mais la lettre existe bien : elle a été faxée, à 16 h, à l'ancien numéro du cabinet, celui d'avant le déménagement de la maison de santé au printemps. Le lundi, en déposant le prélèvement au labo de l'hôpital, tu montes voir Aurélie : ce vendredi-là, elle était seule pour vingt-six patients, avec une entrée en urgence. La secrétaire médicale met à jour l'annuaire de l'hôpital, Aurélie et toi échangez vos portables professionnels, et tu commences par t'excuser pour ton ton.",
+      "equipe": "Tu juges l'hôpital entier à travers une voix fatiguée au téléphone. Le pharmacien et le médecin traitant parent au plus pressé sans chercher de coupable. La secrétaire médicale trouve la vraie faille : un numéro de fax qui n'existait plus.",
+      "enigmes": {
+        "cas": "Pourquoi la lettre de sortie n'est-elle jamais arrivée ?",
+        "soignant": "À qui en voulais-tu, au bout du fil, et qu'est-ce qu'elle vivait à ce moment-là ?"
+      },
+      "messages": [
+        "Personne n'avait oublié Raymond. Un vieux numéro de fax, si.",
+        "Au bout du fil, il y avait une collègue seule avec vingt-six patients."
+      ],
+      "notion": "cnv"
+    },
+    {
+      "id": 13,
+      "titre": "Pas comme d'habitude",
+      "type": "patient",
+      "statut": "v1 à valider",
+      "niveaux": 9,
+      "lieux": ["domicile", "téléphone", "officine", "voiture"],
+      "synopsis": "Gaston Rieu, 88 ans, fait ses mots fléchés chaque matin depuis sa retraite. Ce mardi, la grille est vierge, il cherche ses mots, il s'agite. Tension, température, glycémie, saturation : tout est normal. Le médecin remplaçant, au téléphone, parle d'un début de démence, et sa fille, déjà, cherche une place en EHPAD. Toi, quelque chose ne colle pas, et tu n'as aucun chiffre pour le dire. Martine, l'aide à domicile, remarque qu'il va aux toilettes toutes les vingt minutes, et pour presque rien. La pharmacienne retrouve, dans la liste, un médicament pour dormir commencé dix jours plus tôt, de ceux qu'on dit anticholinergiques, qui peuvent bloquer la vessie chez un homme âgé à la prostate fragile. En posant la main au-dessus du pubis, tu sens la vessie tendue comme un ballon : un globe vésical. Le médecin prescrit le sondage évacuateur, arrête le somnifère et demande un avis urologique ; le surlendemain, Gaston termine sa grille et râle contre le 7 vertical.",
+      "equipe": "Le médecin remplaçant juge sur des constantes normales, la fille, épuisée et inquiète, saute à la conclusion. Martine sait, sans le savoir, ce qui cloche. La pharmacienne relie les points, et toi, tu as osé dire « il n'est pas comme d'habitude » sans preuve.",
+      "enigmes": {
+        "cas": "Pourquoi Gaston est-il confus alors que toutes ses constantes sont normales ?",
+        "soignant": "Qu'est-ce qu'on fait d'un « je le sens pas » quand les chiffres disent que tout va bien ?"
+      },
+      "messages": [
+        "Les chiffres étaient normaux. Gaston, non.",
+        "Ton malaise de soignant était une information, pas un caprice."
+      ],
+      "notion": "emotions"
+    },
+    {
+      "id": 14,
+      "titre": "Le nouveau logiciel",
+      "type": "service",
+      "statut": "v1 à valider",
+      "niveaux": 9,
+      "lieux": ["cabinet", "salle de pause", "domicile", "téléphone"],
+      "synopsis": "Lundi, la maison de santé passe au dossier partagé : un mot de passe de douze caractères avec un symbole, une icône qui tourne, et toi, qui défendais le projet depuis un an. Trois semaines plus tard, Mme Pradel a reçu deux fois la visite du soir et zéro fois son kiné. Tout le monde accuse le logiciel, et toi, tu accuses ceux qui ne s'en servent pas. En salle de pause, on rit de la mascotte qui dit « Bravo ! » après chaque erreur de saisie. Chez Mme Pradel, sur le buffet, le vieux cahier de liaison est resté ouvert à la page du 3 : c'est là que la fille, l'aide à domicile et le kiné, qui n'a pas d'accès au logiciel, notaient tout. En l'écartant, on a coupé le fil sans le savoir. La coordinatrice obtient l'accès pour le kiné, le cahier revient sur le buffet pour la famille, et l'équipe décide d'un point de dix minutes le jeudi pour dire ce qui manque encore.",
+      "equipe": "Toi, tu pousses le changement et tu juges ceux qui freinent. La kiné, vexée d'être restée dehors, se tait au lieu de le dire. La coordinatrice comprend qu'on a jeté un outil sans savoir à quoi il servait, et la fille de Mme Pradel, sans le vouloir, montre ce que le cahier faisait.",
+      "enigmes": {
+        "cas": "Pourquoi Mme Pradel a-t-elle eu deux visites du soir et aucun kiné ?",
+        "soignant": "Qu'est-ce qu'on perd quand on change, et qu'on n'avait jamais nommé ?"
+      },
+      "messages": [
+        "Le vieux cahier faisait un travail que personne n'avait vu.",
+        "Ceux qui freinaient tenaient un morceau de l'histoire."
+      ],
+      "notion": "changement"
+    },
+    {
+      "id": 15,
+      "titre": "Le fils au téléphone",
+      "type": "relation",
+      "statut": "v1 à valider",
+      "niveaux": 10,
+      "lieux": ["téléphone", "domicile", "parking", "voiture"],
+      "synopsis": "Yvonne Delort, 89 ans, a une escarre à la hanche gauche qui s'aggrave. Son fils Philippe appelle de Lyon à 22 h : il parle de négligence, de plainte, il veut les noms. Tu passes la nuit à te demander ce que tu as mal fait. Le médecin soupçonne le matelas, on le change, la plaie continue. Karima, l'aide-soignante du service de soins à domicile, remarque qu'Yvonne se retourne toujours d'elle-même sur le côté gauche, chaque fois qu'on l'installe sur le dos ou à droite. Sur la commode, à gauche, il y a la photo de son mari, et la fenêtre. L'ergothérapeute tourne le lit et place la photo pour qu'elle la voie des deux côtés ; le médecin prescrit un matelas à air ; Karima et toi alternez les positions avec elle, pas contre elle. Philippe rappelle : cette fois, tu l'écoutes vingt minutes, assis dans ta voiture sur un parking. Il a promis à son père de veiller sur elle, et il n'est pas venu depuis l'été.",
+      "equipe": "Le médecin cherche dans le matériel, toi dans tes fautes. Karima voit ce qu'Yvonne fait vraiment, l'ergothérapeute trouve comment la laisser regarder son mari sans s'abîmer. La coordinatrice t'aide à rappeler Philippe sans te défendre.",
+      "enigmes": {
+        "cas": "Pourquoi l'escarre d'Yvonne s'aggrave-t-elle malgré le nouveau matelas ?",
+        "soignant": "Qu'est-ce que la colère de Philippe essayait de dire ?"
+      },
+      "messages": [
+        "Yvonne se tournait vers son mari. On l'avait juste installée dos à lui.",
+        "Derrière la menace de plainte, il y avait une promesse qu'un fils n'arrivait plus à tenir."
+      ],
+      "notion": "ecoute"
+    },
+    {
+      "id": 16,
+      "titre": "Clara dit que ça va",
+      "type": "patient",
+      "statut": "v1 à valider",
+      "niveaux": 10,
+      "lieux": ["domicile", "officine", "cabinet", "téléphone"],
+      "synopsis": "Clara, 31 ans, rentre de la maternité après une césarienne, avec une injection d'anticoagulant chaque matin et un petit Jules de trois semaines. À 8 h, la maison est impeccable, le biberon de son compagnon lavé et rangé, et Clara répond « ça va » à tout. Elle a pourtant les traits tirés ; on pense à l'anémie, le bilan revient un peu bas, pas de quoi expliquer ce regard. La pharmacienne la voit acheter des vitamines « pour l'énergie » à l'ouverture, trois jours de suite. Élodie, la sage-femme libérale, découvre sur son téléphone un tableau où chaque tétée est notée à la minute, avec des colonnes rouges ; sa mère appelle chaque soir pour demander s'il « fait ses nuits ». Un matin, l'aiguille retirée, Clara pleure sans pouvoir s'arrêter et dit qu'elle n'est pas une bonne mère. Élodie lui propose l'entretien postnatal, la psychologue de la protection maternelle la reçoit la semaine suivante, son compagnon prend le relais une nuit sur deux, et toi, tu reviens le lendemain, à la même heure, sans rien demander d'autre que comment elle a dormi.",
+      "equipe": "Tout le monde croit le « ça va », toi le premier, parce qu'il arrange une tournée chargée. La pharmacienne doute sans oser en parler, Élodie comprend en regardant le tableau des tétées. Le compagnon, qui voyait tout sans savoir quoi en faire, agit dès qu'on lui donne une place.",
+      "enigmes": {
+        "cas": "Pourquoi Clara est-elle à bout alors que tout semble en ordre ?",
+        "soignant": "Quand une maison est trop parfaite, qu'est-ce qu'on ne voit pas ?"
+      },
+      "messages": [
+        "« Ça va » était une réponse qui fermait la porte, pas une information.",
+        "Elle voulait être parfaite. Toi aussi, un peu, avec ta tournée."
+      ],
+      "notion": "drivers"
+    },
+    {
+      "id": 17,
+      "titre": "Ce que Sébastien ne dit pas",
+      "type": "interpro",
+      "statut": "v1 à valider",
+      "niveaux": 10,
+      "lieux": ["voiture", "cabinet", "domicile", "parking"],
+      "synopsis": "Sébastien, ton associé, fait l'autre moitié de la tournée depuis six ans. Depuis un mois, ses transmissions raccourcissent : « RAS », « fait », parfois rien. Chez Mme Garric, le pansement noté du mercredi n'a pas été refait, et elle te dit qu'il est passé « en coup de vent, sans même me regarder ». Tu mets ça sur le compte de la tournée trop chargée et du logiciel, tu refais derrière lui, et tu ne dis rien. Puis un matin, au parking de la maison de santé, tu le trouves endormi au volant, moteur coupé, à 7 h 05. Son bébé ne dort pas, son père est hospitalisé à deux heures de route, et il a ajouté douze patients pour payer l'emprunt du cabinet. Il ne l'a dit à personne ; toi non plus, tu n'as rien dit de ce que tu voyais. Dans la voiture, tu lui parles, simplement : les faits, ce que ça te fait, ce dont tu as besoin. La coordinatrice rééquilibre les tournées, une remplaçante prend deux matinées par semaine, et le médecin lui propose une consultation, juste pour lui.",
+      "equipe": "Tu compenses en silence, et c'était une autre façon de ne rien voir. Mme Garric dit tout haut ce que l'équipe pensait tout bas. La coordinatrice agit dès qu'on lui parle, et le médecin, qui avait remarqué le visage de Sébastien, attendait qu'on en parle.",
+      "enigmes": {
+        "cas": "Pourquoi les transmissions de Sébastien se vident-elles ?",
+        "soignant": "Qu'est-ce qui t'a empêché de lui parler pendant un mois ?"
+      },
+      "messages": [
+        "Il ne disait rien. Toi non plus. Vous étiez deux à porter seuls.",
+        "Dire ce qu'on voit, avec des faits, peut protéger un collègue."
+      ],
+      "notion": "desc"
+    },
+    {
+      "id": 18,
+      "titre": "Le verre de la salle de bains",
+      "type": "patient",
+      "statut": "v1 à valider",
+      "niveaux": 10,
+      "lieux": ["EHPAD", "domicile", "téléphone", "voiture"],
+      "synopsis": "Émile Rouquette, 91 ans, que tu soignais chez lui depuis quatre ans, entre en EHPAD après une chute. Trois semaines plus tard, sa fille t'appelle : il a perdu quatre kilos, il ne mange presque plus. L'équipe de l'EHPAD pense à une dépression d'adaptation, la psychologue le voit, on parle d'un traitement. Toi, tu hésites à rappeler : « ce n'est plus mon patient », et tu ne veux pas avoir l'air de donner des leçons. Lors d'une visite, l'aide-soignante remarque qu'il cache sa bouche avec la main quand il sourit, et qu'il ne touche qu'aux compotes. En entendant ça, tu revois chaque matin de ces quatre ans : son dentier du haut dans le verre, sur le lavabo de sa salle de bains. Personne ne l'a emporté, la maison est fermée. Tu appelles l'infirmière coordinatrice de l'EHPAD, sa fille récupère le dentier, la diététicienne adapte les textures le temps qu'il le remette, et la psychologue continue ses visites, pour le reste. Émile reprend deux kilos et demande du pain.",
+      "equipe": "L'EHPAD cherche du côté de la tête, avec sérieux et bienveillance. L'aide-soignante observe ce que personne ne regarde : une main devant une bouche. Toi, tu savais depuis quatre ans, et tu as failli ne pas oser appeler.",
+      "enigmes": {
+        "cas": "Pourquoi Émile ne mange-t-il plus depuis son entrée en EHPAD ?",
+        "soignant": "Pourquoi as-tu failli garder pour toi ce que tu savais ?"
+      },
+      "messages": [
+        "Tu étais la seule personne à connaître ce verre sur le lavabo.",
+        "Ce qu'on sait d'un patient ne s'arrête pas à la porte de l'établissement."
+      ],
+      "notion": "place"
+    },
+    {
+      "id": 19,
+      "titre": "Brancard 12",
+      "type": "patient",
+      "statut": "v1 à valider",
+      "niveaux": 11,
+      "lieux": ["urgences", "téléphone", "domicile", "hôpital", "voiture"],
+      "synopsis": "Jean Mazars, 76 ans, malade de Parkinson, tombe dans son jardin à 10 h. Les ambulanciers l'emmènent aux urgences pour un bleu au front. À 20 h, sa femme Simone t'appelle : il est toujours sur un brancard, raide, il n'arrive plus à parler ni à avaler. On redoute un saignement dans la tête, on fait un scanner : normal. Toi, tu connais par cœur ses horaires, 6 h, 10 h, 14 h, 18 h, et tu sais que sans son traitement à l'heure, Jean se bloque. Ses comprimés sont restés dans le sac de Simone, et personne aux urgences ne les a demandés. Kévin, l'ambulancier, s'en souvient : Simone l'avait dit en montant. Tu appelles, l'infirmière d'accueil te répond vite et sec, avec quarante patients dans le service ; tu respires et tu reformules en une phrase. L'urgentiste fait donner le traitement, l'infirmière du box règle une alarme sur son téléphone, le médecin traitant prépare une fiche « médicaments à l'heure » pour toutes les prochaines fois, et Jean, deux heures plus tard, demande des nouvelles de ses tomates.",
+      "equipe": "Simone se sent coupable, l'accueil débordé n'a pas le temps d'écouter, et tu as envie d'exploser contre tout le système. Kévin, l'ambulancier, détient le détail que tout le monde a laissé passer. L'urgentiste agit en deux minutes dès que l'information lui arrive, claire.",
+      "enigmes": {
+        "cas": "Pourquoi Jean va-t-il plus mal aux urgences qu'au moment de sa chute ?",
+        "soignant": "À qui en vouloir, quand personne n'a vraiment tort ?"
+      },
+      "messages": [
+        "La chute était bénigne. C'est l'horloge qui avait tout aggravé.",
+        "Ta colère était juste ; c'est ta phrase calme qui a fait bouger les choses."
+      ],
+      "notion": "stress"
+    },
+    {
+      "id": 20,
+      "titre": "La relève",
+      "type": "service",
+      "statut": "v1 à valider",
+      "niveaux": 12,
+      "lieux": ["salle de pause", "cabinet", "voiture", "parking", "officine", "domicile"],
+      "synopsis": "Quatorze mois sans une semaine de congé. Tu oublies tes clés, tu rumines à 3 h du matin, tu as répondu sèchement à Inès, revenue en stage, pour un garrot mal rangé. Depuis huit jours, l'équipe se tait quand tu entres en salle de pause, Mathieu raccroche quand tu arrives à l'officine, la coordinatrice ferme son agenda. Tu crois à une plainte, puis à une réunion faite sans toi, et tu te fermes encore un peu plus. Un jeudi à 13 h, Inès te trouve endormi dans ta voiture au parking, le moteur coupé, et elle ne dit rien : elle va chercher Sébastien. Le soir, en salle de pause, l'équipe a tout préparé : une remplaçante pour une semaine, la tournée partagée entre Sébastien et elle, les patients prévenus, et une boîte en carton. Dedans, des cartes : Josiane et son carnet à fleurs, Bernard et ses vaches, Firmin et sa soupe, Gaston et une grille de mots fléchés pleine, Simone et des tomates, Théo depuis Montréal. Tu pars le samedi ; Mr CAMPS te dit juste de ne pas emporter le téléphone pro.",
+      "equipe": "Toi, tu doutes de tout le monde, parce que tu es trop fatigué pour voir clair. Inès, à qui tu as appris à demander, demande pour toi. Sébastien rend ce qu'on lui a donné au chapitre précédent, la coordinatrice agit en silence, et chaque patient a écrit sa part.",
+      "enigmes": {
+        "cas": "Qu'est-ce que l'équipe prépare en cachette depuis huit jours ?",
+        "soignant": "Tu prends soin de tout le monde. Qui a le droit de prendre soin de toi ?"
+      },
+      "messages": [
+        "Ce que tu as donné pendant des mois t'est revenu dans une boîte en carton.",
+        "Se laisser relever, ça fait aussi partie du métier."
+      ],
+      "notion": "reconnaissance"
+    }
+  ]
+}

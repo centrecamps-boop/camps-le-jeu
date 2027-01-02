@@ -1,0 +1,165 @@
+{
+  "id": 5,
+  "titre": "T'inquiète, je gère",
+  "type": "service",
+  "statut": "v1 à valider",
+  "resume": "Vendredi soir, Inès, l'associée du cabinet, tombe malade : le joueur prend les deux tournées du week-end, plus une sortie d'hôpital arrivée sans ordonnance, et répond « T'inquiète, je gère » à tout le monde, même à Thomas qui propose son aide. Dimanche, les chevilles de Bernard ont gonflé alors que son carnet affiche le même poids depuis jeudi. On croit au sel du repas du village : fausse piste. La balance est en panne depuis jeudi, et Bernard a recopié le même chiffre pour ne pas déranger quelqu'un qui courait autant : il a fait comme le soignant. La médecin de garde ajuste le traitement, la pharmacienne apporte une pile, Thomas prend douze visites, la coordinatrice crée un groupe de renfort entre cabinets.",
+  "enigmes": {
+    "cas": "Pourquoi les chevilles de Bernard gonflent-elles alors que son carnet dit que son poids ne bouge pas ?",
+    "soignant": "Pourquoi as-tu tout porté seul ce week-end, sans demander d'aide à personne ?"
+  },
+  "personnages": {
+    "bernard": { "nom": "Bernard", "role": "67 ans, patient, cœur fatigué", "image": "ch05-bernard" },
+    "ines": { "nom": "Inès", "role": "associée du cabinet infirmier", "image": "ch05-ines" },
+    "thomas": { "nom": "Thomas", "role": "infirmier du cabinet voisin", "image": "ch05-thomas" },
+    "medecin": { "nom": "Dr Agnès Laborie", "role": "médecin de garde du week-end", "image": "ch05-medecin" },
+    "pharma": { "nom": "Mathilde", "role": "pharmacienne de garde", "image": "ch05-pharma" },
+    "coord": { "nom": "Sandrine", "role": "coordinatrice de la maison de santé", "image": "ch05-coord" },
+    "gilles": { "nom": "Gilles Marty", "role": "72 ans, sorti de l'hôpital vendredi soir", "image": "ch05-gilles" }
+  },
+  "mots": ["GARDE", "TOURNEE", "BALANCE", "PILE", "POIDS", "CHEVILLE", "OEDEME", "PLANNING", "RELAIS", "SAMEDI", "DIMANCHE", "SORTIE", "LETTRE", "CHARGE", "AIDE", "CARNET", "SEL", "COEUR"],
+  "ouverture": [
+    { "decor": "parking", "qui": "narrateur", "humeur": "neutre", "texte": "Vendredi, 17 h 50. Il pleut sur le parking du cabinet. Dans ta poche, le téléphone vibre trois fois de suite." },
+    { "decor": "telephone", "qui": "ines", "humeur": "triste", "texte": "C'est Inès. 39,2 de fièvre, je ne tiens pas debout. Je ne pourrai pas faire le week-end. Je suis désolée, vraiment." },
+    { "decor": "parking", "qui": "mr", "humeur": "neutre", "texte": "Deux tournées en une. J'en ai fait, des week-ends comme ça. Le premier, j'ai dit à tout le monde que ça allait." },
+    { "decor": "telephone", "qui": "joueur", "humeur": "neutre", "texte": "Soigne-toi. T'inquiète, je gère.", "marque": "enigme" }
+  ],
+  "niveaux": [
+    {
+      "jeu": "journee",
+      "titre": "Vendredi, 18 h 30",
+      "fonction": "passer le relais",
+      "indice": "Ce week-end, tu as 38 visites au lieu de 22. Tu ne l'as dit à personne.",
+      "avant": [
+        { "decor": "domicile", "qui": "gilles", "humeur": "inquiet", "texte": "Ils m'ont dit : l'infirmière passera ce soir pour la piqûre. L'ordonnance, ils l'envoient lundi. Vous faites comment, vous ?" },
+        { "decor": "telephone", "qui": "narrateur", "humeur": "neutre", "texte": "Standard de l'hôpital. Musique d'attente à la flûte de pan, quatrième écoute. Puis une interne, et les consignes par messagerie." }
+      ],
+      "apres": [
+        { "decor": "voiture", "qui": "joueur", "humeur": "inquiet", "texte": "21 h 10. Gilles a eu son injection. Demain : 38 visites. Personne ne sait que tu fais tout.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Samedi, 6 h 45",
+      "fonction": "soigner",
+      "indice": "Samedi, Bernard montre son carnet : 81,4 kg, comme jeudi. Tu repars en quatre minutes.",
+      "avant": [
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Tu as fait ta liste dans quel ordre ? Moi, ces jours-là, je la faisais pour finir vite. Pas toujours pour voir ce qu'il fallait voir." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "bernard", "humeur": "content", "texte": "81,4, comme jeudi. Allez, filez, vous avez une tête de quelqu'un qui a du monde. Je ne vous retiens pas.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "chariot",
+      "titre": "Le coffre de midi",
+      "fonction": "soigner",
+      "indice": "Thomas a proposé son aide. Tu as répondu « ça va, merci ».",
+      "avant": [
+        { "decor": "parking", "qui": "narrateur", "humeur": "neutre", "texte": "12 h 40, parking du supermarché. Un sandwich sur le volant, le coffre en vrac. Plus de compresses stériles, trois boîtes de gants entamées." }
+      ],
+      "apres": [
+        { "decor": "telephone", "qui": "thomas", "humeur": "neutre", "texte": "Salut ! J'ai appris pour Inès. Tu veux que je prenne une partie de tes visites demain ? J'ai l'après-midi.", "marque": "indice" },
+        { "decor": "telephone", "qui": "joueur", "humeur": "neutre", "texte": "Ça va, merci ! C'est gérable. Profite de ton dimanche." }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Dimanche, les chaussons",
+      "fonction": "surveiller",
+      "indice": "Dimanche, les chaussons de Bernard ne ferment plus. Son carnet affiche toujours 81,4 kg.",
+      "avant": [
+        { "decor": "domicile", "qui": "bernard", "humeur": "content", "texte": "Hier soir, repas de la fête au village. Saucisse, aligot, et la tarte de la boulangère. J'ai été raisonnable. Presque." },
+        { "decor": "voiture", "qui": "joueur", "humeur": "neutre", "texte": "Le sel du repas, voilà. Ça va redescendre. On verra lundi.", "marque": "fausse-piste" }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "inquiet", "texte": "Les chaussons ne ferment plus. Et le carnet dit 81,4. Comme jeudi. Comme samedi.", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "mots-croises",
+      "titre": "Le chiffre qui ne bouge pas",
+      "fonction": "évaluer",
+      "indice": "Trois jours de suite, exactement 81,4 kg. Un poids qui ne varie pas d'un gramme, ça n'arrive presque jamais.",
+      "grille": [
+        { "mot": "GARDE", "def": "Week-end où le téléphone ne dort jamais." },
+        { "mot": "RELAIS", "def": "Ce qu'on se passe entre collègues, comme le témoin au 4 × 100 m." },
+        { "mot": "PILE", "def": "Petite, ronde, et capable de fausser tout un carnet de pesée." },
+        { "mot": "SEL", "def": "Caché dans le pain, la charcuterie et les repas de fête." },
+        { "mot": "OEDEME", "def": "Quand les chevilles débordent des chaussons." },
+        { "mot": "CARNET", "def": "Bernard y note son poids au gramme près." },
+        { "mot": "AIDE", "def": "Quatre lettres, les plus dures à prononcer quand on est débordé." }
+      ],
+      "avant": [
+        { "decor": "voiture", "qui": "mr", "humeur": "neutre", "texte": "Arrête-toi deux minutes sur le bas-côté. Relis le carnet. Pas en diagonale, cette fois. Ça m'a sauvé plus d'une fois." }
+      ],
+      "apres": [
+        { "decor": "voiture", "qui": "joueur", "humeur": "inquiet", "texte": "81,4 jeudi, 81,4 samedi, 81,4 dimanche. Même après l'aligot. Ce chiffre ne bouge pas. Il est recopié ?", "marque": "indice" }
+      ]
+    },
+    {
+      "jeu": "scene",
+      "titre": "La pile",
+      "fonction": "écouter",
+      "indice": "La balance est en panne depuis jeudi. Bernard a recopié le même poids pour ne pas te déranger.",
+      "scene": {
+        "titre": "L'écran noir",
+        "decor": "domicile",
+        "patient": "bernard",
+        "phrase": "Tu poses le pied sur la balance pour vérifier. L'écran reste noir.",
+        "patientDit": "Elle est morte jeudi, la pile. J'ai recopié le chiffre. Vous couriez tellement, je n'allais pas vous embêter pour une pile.",
+        "choix": [
+          { "texte": "Noter « balance en panne » et repartir : il reste vingt visites", "type": "subir", "humeur": "inquiet", "cafes": 0, "effet": "Tu écris dans le carnet. Bernard regarde ses chaussons ouverts.", "replique": "Lundi, j'en rachète une. Ne vous en faites pas pour moi.", "piste": "Tu fais ce que la journée permet. Bernard aussi : il porte seul, comme toi." },
+          { "texte": "M'asseoir, regarder ses chevilles, prendre sa tension, lui demander comment il respire", "type": "agir", "humeur": "rassure", "cafes": 0, "effet": "Œdème jusqu'à mi-mollet, essoufflé dans l'escalier depuis hier. Tu appelles la médecin de garde.", "replique": "L'escalier ? Je croyais que c'était l'âge.", "piste": "Cinq minutes posées aujourd'hui, c'est peut-être une hospitalisation évitée demain." },
+          { "texte": "Lui dire « Moi aussi, j'ai fait comme vous ce week-end », et écrire à Thomas", "type": "lien", "humeur": "content", "cafes": 1, "effet": "Bernard rit. Tu envoies à Thomas : « Finalement, oui. » La réponse arrive en dix secondes.", "replique": "Alors on est deux têtes de mule. Appelez-le, votre collègue.", "piste": "Dire qu'on est débordé, c'est donner aux autres le droit de l'être aussi." }
+        ],
+        "questionMiroir": "Et toi, quand tu cours, qu'est-ce que tes patients n'osent plus te dire ?",
+        "capsule": "equipe",
+        "apres": "La balance est en panne depuis jeudi. Bernard a recopié le même poids trois jours de suite pour ne pas t'ajouter du travail. Ses chevilles, elles, n'ont rien recopié."
+      },
+      "apres": [
+        { "decor": "domicile", "qui": "joueur", "humeur": "triste", "texte": "Il n'a pas voulu me déranger. Moi, je n'ai pas voulu déranger Thomas. On a fait pareil, lui et moi.", "marque": "rebondissement" }
+      ]
+    },
+    {
+      "jeu": "adresse",
+      "titre": "Dimanche, 14 h",
+      "fonction": "soigner",
+      "epreuve": "pansement",
+      "indice": "La médecin ajuste le traitement de Bernard, la pharmacienne apporte une pile, Thomas prend douze visites.",
+      "avant": [
+        { "decor": "telephone", "qui": "medecin", "humeur": "rassure", "texte": "Je passe voir Bernard à 15 h. On ajuste son traitement ce soir, vous le repesez demain matin. On évite l'hôpital si ça redescend.", "marque": "resolution" },
+        { "decor": "officine", "qui": "pharma", "humeur": "content", "texte": "Une pile de balance ? J'en ai trois. Je la dépose chez lui en rentrant, c'est sur ma route.", "marque": "resolution" },
+        { "decor": "domicile", "qui": "gilles", "humeur": "neutre", "texte": "Le pansement, c'est vous aujourd'hui ? Vous souriez plus qu'hier. Ça fait plaisir à voir." }
+      ],
+      "apres": [
+        { "decor": "parking", "qui": "thomas", "humeur": "content", "texte": "Donne-moi ta liste. Je prends les douze du haut du village. Et ton « ça va », la prochaine fois, je ne le crois plus.", "marque": "resolution" }
+      ]
+    },
+    {
+      "jeu": "journee",
+      "titre": "Lundi, la maison de santé",
+      "fonction": "coordonner",
+      "indice": "Un groupe de renfort entre cabinets : demander de l'aide devient une habitude, pas un aveu.",
+      "avant": [
+        { "decor": "reunion", "qui": "coord", "humeur": "content", "texte": "On crée un groupe « renfort week-end » : trois cabinets, un message, et quelqu'un vient. Sans justification à donner.", "marque": "resolution" },
+        { "decor": "telephone", "qui": "ines", "humeur": "rassure", "texte": "Je suis désolée de t'avoir laissé tout ça. La prochaine fois, appelle avant d'en être à quarante visites. Promis ?", "marque": "resolution" },
+        { "decor": "reunion", "qui": "mr", "humeur": "rassure", "texte": "Mon « ça va », à moi, m'a coûté un lumbago et deux semaines de rattrapage. Maintenant je dis « pas trop ». C'est un début." }
+      ],
+      "apres": [
+        { "decor": "domicile", "qui": "bernard", "humeur": "content", "texte": "80,9 ce matin. Vraie pile, vrai chiffre. Et si ça remonte, je vous appelle. Même si vous courez.", "marque": "resolution" }
+      ]
+    }
+  ],
+  "denouement": [
+    { "decor": "cabinet", "qui": "narrateur", "humeur": "content", "texte": "Mardi suivant. Inès est revenue, un peu pâle, avec une boîte de chocolats pour Thomas et une pour toi." },
+    { "decor": "domicile", "qui": "bernard", "humeur": "content", "texte": "La pile de rechange est dans le tiroir. Et j'ai collé un mot sur la balance : « Si elle s'éteint, j'appelle. »" },
+    { "decor": "parking", "qui": "narrateur", "humeur": "content", "texte": "Sous l'essuie-glace, un mot plié en quatre : « Les vaches vont bien, moi aussi. Je me pèse toujours, promis. Bernard »" },
+    { "decor": "voiture", "qui": "mr", "humeur": "content", "texte": "Un jour, une collègue m'a dit : « Ton ça va, il nous empêche de t'aider. » Je n'y avais jamais pensé comme ça." }
+  ],
+  "messages": [
+    "« T'inquiète, je gère » : quand on le dit à l'équipe, les patients finissent par le dire aussi.",
+    "Le renfort existait déjà : un collègue, une pharmacienne, une médecin de garde. Il manquait un message."
+  ],
+  "capsule": { "notion": "drivers", "question": "perso-16", "pourquoi": "« T'inquiète, je gère », c'est le « Sois fort » qui parle : sa permission, « j'ai le droit d'avoir besoin », aurait changé le week-end." }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "medecin-hospitalier",
+ "nom": "Médecin hospitalier",
+ "nomF": "Médecin hospitalière",
+ "journee": "journée à l'hôpital",
+ "horloge": "Fin de poste dans",
+ "jouable": false,
+ "piecesPrevues": [
+  "l'oreiller de la chambre de garde",
+  "le bip de garde",
+  "le sandwich du distributeur",
+  "le café de 4 h",
+  "le stéthoscope autour du cou",
+  "le marteau à réflexes"
+ ],
+ "obstaclesPrevus": [
+  "la famille qui veut voir le médecin",
+  "la pile de comptes rendus",
+  "le logiciel qui plante",
+  "le samedi soir aux urgences (boss)"
+ ],
+ "objetNom": "la lettre de sortie jusqu'au patient",
+ "pouvoir": {
+  "id": "avis",
+  "nom": "L'avis spécialisé",
+  "texte": "Il casse le plus gros obstacle du plateau."
+ },
+ "collegue": "collegue-medecin-hospitalier"
+}

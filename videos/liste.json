@@ -1,0 +1,5 @@
+{
+ "aide": "Vidéos posées dans ce dossier. Dépose le fichier (capsules/<notion>.mp4 ou accroches/<id>.mp4), puis ajoute son nom ici (sans .mp4) : le jeu ne cherche que les vidéos listées.",
+ "capsules": [],
+ "accroches": []
+}

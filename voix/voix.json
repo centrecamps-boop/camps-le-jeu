@@ -1,0 +1,43 @@
+{
+ "aide": "Voix de Mr CAMPS enregistrées (fichiers <clé>.mp3 dans ce dossier, découpés et mis au même volume, -16 LUFS). « durees » : longueur en secondes (la bulle reste affichée au moins ce temps). Une clé absente : le jeu affiche la bulle écrite.",
+ "voix": [
+  "voix-boss-canicule",
+  "voix-boss-canicule-apres",
+  "voix-boss-gastro",
+  "voix-boss-gastro-apres",
+  "voix-boss-grippe",
+  "voix-boss-grippe-apres",
+  "voix-boss-pollen",
+  "voix-boss-pollen-apres",
+  "voix-col-aide-soignante",
+  "voix-col-kine",
+  "voix-col-medecin",
+  "voix-col-pharmacien",
+  "voix-inv-bien-portant",
+  "voix-inv-entree-1",
+  "voix-inv-entree-2",
+  "voix-inv-entree-3",
+  "voix-inv-entree-4",
+  "voix-inv-respire"
+ ],
+ "durees": {
+  "voix-boss-canicule": 7.07,
+  "voix-boss-canicule-apres": 6.34,
+  "voix-boss-gastro": 8.44,
+  "voix-boss-gastro-apres": 6.38,
+  "voix-boss-grippe": 6.36,
+  "voix-boss-grippe-apres": 7.61,
+  "voix-boss-pollen": 6.52,
+  "voix-boss-pollen-apres": 5.69,
+  "voix-col-aide-soignante": 7.87,
+  "voix-col-kine": 7.27,
+  "voix-col-medecin": 6.07,
+  "voix-col-pharmacien": 8.45,
+  "voix-inv-bien-portant": 7.14,
+  "voix-inv-entree-1": 4.93,
+  "voix-inv-entree-2": 4.32,
+  "voix-inv-entree-3": 5.37,
+  "voix-inv-entree-4": 5.2,
+  "voix-inv-respire": 5.19
+ }
+}

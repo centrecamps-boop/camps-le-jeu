@@ -1,0 +1,192 @@
+{
+ "aide": "Prompt 60 § J : un style par jeu (choix de Samuel, 25/12/2026). « jeux » : les styles voulus par moment du jeu (accueil, carte = la carte et la Roue CAMPS ; journee ; boss ; arcade = l'invasion ; reflexion = les gestes ; fils = fils et agrafes). Pour ajouter un morceau : déposer le MP3 dans public/musique/styles/<style>/ puis lancer « npm run musique-par-jeu » (il remplit « nouveaux »). Tant qu'un style n'a pas de morceau, le moment joue « en_attendant » (les 29 morceaux du prompt 58, répartis au mieux). Jamais deux fois le même morceau de suite (rotation mémorisée). Prompt 77 : « menu » suit l'accueil (reggae) ; les morceaux de styles/ s'enchaînent (pas de boucle) et passent par le réseau (cache « camps-musique » d'environ 40 Mo), hors connexion la boucle de musique.json prend le relais.",
+ "jeux": {
+  "accueil": [
+   "reggae"
+  ],
+  "menu": [
+   "reggae"
+  ],
+  "carte": [
+   "reggae"
+  ],
+  "journee": [
+   "zouk",
+   "coupe-decale",
+   "latino",
+   "dance"
+  ],
+  "boss": [
+   "punk",
+   "metal",
+   "rock"
+  ],
+  "arcade": [
+   "rock",
+   "rap"
+  ],
+  "reflexion": [
+   "dance",
+   "classique"
+  ],
+  "fils": [
+   "salsa",
+   "latino"
+  ]
+ },
+ "styles_a_venir": [
+  "flamenco",
+  "rumba-gitane",
+  "fado"
+ ],
+ "nouveaux": {
+  "reggae": [
+   "musique/styles/reggae/select-app-01-defaite-reggae-a.mp3",
+   "musique/styles/reggae/select-app-02-defaite-reggae-b.mp3",
+   "musique/styles/reggae/select-app-03-victoire-reggae-a.mp3",
+   "musique/styles/reggae/select-app-04-victoire-reggae-b.mp3",
+   "musique/styles/reggae/suno-mission-releve-accueil-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-accueil-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-carte-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-carte-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-defaite-douce-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-defaite-douce-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-journee-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-journee-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-pose-ton-sac-pause-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-pose-ton-sac-pause-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-quiz-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-quiz-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-reunion-pluripro-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-reunion-pluripro-reggae.mp3",
+   "musique/styles/reggae/suno-mission-releve-victoire-reggae-version-2.mp3",
+   "musique/styles/reggae/suno-mission-releve-victoire-reggae.mp3",
+   "musique/styles/reggae/theme-1-theme1-03-sunny-filtered-groove-reggae.mp3"
+  ],
+  "zouk": [],
+  "coupe-decale": [],
+  "punk": [],
+  "rock": [
+   "musique/styles/rock/select-app-24-defaite-rock-a.mp3",
+   "musique/styles/rock/select-app-25-defaite-rock-b.mp3",
+   "musique/styles/rock/select-app-26-victoire-rock-a.mp3",
+   "musique/styles/rock/select-app-27-victoire-rock-b.mp3",
+   "musique/styles/rock/select-app-28-reunion-rock-a.mp3",
+   "musique/styles/rock/select-app-29-reunion-rock-b.mp3",
+   "musique/styles/rock/suno-mission-releve-v2-carte-rock.mp3",
+   "musique/styles/rock/suno-mission-releve-v2-journee-rock.mp3",
+   "musique/styles/rock/suno-mission-releve-v2-menu-rock.mp3",
+   "musique/styles/rock/suno-mission-releve-v2-quiz-rock.mp3",
+   "musique/styles/rock/theme-1-theme1-12-accords-courts-pulsations-b-rock.mp3"
+  ],
+  "dance": [
+   "musique/styles/dance/ancien-dance-defaite-a.mp3",
+   "musique/styles/dance/ancien-dance-journee-a.mp3",
+   "musique/styles/dance/ancien-dance-menu-a.mp3",
+   "musique/styles/dance/ancien-dance-quiz-a.mp3",
+   "musique/styles/dance/ancien-dance-reunion-a.mp3",
+   "musique/styles/dance/ancien-dance-victoire-a.mp3",
+   "musique/styles/dance/select-app-05-pose-ton-sac-pause-dance-a.mp3",
+   "musique/styles/dance/select-app-06-pose-ton-sac-pause-dance-b.mp3",
+   "musique/styles/dance/select-app-07-defaite-dance-a.mp3",
+   "musique/styles/dance/select-app-08-defaite-dance-b.mp3",
+   "musique/styles/dance/select-app-09-victoire-dance-a.mp3",
+   "musique/styles/dance/select-app-10-victoire-dance-b.mp3",
+   "musique/styles/dance/select-app-11-reunion-dance-a.mp3",
+   "musique/styles/dance/select-app-12-reunion-dance-b.mp3",
+   "musique/styles/dance/select-app-13-quiz-dance-a.mp3",
+   "musique/styles/dance/select-app-14-quiz-dance-b.mp3",
+   "musique/styles/dance/select-app-15-journee-dance-a.mp3",
+   "musique/styles/dance/select-app-16-journee-dance-b.mp3",
+   "musique/styles/dance/select-app-17-carte-dance-a.mp3",
+   "musique/styles/dance/select-app-18-carte-dance-b.mp3",
+   "musique/styles/dance/select-app-19-menu-dance.mp3",
+   "musique/styles/dance/suno-mission-releve-v2-defaite-dance.mp3",
+   "musique/styles/dance/suno-mission-releve-v2-journee-dance.mp3",
+   "musique/styles/dance/suno-mission-releve-v2-pose-ton-sac-pause-dance.mp3",
+   "musique/styles/dance/suno-mission-releve-v2-quiz-dance.mp3",
+   "musique/styles/dance/suno-mission-releve-v2-reunion-dance.mp3",
+   "musique/styles/dance/suno-mission-releve-v2-victoire-dance.mp3",
+   "musique/styles/dance/theme-1-theme1-01-mission-releve-v2-menu-dance.mp3"
+  ],
+  "salsa": [],
+  "flamenco": [],
+  "rumba-gitane": [],
+  "fado": [],
+  "rap": [
+   "musique/styles/rap/select-app-20-defaite-rap-rnb.mp3",
+   "musique/styles/rap/select-app-21-reunion-rap-rnb.mp3",
+   "musique/styles/rap/select-app-22-menu-rap-rnb-a.mp3",
+   "musique/styles/rap/select-app-23-menu-rap-rnb-b.mp3",
+   "musique/styles/rap/theme-1-theme1-06-warehouse-rage-hardcore-rap-house.mp3",
+   "musique/styles/rap/theme-1-theme1-07-pression-noire-hardcore-rap.mp3",
+   "musique/styles/rap/theme-1-theme1-08-lurching-pocket-rap.mp3"
+  ],
+  "latino": [
+   "musique/styles/latino/theme-1-theme1-02-fiesta-de-la-comunidad-merengue.mp3",
+   "musique/styles/latino/theme-1-theme1-04-sol-do-meio-dia-samba.mp3",
+   "musique/styles/latino/theme-1-theme1-05-buena-noche-salsa-cubaine.mp3"
+  ],
+  "metal": [
+   "musique/styles/metal/theme-1-theme1-13-iron-resolve-a-metal.mp3",
+   "musique/styles/metal/theme-1-theme1-14-iron-resolve-b-metal.mp3"
+  ],
+  "classique": [
+   "musique/styles/classique/theme-1-theme1-15-buoyant-motif-classique.mp3",
+   "musique/styles/classique/theme-1-theme1-16-nocturne-in-g-minor-classique.mp3",
+   "musique/styles/classique/theme-1-theme1-17-dignified-crescendo-philharmonique.mp3",
+   "musique/styles/classique/theme-1-theme1-18-danse-des-cordes-classique.mp3"
+  ]
+ },
+ "en_attendant": {
+  "accueil": [
+   "musique/reggae/victoire-A.mp3",
+   "musique/rap/menu-A.mp3",
+   "musique/reggae/victoire-B.mp3",
+   "musique/dance/menu-A.mp3",
+   "musique/rap/menu-B.mp3"
+  ],
+  "carte": [
+   "musique/reggae/victoire-B.mp3",
+   "musique/dance/carte-A.mp3",
+   "musique/reggae/victoire-A.mp3",
+   "musique/dance/carte-B.mp3"
+  ],
+  "journee": [
+   "musique/dance/journee-A.mp3",
+   "musique/dance/journee-B.mp3",
+   "musique/dance/quiz-A.mp3"
+  ],
+  "boss": [
+   "musique/rock/reunion-A.mp3",
+   "musique/rap/reunion-A.mp3",
+   "musique/rock/reunion-B.mp3"
+  ],
+  "arcade": [
+   "musique/rock/reunion-B.mp3",
+   "musique/rock/victoire-A.mp3",
+   "musique/rock/reunion-A.mp3",
+   "musique/rock/victoire-B.mp3"
+  ],
+  "reflexion": [
+   "musique/dance/reunion-A.mp3",
+   "musique/dance/quiz-B.mp3",
+   "musique/dance/reunion-B.mp3",
+   "musique/dance/carte-A.mp3"
+  ],
+  "fils": [
+   "musique/dance/pause-A.mp3",
+   "musique/dance/carte-B.mp3",
+   "musique/dance/pause-B.mp3",
+   "musique/dance/quiz-A.mp3"
+  ],
+  "menu": [
+   "musique/reggae/victoire-A.mp3",
+   "musique/rap/menu-A.mp3",
+   "musique/reggae/victoire-B.mp3",
+   "musique/dance/menu-A.mp3",
+   "musique/rap/menu-B.mp3"
+  ]
+ },
+ "aide_26_12": "26/12/2026 : Claude a déposé les 76 morceaux du dossier « Musiques CAMPS » de Samuel (bureau), sans les boucles courtes « Appli » ni le morceau incomplet, ramenés à -16 LUFS, 112 kb/s, dans styles/reggae, dance, rock, rap, latino, metal, classique. Styles par moment : accueil et carte = reggae ; journée = latino + dance (zouk et coupé-décalé quand ils existeront) ; boss = metal + rock (punk à venir) ; arcade = rock + rap ; réflexion = dance + classique ; fils = latino (salsa à venir)."
+}
